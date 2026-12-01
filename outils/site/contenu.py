@@ -39,6 +39,286 @@ PACK_MODELES = [
 
 ASTUCES = [
     {
+        "slug": "modifier-cellule-f2",
+        "titre": "Modifier une cellule sans tout retaper avec la touche F2",
+        "court": "Modifier une cellule avec F2",
+        "description": "Sélectionnez la cellule et appuyez sur F2 : le curseur se place à la fin du contenu, vous "
+                       "corrigez seulement ce qui est faux, puis Entrée. Fonctionne dans Excel et Google Sheets.",
+        "bref": "Cliquez sur la cellule à corriger, puis appuyez sur F2 : le curseur se place à la fin du contenu, "
+                "sans rien effacer. Corrigez seulement ce qui est faux et validez avec Entrée. Pour abandonner la "
+                "correction, appuyez sur Échap.",
+        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2026-12-02",
+        "video": "modifier-cellule-f2",
+        "etapes": [
+            "Cliquez une fois sur la cellule à corriger (ou rejoignez-la avec les flèches du clavier).",
+            "Appuyez sur <kbd>F2</kbd> : le curseur clignote à la fin du contenu de la cellule, et rien n'est effacé.",
+            "Déplacez le curseur avec les flèches <kbd>←</kbd> et <kbd>→</kbd> si l'erreur n'est pas à la fin, puis corrigez : <kbd>Retour arrière</kbd> efface le caractère situé avant le curseur, <kbd>Suppr</kbd> celui situé après.",
+            "Validez avec <kbd>Entrée</kbd>.",
+            "Vous avez changé d'avis en cours de route ? Appuyez sur <kbd>Échap</kbd> : la cellule retrouve son contenu d'avant.",
+        ],
+        "formules": [],
+        "texte": "<p>Quand on clique sur une cellule et qu'on commence à taper, le nouveau texte remplace tout "
+                 "l'ancien. Pour changer un seul chiffre dans « Budget 2025 » ou une référence dans une longue "
+                 "formule, c'est dommage de tout recommencer. La touche <kbd>F2</kbd> ouvre la cellule telle "
+                 "qu'elle est : le contenu reste en place et le curseur se met à la fin, prêt pour la correction.</p>"
+                 "<p><strong>Trois façons d'ouvrir une cellule.</strong> <kbd>F2</kbd> au clavier, un double-clic "
+                 "sur la cellule, ou un clic dans la barre de formule, au-dessus de la grille. Le résultat est le "
+                 "même ; F2 évite simplement de lâcher le clavier pendant une saisie.</p>"
+                 "<p><strong>Très utile pour les formules.</strong> Sur une cellule qui contient une formule, "
+                 "F2 affiche la formule à la place du résultat et, comme l'indique l'aide de Microsoft pour la "
+                 "modification d'une formule, Excel met en surbrillance chaque cellule ou plage utilisée, avec une "
+                 "couleur différente pour chacune. On voit tout de suite si la formule vise les bonnes cellules, "
+                 "par exemple après l'avoir "
+                 "<a href=\"/astuces/recopier-vers-le-bas-ctrl-d/\">recopiée vers le bas</a>. Pour voir toutes les "
+                 "formules de la feuille d'un coup, voyez "
+                 "<a href=\"/astuces/afficher-les-formules-ctrl-guillemet/\">Ctrl + \"</a>.</p>"
+                 "<p><strong>Se déplacer dans la cellule.</strong> Une fois la cellule ouverte, les flèches gauche "
+                 "et droite déplacent le curseur dans le texte, <kbd>Origine</kbd> (la touche marquée ↖ sur "
+                 "beaucoup de claviers français) l'envoie au début et <kbd>Fin</kbd> à la fin.</p>"
+                 "<p><strong>Sur un ordinateur portable.</strong> Sur de nombreux portables, les touches F1 à F12 "
+                 "règlent d'abord le son ou la luminosité. Si F2 ne fait rien dans votre tableur, essayez "
+                 "<kbd>Fn</kbd> + <kbd>F2</kbd>.</p>"
+                 "<p><strong>Sur Mac.</strong> Dans Excel pour Mac, le raccourci habituellement indiqué est "
+                 "<kbd>Contrôle</kbd> + <kbd>U</kbd>. Selon la version et le réglage des touches de fonction, "
+                 "F2 ou Fn + F2 peut aussi fonctionner ; le double-clic marche dans tous les cas.</p>",
+        "sheets": "<p>Dans Google Sheets, F2 ouvre aussi la cellule sélectionnée pour la modifier. La touche "
+                  "<kbd>Entrée</kbd> fait la même chose : appuyée sur une cellule déjà remplie, elle l'ouvre avec le "
+                  "curseur à la fin, alors que dans Excel elle descend simplement à la cellule du dessous. Validez "
+                  "ensuite avec Entrée, ou annulez avec Échap.</p>",
+        "pieges": [
+            "Sans F2, la première lettre tapée remplace tout le contenu de la cellule. Si cela vous arrive, appuyez sur Échap avant de valider, ou sur Ctrl + Z juste après.",
+            "Tant que la cellule est ouverte, la plupart des boutons du ruban sont grisés et les raccourcis habituels ne répondent pas. Validez avec Entrée ou annulez avec Échap pour retrouver la main.",
+            "Dans une formule ouverte avec F2, les flèches déplacent le curseur dans le texte. Si elles se mettent à insérer des références de cellules, appuyez de nouveau sur F2 pour changer de mode.",
+            "Échap annule toute la correction en cours, pas seulement le dernier caractère tapé.",
+            "Si F2 ouvre la barre de formule au lieu de la cellule, ou si le double-clic ne fait rien, la modification directe dans les cellules a sans doute été désactivée dans les options d'Excel. La correction dans la barre de formule fonctionne de la même façon.",
+        ],
+    },
+    {
+        "slug": "calculer-mensualite-pret-vpm",
+        "titre": "Calculer une mensualité de prêt dans Excel avec la fonction VPM",
+        "court": "Calculer une mensualité de prêt (VPM)",
+        "description": "La formule =VPM(taux/12;nombre de mois;-montant) calcule la mensualité d'un prêt dans Excel "
+                       "et Google Sheets. Exemple chiffré, coût total des intérêts et erreurs à éviter.",
+        "bref": "Tapez =VPM(B2/12;B3;-B1), avec le montant emprunté en B1, le taux annuel en B2 et la durée en mois "
+                "en B3. Pour 10 000 € sur 48 mois à 4 %, la formule donne 225,79 € par mois, hors assurance.",
+        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2026-12-02",
+        "etapes": [
+            "Tapez le montant emprunté en B1 (10000), le taux annuel en B2 (4%) et la durée en mois en B3 (48).",
+            "Dans une cellule vide, tapez =VPM(B2/12;B3;-B1) et validez avec <kbd>Entrée</kbd>.",
+            "La mensualité s'affiche : 225,79 €. Si Excel n'a pas mis le format monétaire, donnez-le à la cellule depuis l'onglet Accueil.",
+            "Pour connaître le total remboursé, multipliez la mensualité par le nombre de mois ; retirez le montant emprunté pour obtenir le coût des intérêts.",
+            "Changez le taux ou la durée en B2 et B3 : la mensualité se recalcule aussitôt, ce qui permet de comparer plusieurs offres.",
+        ],
+        "formules": [
+            ("=VPM(B2/12;B3;-B1)", "Mensualité d'un prêt : taux annuel en B2, durée en mois en B3, montant en B1."),
+            ("=VPM(4%/12;48;-10000)", "La même chose avec les nombres écrits dans la formule : 225,79 €."),
+            ("=VPM(B2/12;B3*12;-B1)", "Si la durée en B3 est exprimée en années."),
+            ("=VPM(B2/12;B3;-B1)*B3", "Total remboursé sur toute la durée du prêt."),
+            ("=VPM(B2/12;B3;-B1)*B3-B1", "Coût total des intérêts."),
+            ("=ARRONDI(VPM(B2/12;B3;-B1);2)", "Mensualité arrondie au centime, pour la réutiliser dans d'autres calculs."),
+        ],
+        "texte": "<p>VPM calcule le versement régulier d'un prêt à taux fixe remboursé "
+                 "par mensualités constantes. Sa syntaxe est VPM(taux; npm; va; [vc]; [type]). Les trois premiers "
+                 "arguments suffisent presque toujours : le taux par période, le nombre de paiements et le montant "
+                 "emprunté.</p>"
+                 "<p><strong>Le taux se divise par 12.</strong> C'est l'erreur la plus fréquente. Le taux d'un "
+                 "prêt est annoncé par an, alors que vous remboursez par mois : le taux et le nombre de paiements "
+                 "doivent être exprimés dans la même unité. Pour des mensualités, écrivez donc B2/12 pour le taux, "
+                 "et la durée en mois (48, ou 4*12 pour quatre ans).</p>"
+                 "<p><strong>Pourquoi un signe moins.</strong> Pour Excel, l'argent que vous recevez et celui que "
+                 "vous versez sont de signes opposés. Sans le signe moins devant B1, la formule renvoie −225,79 €, "
+                 "souvent affiché en rouge : le calcul est juste, mais présenté comme une sortie d'argent. Le "
+                 "signe moins devant le montant donne une mensualité positive, plus lisible.</p>"
+                 "<p><strong>Un exemple complet.</strong> Pour 10 000 € empruntés sur 48 mois à 4 %, la mensualité "
+                 "est de 225,79 €. Le total remboursé atteint environ 10 838 €, soit près de 838 € d'intérêts. "
+                 "Sur 60 mois au même taux, la mensualité descend à 184,17 €, mais les intérêts montent à environ "
+                 "1 050 € : étaler un prêt allège chaque échéance et alourdit le coût total.</p>"
+                 "<p><strong>Ce que la formule ne compte pas.</strong> VPM ne connaît que le capital et les "
+                 "intérêts. L'assurance emprunteur, les frais de dossier ou de garantie n'y figurent pas, et la "
+                 "banque peut arrondir ou calculer la première échéance différemment. Considérez le résultat comme "
+                 "une estimation pour comparer des scénarios ; le montant qui vous engage est celui de l'offre de "
+                 "prêt.</p>"
+                 "<p>Les deux arguments facultatifs servent rarement : vc est la somme qui doit rester à la fin "
+                 "(0 par défaut, le prêt est entièrement remboursé), et type vaut 0 pour des versements en fin de "
+                 "période (cas par défaut) ou 1 pour des versements en début de période.</p>",
+        "sheets": "<p>Dans Google Sheets, la fonction porte le même nom et s'écrit de la même façon : "
+                  "=VPM(B2/12;B3;-B1). Le résultat est identique.</p>",
+        "pieges": [
+            "N'utilisez pas le taux annuel tel quel avec une durée en mois : la mensualité obtenue serait énorme et fausse. Divisez toujours le taux par 12.",
+            "Tapez le taux avec le signe % (4%) ou sous forme décimale (0,04). Si vous tapez 4 tout court, Excel comprend 400 %.",
+            "Durée en années et durée en mois ne se mélangent pas : 20 ans s'écrivent 240, ou 20*12.",
+            "Un résultat négatif n'est pas une erreur : ajoutez le signe moins devant le montant emprunté.",
+            "La formule vaut pour un prêt à taux fixe et à mensualités constantes. Elle ne convient pas à un prêt à taux variable ni à un prêt avec différé.",
+            "La mensualité affichée est arrondie à l'écran, pas dans le calcul. Si vous la multipliez ensuite, utilisez ARRONDI pour retrouver les mêmes centimes que sur le papier.",
+        ],
+    },
+    {
+        "slug": "somme-si",
+        "titre": "Additionner selon un critère dans Excel avec SOMME.SI",
+        "court": "Additionner selon un critère (SOMME.SI)",
+        "description": "La formule =SOMME.SI(A2:A20;\"Paris\";C2:C20) additionne seulement les lignes qui répondent à "
+                       "un critère. Syntaxe, critères avec > et <, texte partiel, erreurs à éviter, Google Sheets.",
+        "bref": "Tapez =SOMME.SI(A2:A20;\"Paris\";C2:C20) : Excel regarde la colonne A, retient les lignes où il est "
+                "écrit Paris et additionne les montants correspondants de la colonne C. Le critère se met entre "
+                "guillemets, sauf s'il s'agit d'une référence de cellule.",
+        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2026-12-01",
+        "etapes": [
+            "Repérez la colonne qui contient le critère (par exemple les villes, en A) et celle qui contient les nombres à additionner (les montants, en C).",
+            "Dans une cellule vide, tapez =SOMME.SI(",
+            "Sélectionnez la plage du critère, A2:A20, puis tapez un point-virgule.",
+            "Tapez le critère entre guillemets, \"Paris\", puis un point-virgule.",
+            "Sélectionnez la plage à additionner, C2:C20, fermez la parenthèse et validez avec <kbd>Entrée</kbd>.",
+        ],
+        "formules": [
+            ("=SOMME.SI(A2:A20;\"Paris\";C2:C20)", "Total des montants de la colonne C pour les lignes où A contient Paris."),
+            ("=SOMME.SI(A2:A20;E1;C2:C20)", "Le critère est lu dans la cellule E1 : changez E1, le total suit."),
+            ("=SOMME.SI(C2:C20;\">100\")", "Total des montants supérieurs à 100 (la même plage sert de critère et de somme)."),
+            ("=SOMME.SI(C2:C20;\">\"&E1)", "Total des montants supérieurs à la valeur écrite en E1."),
+            ("=SOMME.SI(A2:A20;\"<>Paris\";C2:C20)", "Total de toutes les lignes sauf Paris."),
+            ("=SOMME.SI(A2:A20;\"*bois*\";C2:C20)", "Total des lignes dont le texte contient « bois »."),
+        ],
+        "texte": "<p>SOMME.SI répond à une question très courante : « combien pour Paris ? », « combien pour ce "
+                 "client ? », « combien au-dessus de 100 € ? ». Sa syntaxe est SOMME.SI(plage; critère; "
+                 "[somme_plage]) : la plage où chercher, le critère, puis la plage à additionner.</p>"
+                 "<p><strong>Le troisième argument est facultatif.</strong> S'il manque, Excel additionne les "
+                 "cellules de la première plage. C'est ce qui se passe dans =SOMME.SI(C2:C20;\">100\") : la "
+                 "colonne C sert à la fois de critère et de somme.</p>"
+                 "<p><strong>Écrire le critère.</strong> Un texte ou une comparaison se met entre guillemets : "
+                 "\"Paris\", \">100\", \"<>0\". Un nombre seul et une référence de cellule s'écrivent sans "
+                 "guillemets : 100, E1. Pour comparer avec une cellule, collez l'opérateur et la référence avec "
+                 "le signe & : \">\"&E1. Si vous écrivez \">E1\", Excel cherche le texte E1 et ne trouve rien.</p>"
+                 "<p><strong>Texte partiel.</strong> L'astérisque remplace n'importe quelle suite de caractères "
+                 "et le point d'interrogation un seul caractère : \"*bois*\" retient « Table en bois » comme "
+                 "« Boiserie ». Majuscules et minuscules ne comptent pas : \"paris\" et \"Paris\" donnent le même "
+                 "total.</p>"
+                 "<p><strong>Plusieurs critères ?</strong> SOMME.SI n'en accepte qu'un. Pour « Paris et le mois "
+                 "de mars », passez à <a href=\"/astuces/somme-si-ens/\">SOMME.SI.ENS</a>, où la plage à "
+                 "additionner se place en premier. Pour compter les lignes au lieu d'additionner, c'est "
+                 "<a href=\"/astuces/compter-cellules-nb-si/\">NB.SI</a>.</p>",
+        "sheets": "<p>Dans Google Sheets, SOMME.SI porte le même nom et prend les mêmes arguments dans le même "
+                  "ordre. Les guillemets, les opérateurs et les caractères * et ? fonctionnent de la même façon.</p>",
+        "pieges": [
+            "Les deux plages doivent avoir la même taille et commencer à la même ligne : A2:A20 avec C2:C20, pas avec C3:C21. Sinon le total correspond aux mauvaises lignes, sans message d'erreur.",
+            "Un total à 0 vient souvent d'une espace en trop dans les données (« Paris » suivi d'une espace) ou de nombres enregistrés comme du texte, alignés à gauche dans leur cellule.",
+            "N'oubliez pas les guillemets autour d'une comparaison : \">100\" et non >100.",
+            "Avec une cellule, l'opérateur reste entre guillemets et la référence en dehors : \">\"&E1.",
+            "Pour chercher un vrai astérisque ou un vrai point d'interrogation, faites-le précéder d'un tilde : \"~*\".",
+            "Attention à l'ordre des arguments si vous passez à SOMME.SI.ENS : la plage à additionner y vient en premier, alors qu'elle est en dernier dans SOMME.SI.",
+        ],
+    },
+    {
+        "slug": "nb-si-ens",
+        "titre": "Compter selon plusieurs critères dans Excel avec NB.SI.ENS",
+        "court": "Compter selon plusieurs critères (NB.SI.ENS)",
+        "description": "La formule =NB.SI.ENS(A2:A50;\"Paris\";C2:C50;\">100\") compte les lignes qui remplissent "
+                       "plusieurs conditions à la fois. Syntaxe, exemples entre deux dates, pièges, Google Sheets.",
+        "bref": "Tapez =NB.SI.ENS(A2:A50;\"Paris\";C2:C50;\">100\") : Excel compte les lignes où la colonne A "
+                "contient Paris et où la colonne C dépasse 100. Chaque condition s'écrit en deux morceaux, la "
+                "plage puis le critère, et toutes doivent être vraies pour que la ligne soit comptée.",
+        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2026-11-30",
+        "etapes": [
+            "Dans une cellule vide, tapez =NB.SI.ENS(",
+            "Sélectionnez la première plage, A2:A50, tapez un point-virgule, puis le premier critère entre guillemets : \"Paris\".",
+            "Tapez un point-virgule, sélectionnez la deuxième plage, C2:C50, puis un point-virgule et le deuxième critère : \">100\".",
+            "Ajoutez d'autres paires plage et critère si nécessaire, toujours séparées par des points-virgules.",
+            "Fermez la parenthèse et validez avec <kbd>Entrée</kbd>.",
+        ],
+        "formules": [
+            ("=NB.SI.ENS(A2:A50;\"Paris\";C2:C50;\">100\")", "Nombre de lignes où A contient Paris et où C dépasse 100."),
+            ("=NB.SI.ENS(A2:A50;E1;B2:B50;E2)", "Les deux critères sont lus dans les cellules E1 et E2."),
+            ("=NB.SI.ENS(C2:C50;\">=100\";C2:C50;\"<=500\")", "Nombre de montants compris entre 100 et 500 (deux conditions sur la même colonne)."),
+            ("=NB.SI.ENS(D2:D50;\">=\"&E1;D2:D50;\"<=\"&E2)", "Nombre de dates comprises entre la date écrite en E1 et celle écrite en E2."),
+            ("=NB.SI.ENS(A2:A50;\"Paris\";B2:B50;\"<>Payé\")", "Nombre de lignes de Paris dont le statut n'est pas Payé."),
+            ("=NB.SI(A2:A50;\"Paris\")+NB.SI(A2:A50;\"Lyon\")", "Paris OU Lyon : on additionne deux NB.SI."),
+        ],
+        "texte": "<p><a href=\"/astuces/compter-cellules-nb-si/\">NB.SI</a> compte avec une seule condition. Dès "
+                 "qu'il en faut deux (« les commandes de Paris de plus de 100 € », « les factures de mars non "
+                 "payées »), on passe à NB.SI.ENS. Sa syntaxe est NB.SI.ENS(plage_critères1; critères1; "
+                 "[plage_critères2; critères2]…). L'aide de Microsoft précise que la fonction accepte jusqu'à "
+                 "127 paires plage et critère.</p>"
+                 "<p><strong>Toutes les conditions à la fois.</strong> Une ligne n'est comptée que si elle "
+                 "remplit chacune des conditions : c'est un ET. Pour un OU sur une même colonne (Paris ou Lyon), "
+                 "additionnez deux NB.SI, comme dans le dernier exemple ci-dessus.</p>"
+                 "<p><strong>Entre deux valeurs.</strong> Rien n'interdit de citer deux fois la même plage : "
+                 "\">=100\" d'un côté, \"<=500\" de l'autre, et vous comptez les montants de la tranche. C'est "
+                 "aussi la façon de compter entre deux dates. Le plus sûr est d'écrire les dates dans deux "
+                 "cellules et de les coller au critère avec le signe & : \">=\"&E1.</p>"
+                 "<p><strong>Les critères s'écrivent comme dans NB.SI.</strong> Guillemets autour d'un texte ou "
+                 "d'une comparaison, pas de guillemets autour d'un nombre seul ou d'une référence. L'astérisque "
+                 "remplace une suite de caractères, le point d'interrogation un seul caractère, et un tilde placé "
+                 "devant permet de chercher l'un de ces deux signes pour de bon.</p>"
+                 "<p>Pour additionner des montants avec plusieurs conditions, au lieu de compter des lignes, "
+                 "utilisez <a href=\"/astuces/somme-si-ens/\">SOMME.SI.ENS</a>, construite sur le même "
+                 "principe.</p>",
+        "sheets": "<p>Dans Google Sheets, NB.SI.ENS porte le même nom et s'écrit de la même façon, avec des "
+                  "points-virgules entre les arguments.</p>",
+        "pieges": [
+            "Toutes les plages doivent avoir le même nombre de lignes et de colonnes. Avec A2:A50 et C2:C49, Excel renvoie l'erreur #VALEUR!.",
+            "Les plages doivent aussi commencer à la même ligne, sinon les conditions ne portent pas sur les mêmes lignes et le résultat est faux sans aucun message.",
+            "Chaque condition compte deux arguments. Si vous oubliez un critère ou une plage, Excel refuse la formule.",
+            "D'après l'aide de Microsoft, si le critère est une référence à une cellule vide, la fonction la traite comme la valeur 0.",
+            "Pour une comparaison avec une cellule, écrivez \">=\"&E1 et non \">=E1\".",
+            "Un résultat plus petit que prévu vient souvent d'espaces en trop dans les données ou de nombres enregistrés comme du texte.",
+        ],
+    },
+    {
+        "slug": "compter-cellules-remplies-nbval",
+        "titre": "Compter les cellules remplies ou vides dans Excel : NBVAL, NB et NB.VIDE",
+        "court": "Compter les cellules remplies ou vides (NBVAL)",
+        "description": "=NBVAL(A2:A100) compte les cellules remplies, =NB(A2:A100) seulement celles qui contiennent "
+                       "un nombre, =NB.VIDE(A2:A100) les cellules vides. Différences, exemples et pièges.",
+        "bref": "Pour compter les cellules remplies d'une colonne, tapez =NBVAL(A2:A100). Pour ne compter que "
+                "celles qui contiennent un nombre, tapez =NB(A2:A100). Pour compter les cellules vides, tapez "
+                "=NB.VIDE(A2:A100).",
+        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2026-11-29",
+        "etapes": [
+            "Cliquez dans une cellule vide, en dehors de la plage à compter.",
+            "Tapez =NBVAL( puis sélectionnez la plage à la souris, par exemple A2:A100.",
+            "Fermez la parenthèse et validez avec <kbd>Entrée</kbd> : le nombre de cellules remplies s'affiche.",
+            "Remplacez NBVAL par NB pour ne compter que les nombres, ou par NB.VIDE pour compter les cellules vides.",
+        ],
+        "formules": [
+            ("=NBVAL(A2:A100)", "Nombre de cellules remplies, quel que soit leur contenu : texte, nombre, date, erreur."),
+            ("=NB(B2:B100)", "Nombre de cellules qui contiennent un nombre (les dates en font partie)."),
+            ("=NB.VIDE(C2:C100)", "Nombre de cellules vides."),
+            ("=NBVAL(A2:A100)-NB(A2:A100)", "Nombre de cellules remplies qui ne sont pas des nombres."),
+            ("=NBVAL(C2:C100)/NBVAL(A2:A100)", "Part des lignes renseignées en C par rapport à la liste en A (à afficher en pourcentage)."),
+            ("=NBVAL(A:A)-1", "Nombre de lignes d'une liste placée en colonne A, sans compter la ligne de titre."),
+        ],
+        "texte": "<p>Trois fonctions voisines, trois questions différentes. <strong>NBVAL</strong> répond à "
+                 "« combien de cellules sont remplies ? » : combien d'inscrits, combien de réponses reçues. "
+                 "<strong>NB</strong> répond à « combien de nombres ? » : combien de notes saisies, combien de "
+                 "montants. <strong>NB.VIDE</strong> répond à « combien de cases restent à remplir ? ».</p>"
+                 "<p><strong>NBVAL compte tout ce qui n'est pas vide.</strong> D'après l'aide de Microsoft, elle "
+                 "compte les cellules contenant tout type d'information, y compris les valeurs d'erreur et le "
+                 "texte vide. Une cellule qui affiche #N/A est donc comptée, tout comme une cellule qui ne "
+                 "contient qu'une espace, invisible à l'œil.</p>"
+                 "<p><strong>NB ne compte que les nombres.</strong> Les dates et les heures sont des nombres pour "
+                 "Excel et sont comptées. Les textes, les cellules vides et les erreurs sont ignorés. Un nombre "
+                 "enregistré comme du texte, aligné à gauche dans sa cellule, n'est pas compté non plus : c'est "
+                 "d'ailleurs un bon moyen de repérer ce problème dans une colonne de montants.</p>"
+                 "<p><strong>NB.VIDE compte les cellules vides.</strong> L'aide de Microsoft précise deux points : "
+                 "les cellules dont la formule renvoie un texte vide (\"\") sont comptées comme vides, et les "
+                 "cellules qui contiennent un zéro ne le sont pas.</p>"
+                 "<p><strong>Suivre un avancement.</strong> Avec la liste des tâches en A et la date de fin en C, "
+                 "=NBVAL(C2:C100)/NBVAL(A2:A100) donne la part des tâches terminées. Pour compter seulement les "
+                 "cellules qui répondent à une condition (« Payé », « supérieur à 100 »), utilisez "
+                 "<a href=\"/astuces/compter-cellules-nb-si/\">NB.SI</a>, ou "
+                 "<a href=\"/astuces/nb-si-ens/\">NB.SI.ENS</a> avec plusieurs conditions.</p>"
+                 "<p>Pour un simple coup d'œil, sans formule, sélectionnez la plage et regardez "
+                 "<a href=\"/astuces/somme-sans-formule-barre-etat/\">la barre d'état</a> en bas de la fenêtre : "
+                 "elle indique le nombre de cellules remplies de la sélection.</p>",
+        "sheets": "<p>Les trois fonctions existent sous les mêmes noms dans Google Sheets : NBVAL, NB et NB.VIDE, "
+                  "avec la même écriture.</p>",
+        "pieges": [
+            "Une cellule qui semble vide mais contient une espace est comptée par NBVAL. Si le total est trop élevé, cherchez ces espaces oubliées.",
+            "Une formule qui renvoie \"\" (par exemple un SI qui n'affiche rien) est comptée par NBVAL comme une cellule remplie, et par NB.VIDE comme une cellule vide : les deux totaux peuvent donc se recouper.",
+            "NB ignore les nombres enregistrés comme du texte. Si NB renvoie moins que prévu, vérifiez l'alignement des nombres dans la colonne.",
+            "Ne placez pas la formule dans la plage qu'elle compte (par exemple =NBVAL(A:A) écrite en colonne A) : Excel signale une référence circulaire.",
+            "=NBVAL(A:A) compte aussi la ligne de titre. Retirez 1 si vous voulez le nombre de lignes de données.",
+        ],
+    },
+    {
         "slug": "afficher-les-formules-ctrl-guillemet", "etapes_excel": True,
         "titre": "Afficher toutes les formules d'une feuille Excel avec Ctrl + \"",
         "court": "Afficher toutes les formules avec Ctrl + \"",
@@ -156,6 +436,61 @@ ASTUCES = [
             "Pour une durée de plus de 24 heures à saisir directement, tapez-la telle quelle (30:00) dans une cellule au format [h]:mm.",
             "Une cellule remplie de #### alors que la colonne est assez large signale le plus souvent une durée négative : vérifiez l'ordre de la soustraction.",
             "Pour calculer une paie, multipliez d'abord le total par 24. Sinon, vous multipliez le tarif par une fraction de journée et le montant est 24 fois trop petit.",
+        ],
+    },
+    {
+        "slug": "sierreur",
+        "titre": "Remplacer #N/A ou #DIV/0! par un texte propre dans Excel avec SIERREUR",
+        "court": "Remplacer une erreur par un texte (SIERREUR)",
+        "description": "=SIERREUR(A2/B2;\"\") affiche le résultat du calcul, ou une cellule vide si le calcul "
+                       "renvoie une erreur comme #DIV/0! ou #N/A. Syntaxe, exemples avec RECHERCHEV et pièges.",
+        "bref": "Entourez votre formule avec SIERREUR et indiquez quoi afficher en cas d'erreur : "
+                "=SIERREUR(A2/B2;\"\") affiche le résultat de la division, ou une cellule vide si B2 vaut zéro. "
+                "Vous pouvez aussi afficher un texte (\"Introuvable\") ou un nombre (0).",
+        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2026-11-27",
+        "etapes": [
+            "Cliquez sur la cellule qui affiche l'erreur et ouvrez-la avec <kbd>F2</kbd>.",
+            "Juste après le signe =, tapez SIERREUR(",
+            "Allez à la fin de la formule, tapez un point-virgule, puis ce qu'il faut afficher en cas d'erreur : \"\" pour une cellule vide, 0, ou un texte entre guillemets.",
+            "Fermez la parenthèse et validez avec <kbd>Entrée</kbd>. La formule =A2/B2 est devenue =SIERREUR(A2/B2;\"\").",
+            "Recopiez la formule vers le bas : les lignes sans erreur affichent leur résultat comme avant.",
+        ],
+        "formules": [
+            ("=SIERREUR(A2/B2;\"\")", "Le résultat de la division, ou une cellule vide si le calcul échoue."),
+            ("=SIERREUR(A2/B2;0)", "Le résultat de la division, ou 0 en cas d'erreur."),
+            ("=SIERREUR(RECHERCHEV(E2;A:B;2;FAUX);\"Introuvable\")", "Le résultat de la recherche, ou le mot Introuvable si la valeur n'existe pas."),
+            ("=SI.NON.DISP(RECHERCHEV(E2;A:B;2;FAUX);\"Introuvable\")", "Ne remplace que l'erreur #N/A et laisse voir les autres (Excel 2013 et versions suivantes)."),
+            ("=SI(B2=0;\"\";A2/B2)", "Autre approche pour la division : on vérifie le diviseur avant de calculer."),
+        ],
+        "texte": "<p>Un tableau rempli de #DIV/0! ou de #N/A est pénible à lire, et une seule erreur dans une "
+                 "colonne suffit à faire échouer le total placé en dessous. SIERREUR règle les deux problèmes. Sa "
+                 "syntaxe est SIERREUR(valeur; valeur_si_erreur) : la formule à surveiller, puis ce qu'il faut "
+                 "afficher si elle échoue. Si tout va bien, vous obtenez le résultat habituel.</p>"
+                 "<p><strong>Quelles erreurs ?</strong> Toutes. L'aide de Microsoft donne la liste : #N/A, "
+                 "#VALEUR!, #REF!, #DIV/0!, #NOMBRE!, #NOM? et #NUL!.</p>"
+                 "<p><strong>Les deux cas les plus courants.</strong> Une division dont le diviseur est encore "
+                 "vide ou égal à zéro (un taux, une moyenne, un prix au kilo), et une "
+                 "<a href=\"/astuces/recherchev/\">RECHERCHEV</a> qui ne trouve pas la valeur cherchée et renvoie "
+                 "#N/A. Dans le premier cas, on affiche le plus souvent une cellule vide ; dans le second, un "
+                 "mot comme « Introuvable ».</p>"
+                 "<p><strong>Vide, zéro ou texte ?</strong> Si la colonne sert ensuite à des calculs, préférez "
+                 "\"\" ou 0 à un texte. Attention toutefois : un 0 est compté dans une "
+                 "<a href=\"/astuces/calculer-une-moyenne/\">moyenne</a> et la fait baisser, alors qu'une cellule "
+                 "affichant \"\" est ignorée.</p>"
+                 "<p><strong>Ne masquez pas tout.</strong> C'est le revers de la fonction : elle cache aussi les "
+                 "erreurs qui signalent un vrai problème, par exemple un nom de fonction mal tapé (#NOM?) ou une "
+                 "colonne supprimée (#REF!). Vérifiez d'abord que la formule fonctionne sur quelques lignes, puis "
+                 "ajoutez SIERREUR. Avec une recherche, SI.NON.DISP est plus prudent : elle ne remplace que "
+                 "#N/A et laisse apparaître les autres erreurs.</p>",
+        "sheets": "<p>Dans Google Sheets, SIERREUR porte le même nom et s'écrit de la même façon. Une différence : "
+                  "le second argument y est facultatif. =SIERREUR(A2/B2) affiche simplement une cellule vide en "
+                  "cas d'erreur.</p>",
+        "pieges": [
+            "SIERREUR masque toutes les erreurs, y compris celles qui révèlent une faute dans la formule. Testez la formule seule avant de l'entourer.",
+            "Remplacer une erreur par 0 peut fausser une moyenne ou un minimum calculé sur la colonne. Une cellule vide (\"\") est souvent préférable.",
+            "\"\" n'est pas une vraie cellule vide : c'est un texte de longueur nulle. Une addition directe comme =C2+1 sur cette cellule renvoie #VALEUR!, alors que SOMME l'ignore sans problème.",
+            "Le texte de remplacement se met entre guillemets, un nombre s'écrit sans guillemets.",
+            "N'entourez pas tout un tableau « par précaution » : vous ne verriez plus les erreurs le jour où une donnée manque vraiment.",
         ],
     },
     {

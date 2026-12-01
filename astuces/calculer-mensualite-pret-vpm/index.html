@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculer une mensualité de prêt dans Excel avec la fonction VPM | Tableur Malin</title>
+<meta name="description" content="La formule =VPM(taux/12;nombre de mois;-montant) calcule la mensualité d&#x27;un prêt dans Excel et Google Sheets. Exemple chiffré, coût total des intérêts et erreurs à éviter.">
+<link rel="canonical" href="https://tableurmalin.fr/astuces/calculer-mensualite-pret-vpm/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Tableur Malin">
+<meta property="og:title" content="Calculer une mensualité de prêt dans Excel avec la fonction VPM | Tableur Malin">
+<meta property="og:description" content="La formule =VPM(taux/12;nombre de mois;-montant) calcule la mensualité d&#x27;un prêt dans Excel et Google Sheets. Exemple chiffré, coût total des intérêts et erreurs à éviter.">
+<meta property="og:url" content="https://tableurmalin.fr/astuces/calculer-mensualite-pret-vpm/">
+<meta property="og:locale" content="fr_FR">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Calculer une mensualité de prêt dans Excel avec la fonction VPM", "description": "La formule =VPM(taux/12;nombre de mois;-montant) calcule la mensualité d'un prêt dans Excel et Google Sheets. Exemple chiffré, coût total des intérêts et erreurs à éviter.", "inLanguage": "fr", "datePublished": "2026-12-02", "dateModified": "2026-12-02", "mainEntityOfPage": "https://tableurmalin.fr/astuces/calculer-mensualite-pret-vpm/", "author": {"@type": "Organization", "name": "Tableur Malin", "url": "https://tableurmalin.fr/"}, "publisher": {"@type": "Organization", "name": "Tableur Malin"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "Calculer une mensualité de prêt dans Excel avec la fonction VPM", "inLanguage": "fr", "step": [{"@type": "HowToStep", "position": 1, "text": "Tapez le montant emprunté en B1 (10000), le taux annuel en B2 (4%) et la durée en mois en B3 (48)."}, {"@type": "HowToStep", "position": 2, "text": "Dans une cellule vide, tapez =VPM(B2/12;B3;-B1) et validez avec Entrée."}, {"@type": "HowToStep", "position": 3, "text": "La mensualité s'affiche : 225,79 €. Si Excel n'a pas mis le format monétaire, donnez-le à la cellule depuis l'onglet Accueil."}, {"@type": "HowToStep", "position": 4, "text": "Pour connaître le total remboursé, multipliez la mensualité par le nombre de mois ; retirez le montant emprunté pour obtenir le coût des intérêts."}, {"@type": "HowToStep", "position": 5, "text": "Changez le taux ou la durée en B2 et B3 : la mensualité se recalcule aussitôt, ce qui permet de comparer plusieurs offres."}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://tableurmalin.fr/"}, {"@type": "ListItem", "position": 2, "name": "Astuces", "item": "https://tableurmalin.fr/astuces/"}, {"@type": "ListItem", "position": 3, "name": "Calculer une mensualité de prêt (VPM)", "item": "https://tableurmalin.fr/astuces/calculer-mensualite-pret-vpm/"}]}</script>
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="barre">
+  <a class="marque" href="../../index.html"><span class="marque-cellule" aria-hidden="true"></span>Tableur Malin</a>
+  <nav aria-label="Navigation principale">
+    <a href="../../astuces/index.html">Astuces</a>
+    <a href="../../pack-modeles/index.html">Pack de modèles</a>
+  </nav>
+</header>
+<main id="contenu">
+<nav class="fil" aria-label="Fil d'Ariane"><a href="../../index.html">Accueil</a> / <a href="../index.html">Astuces</a></nav>
+<article class="fiche">
+<h1>Calculer une mensualité de prêt dans Excel avec la fonction VPM</h1>
+<p class="fiche-meta">Fonctionne dans Excel, Google Sheets. Niveau débutant.</p>
+<p class="bref">Tapez =VPM(B2/12;B3;-B1), avec le montant emprunté en B1, le taux annuel en B2 et la durée en mois en B3. Pour 10 000 € sur 48 mois à 4 %, la formule donne 225,79 € par mois, hors assurance.</p>
+<h2>Les étapes</h2><ol class="etapes"><li>Tapez le montant emprunté en B1 (10000), le taux annuel en B2 (4%) et la durée en mois en B3 (48).</li><li>Dans une cellule vide, tapez =VPM(B2/12;B3;-B1) et validez avec <kbd>Entrée</kbd>.</li><li>La mensualité s'affiche : 225,79 €. Si Excel n'a pas mis le format monétaire, donnez-le à la cellule depuis l'onglet Accueil.</li><li>Pour connaître le total remboursé, multipliez la mensualité par le nombre de mois ; retirez le montant emprunté pour obtenir le coût des intérêts.</li><li>Changez le taux ou la durée en B2 et B3 : la mensualité se recalcule aussitôt, ce qui permet de comparer plusieurs offres.</li></ol>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=VPM(B2/12;B3;-B1)</code><button type="button" class="copier" data-copie="=VPM(B2/12;B3;-B1)">Copier</button></div><figcaption>Mensualité d&#x27;un prêt : taux annuel en B2, durée en mois en B3, montant en B1.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=VPM(4%/12;48;-10000)</code><button type="button" class="copier" data-copie="=VPM(4%/12;48;-10000)">Copier</button></div><figcaption>La même chose avec les nombres écrits dans la formule : 225,79 €.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=VPM(B2/12;B3*12;-B1)</code><button type="button" class="copier" data-copie="=VPM(B2/12;B3*12;-B1)">Copier</button></div><figcaption>Si la durée en B3 est exprimée en années.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=VPM(B2/12;B3;-B1)*B3</code><button type="button" class="copier" data-copie="=VPM(B2/12;B3;-B1)*B3">Copier</button></div><figcaption>Total remboursé sur toute la durée du prêt.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=VPM(B2/12;B3;-B1)*B3-B1</code><button type="button" class="copier" data-copie="=VPM(B2/12;B3;-B1)*B3-B1">Copier</button></div><figcaption>Coût total des intérêts.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=ARRONDI(VPM(B2/12;B3;-B1);2)</code><button type="button" class="copier" data-copie="=ARRONDI(VPM(B2/12;B3;-B1);2)">Copier</button></div><figcaption>Mensualité arrondie au centime, pour la réutiliser dans d&#x27;autres calculs.</figcaption></figure>
+<h2>À savoir</h2><p>VPM calcule le versement régulier d'un prêt à taux fixe remboursé par mensualités constantes. Sa syntaxe est VPM(taux; npm; va; [vc]; [type]). Les trois premiers arguments suffisent presque toujours : le taux par période, le nombre de paiements et le montant emprunté.</p><p><strong>Le taux se divise par 12.</strong> C'est l'erreur la plus fréquente. Le taux d'un prêt est annoncé par an, alors que vous remboursez par mois : le taux et le nombre de paiements doivent être exprimés dans la même unité. Pour des mensualités, écrivez donc B2/12 pour le taux, et la durée en mois (48, ou 4*12 pour quatre ans).</p><p><strong>Pourquoi un signe moins.</strong> Pour Excel, l'argent que vous recevez et celui que vous versez sont de signes opposés. Sans le signe moins devant B1, la formule renvoie −225,79 €, souvent affiché en rouge : le calcul est juste, mais présenté comme une sortie d'argent. Le signe moins devant le montant donne une mensualité positive, plus lisible.</p><p><strong>Un exemple complet.</strong> Pour 10 000 € empruntés sur 48 mois à 4 %, la mensualité est de 225,79 €. Le total remboursé atteint environ 10 838 €, soit près de 838 € d'intérêts. Sur 60 mois au même taux, la mensualité descend à 184,17 €, mais les intérêts montent à environ 1 050 € : étaler un prêt allège chaque échéance et alourdit le coût total.</p><p><strong>Ce que la formule ne compte pas.</strong> VPM ne connaît que le capital et les intérêts. L'assurance emprunteur, les frais de dossier ou de garantie n'y figurent pas, et la banque peut arrondir ou calculer la première échéance différemment. Considérez le résultat comme une estimation pour comparer des scénarios ; le montant qui vous engage est celui de l'offre de prêt.</p><p>Les deux arguments facultatifs servent rarement : vc est la somme qui doit rester à la fin (0 par défaut, le prêt est entièrement remboursé), et type vaut 0 pour des versements en fin de période (cas par défaut) ou 1 pour des versements en début de période.</p>
+<h2>Dans Google Sheets</h2><p>Dans Google Sheets, la fonction porte le même nom et s'écrit de la même façon : =VPM(B2/12;B3;-B1). Le résultat est identique.</p>
+<h2>Les pièges à éviter</h2><ul><li>N&#x27;utilisez pas le taux annuel tel quel avec une durée en mois : la mensualité obtenue serait énorme et fausse. Divisez toujours le taux par 12.</li><li>Tapez le taux avec le signe % (4%) ou sous forme décimale (0,04). Si vous tapez 4 tout court, Excel comprend 400 %.</li><li>Durée en années et durée en mois ne se mélangent pas : 20 ans s&#x27;écrivent 240, ou 20*12.</li><li>Un résultat négatif n&#x27;est pas une erreur : ajoutez le signe moins devant le montant emprunté.</li><li>La formule vaut pour un prêt à taux fixe et à mensualités constantes. Elle ne convient pas à un prêt à taux variable ni à un prêt avec différé.</li><li>La mensualité affichée est arrondie à l&#x27;écran, pas dans le calcul. Si vous la multipliez ensuite, utilisez ARRONDI pour retrouver les mêmes centimes que sur le papier.</li></ul>
+</article>
+<section><h2>D'autres astuces</h2><ol class="feuille" start="1">
+<li><span class="num" aria-hidden="true">1</span><a class="lien-astuce" href="../../astuces/modifier-cellule-f2/index.html">Modifier une cellule sans tout retaper avec la touche F2</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+<li><span class="num" aria-hidden="true">2</span><a class="lien-astuce" href="../../astuces/somme-si/index.html">Additionner selon un critère dans Excel avec SOMME.SI</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+<li><span class="num" aria-hidden="true">3</span><a class="lien-astuce" href="../../astuces/nb-si-ens/index.html">Compter selon plusieurs critères dans Excel avec NB.SI.ENS</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+</ol></section>
+<aside class="bande-pack">
+  <h2>Des tableaux déjà prêts, plutôt que de partir d'une feuille vide</h2>
+  <p>Le pack de modèles réunit vingt tableaux prêts à remplir (budget, factures, planning, stock, prêt, épargne), avec les formules
+  déjà en place. Il fonctionne dans Excel et dans Google Sheets.</p>
+  <a class="bouton" href="../../pack-modeles/index.html">Voir le contenu du pack</a>
+</aside>
+</main>
+<footer class="pied">
+  <p>Tableur Malin publie une astuce Excel ou Google Sheets par jour, en français.</p>
+  <p><a href="../../astuces/index.html">Toutes les astuces</a> <a href="../../pack-modeles/index.html">Pack de modèles</a>
+  <a href="../../mentions-legales/index.html">Mentions légales</a></p>
+  <p class="discret">Site indépendant, sans lien avec Microsoft ni Google. Excel et Google Sheets sont des marques
+  de leurs propriétaires respectifs.</p>
+</footer>
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>

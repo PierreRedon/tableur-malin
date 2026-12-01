@@ -32,7 +32,7 @@ Mode d'emploi pour la routine du jour :
 - [x] Insérer une ligne sans la souris (Ctrl + « + ») et en supprimer une (Ctrl + « - ») — inserer-ligne-ctrl-plus
 - [x] Sélectionner une ligne entière (Maj + Espace) ou une colonne entière (Ctrl + Espace) — selectionner-colonne-ctrl-espace
 - [x] Afficher toutes les formules de la feuille d'un coup (Ctrl + ") — afficher-les-formules-ctrl-guillemet
-- [ ] Modifier une cellule sans double-cliquer (F2)
+- [x] Modifier une cellule sans double-cliquer (F2) — modifier-cellule-f2
 - [ ] Rechercher et remplacer partout (Ctrl + H)
 - [ ] Insérer l'heure actuelle (Ctrl + :)
 - [ ] Mettre en pourcentage ou en euros au clavier (Ctrl + Maj + %, Ctrl + Maj + $ ou M à vérifier)
@@ -97,11 +97,11 @@ Mode d'emploi pour la routine du jour :
 - [x] Calculer la TVA : passer du HT au TTC et inversement (pack) — calculer-tva-ht-ttc
 - [x] Calculer un âge à partir d'une date de naissance (DATEDIF) — calculer-un-age
 - [x] Additionner des heures et dépasser 24 h (format [h]:mm) (pack) — additionner-des-heures
-- [ ] Calculer une mensualité de prêt (VPM) (pack)
-- [ ] SOMME.SI : additionner selon un critère
-- [ ] NB.SI.ENS : compter selon plusieurs critères
-- [ ] NBVAL, NB et NB.VIDE : compter les cellules remplies ou vides
-- [ ] SIERREUR : remplacer #N/A ou #DIV/0! par un texte propre
+- [x] Calculer une mensualité de prêt (VPM) (pack) — calculer-mensualite-pret-vpm
+- [x] SOMME.SI : additionner selon un critère — somme-si
+- [x] NB.SI.ENS : compter selon plusieurs critères — nb-si-ens
+- [x] NBVAL, NB et NB.VIDE : compter les cellules remplies ou vides — compter-cellules-remplies-nbval
+- [x] SIERREUR : remplacer #N/A ou #DIV/0! par un texte propre — sierreur
 - [ ] Comprendre les erreurs #VALEUR!, #REF!, #NOM?, #DIV/0!, #N/A
 - [ ] INDEX et EQUIV
 - [ ] GAUCHE, DROITE, STXT : extraire une partie d'un texte

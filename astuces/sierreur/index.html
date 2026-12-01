@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Remplacer #N/A ou #DIV/0! par un texte propre dans Excel avec SIERREUR | Tableur Malin</title>
+<meta name="description" content="=SIERREUR(A2/B2;&quot;&quot;) affiche le résultat du calcul, ou une cellule vide si le calcul renvoie une erreur comme #DIV/0! ou #N/A. Syntaxe, exemples avec RECHERCHEV et pièges.">
+<link rel="canonical" href="https://tableurmalin.fr/astuces/sierreur/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Tableur Malin">
+<meta property="og:title" content="Remplacer #N/A ou #DIV/0! par un texte propre dans Excel avec SIERREUR | Tableur Malin">
+<meta property="og:description" content="=SIERREUR(A2/B2;&quot;&quot;) affiche le résultat du calcul, ou une cellule vide si le calcul renvoie une erreur comme #DIV/0! ou #N/A. Syntaxe, exemples avec RECHERCHEV et pièges.">
+<meta property="og:url" content="https://tableurmalin.fr/astuces/sierreur/">
+<meta property="og:locale" content="fr_FR">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Remplacer #N/A ou #DIV/0! par un texte propre dans Excel avec SIERREUR", "description": "=SIERREUR(A2/B2;\"\") affiche le résultat du calcul, ou une cellule vide si le calcul renvoie une erreur comme #DIV/0! ou #N/A. Syntaxe, exemples avec RECHERCHEV et pièges.", "inLanguage": "fr", "datePublished": "2026-11-27", "dateModified": "2026-11-27", "mainEntityOfPage": "https://tableurmalin.fr/astuces/sierreur/", "author": {"@type": "Organization", "name": "Tableur Malin", "url": "https://tableurmalin.fr/"}, "publisher": {"@type": "Organization", "name": "Tableur Malin"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "Remplacer #N/A ou #DIV/0! par un texte propre dans Excel avec SIERREUR", "inLanguage": "fr", "step": [{"@type": "HowToStep", "position": 1, "text": "Cliquez sur la cellule qui affiche l'erreur et ouvrez-la avec F2."}, {"@type": "HowToStep", "position": 2, "text": "Juste après le signe =, tapez SIERREUR("}, {"@type": "HowToStep", "position": 3, "text": "Allez à la fin de la formule, tapez un point-virgule, puis ce qu'il faut afficher en cas d'erreur : \"\" pour une cellule vide, 0, ou un texte entre guillemets."}, {"@type": "HowToStep", "position": 4, "text": "Fermez la parenthèse et validez avec Entrée. La formule =A2/B2 est devenue =SIERREUR(A2/B2;\"\")."}, {"@type": "HowToStep", "position": 5, "text": "Recopiez la formule vers le bas : les lignes sans erreur affichent leur résultat comme avant."}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://tableurmalin.fr/"}, {"@type": "ListItem", "position": 2, "name": "Astuces", "item": "https://tableurmalin.fr/astuces/"}, {"@type": "ListItem", "position": 3, "name": "Remplacer une erreur par un texte (SIERREUR)", "item": "https://tableurmalin.fr/astuces/sierreur/"}]}</script>
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="barre">
+  <a class="marque" href="../../index.html"><span class="marque-cellule" aria-hidden="true"></span>Tableur Malin</a>
+  <nav aria-label="Navigation principale">
+    <a href="../../astuces/index.html">Astuces</a>
+    <a href="../../pack-modeles/index.html">Pack de modèles</a>
+  </nav>
+</header>
+<main id="contenu">
+<nav class="fil" aria-label="Fil d'Ariane"><a href="../../index.html">Accueil</a> / <a href="../index.html">Astuces</a></nav>
+<article class="fiche">
+<h1>Remplacer #N/A ou #DIV/0! par un texte propre dans Excel avec SIERREUR</h1>
+<p class="fiche-meta">Fonctionne dans Excel, Google Sheets. Niveau débutant.</p>
+<p class="bref">Entourez votre formule avec SIERREUR et indiquez quoi afficher en cas d&#x27;erreur : =SIERREUR(A2/B2;&quot;&quot;) affiche le résultat de la division, ou une cellule vide si B2 vaut zéro. Vous pouvez aussi afficher un texte (&quot;Introuvable&quot;) ou un nombre (0).</p>
+<h2>Les étapes</h2><ol class="etapes"><li>Cliquez sur la cellule qui affiche l'erreur et ouvrez-la avec <kbd>F2</kbd>.</li><li>Juste après le signe =, tapez SIERREUR(</li><li>Allez à la fin de la formule, tapez un point-virgule, puis ce qu'il faut afficher en cas d'erreur : "" pour une cellule vide, 0, ou un texte entre guillemets.</li><li>Fermez la parenthèse et validez avec <kbd>Entrée</kbd>. La formule =A2/B2 est devenue =SIERREUR(A2/B2;"").</li><li>Recopiez la formule vers le bas : les lignes sans erreur affichent leur résultat comme avant.</li></ol>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=SIERREUR(A2/B2;&quot;&quot;)</code><button type="button" class="copier" data-copie="=SIERREUR(A2/B2;&quot;&quot;)">Copier</button></div><figcaption>Le résultat de la division, ou une cellule vide si le calcul échoue.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=SIERREUR(A2/B2;0)</code><button type="button" class="copier" data-copie="=SIERREUR(A2/B2;0)">Copier</button></div><figcaption>Le résultat de la division, ou 0 en cas d&#x27;erreur.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=SIERREUR(RECHERCHEV(E2;A:B;2;FAUX);&quot;Introuvable&quot;)</code><button type="button" class="copier" data-copie="=SIERREUR(RECHERCHEV(E2;A:B;2;FAUX);&quot;Introuvable&quot;)">Copier</button></div><figcaption>Le résultat de la recherche, ou le mot Introuvable si la valeur n&#x27;existe pas.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=SI.NON.DISP(RECHERCHEV(E2;A:B;2;FAUX);&quot;Introuvable&quot;)</code><button type="button" class="copier" data-copie="=SI.NON.DISP(RECHERCHEV(E2;A:B;2;FAUX);&quot;Introuvable&quot;)">Copier</button></div><figcaption>Ne remplace que l&#x27;erreur #N/A et laisse voir les autres (Excel 2013 et versions suivantes).</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=SI(B2=0;&quot;&quot;;A2/B2)</code><button type="button" class="copier" data-copie="=SI(B2=0;&quot;&quot;;A2/B2)">Copier</button></div><figcaption>Autre approche pour la division : on vérifie le diviseur avant de calculer.</figcaption></figure>
+<h2>À savoir</h2><p>Un tableau rempli de #DIV/0! ou de #N/A est pénible à lire, et une seule erreur dans une colonne suffit à faire échouer le total placé en dessous. SIERREUR règle les deux problèmes. Sa syntaxe est SIERREUR(valeur; valeur_si_erreur) : la formule à surveiller, puis ce qu'il faut afficher si elle échoue. Si tout va bien, vous obtenez le résultat habituel.</p><p><strong>Quelles erreurs ?</strong> Toutes. L'aide de Microsoft donne la liste : #N/A, #VALEUR!, #REF!, #DIV/0!, #NOMBRE!, #NOM? et #NUL!.</p><p><strong>Les deux cas les plus courants.</strong> Une division dont le diviseur est encore vide ou égal à zéro (un taux, une moyenne, un prix au kilo), et une <a href="/astuces/recherchev/">RECHERCHEV</a> qui ne trouve pas la valeur cherchée et renvoie #N/A. Dans le premier cas, on affiche le plus souvent une cellule vide ; dans le second, un mot comme « Introuvable ».</p><p><strong>Vide, zéro ou texte ?</strong> Si la colonne sert ensuite à des calculs, préférez "" ou 0 à un texte. Attention toutefois : un 0 est compté dans une <a href="/astuces/calculer-une-moyenne/">moyenne</a> et la fait baisser, alors qu'une cellule affichant "" est ignorée.</p><p><strong>Ne masquez pas tout.</strong> C'est le revers de la fonction : elle cache aussi les erreurs qui signalent un vrai problème, par exemple un nom de fonction mal tapé (#NOM?) ou une colonne supprimée (#REF!). Vérifiez d'abord que la formule fonctionne sur quelques lignes, puis ajoutez SIERREUR. Avec une recherche, SI.NON.DISP est plus prudent : elle ne remplace que #N/A et laisse apparaître les autres erreurs.</p>
+<h2>Dans Google Sheets</h2><p>Dans Google Sheets, SIERREUR porte le même nom et s'écrit de la même façon. Une différence : le second argument y est facultatif. =SIERREUR(A2/B2) affiche simplement une cellule vide en cas d'erreur.</p>
+<h2>Les pièges à éviter</h2><ul><li>SIERREUR masque toutes les erreurs, y compris celles qui révèlent une faute dans la formule. Testez la formule seule avant de l&#x27;entourer.</li><li>Remplacer une erreur par 0 peut fausser une moyenne ou un minimum calculé sur la colonne. Une cellule vide (&quot;&quot;) est souvent préférable.</li><li>&quot;&quot; n&#x27;est pas une vraie cellule vide : c&#x27;est un texte de longueur nulle. Une addition directe comme =C2+1 sur cette cellule renvoie #VALEUR!, alors que SOMME l&#x27;ignore sans problème.</li><li>Le texte de remplacement se met entre guillemets, un nombre s&#x27;écrit sans guillemets.</li><li>N&#x27;entourez pas tout un tableau « par précaution » : vous ne verriez plus les erreurs le jour où une donnée manque vraiment.</li></ul>
+</article>
+<section><h2>D'autres astuces</h2><ol class="feuille" start="1">
+<li><span class="num" aria-hidden="true">1</span><a class="lien-astuce" href="../../astuces/modifier-cellule-f2/index.html">Modifier une cellule sans tout retaper avec la touche F2</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+<li><span class="num" aria-hidden="true">2</span><a class="lien-astuce" href="../../astuces/calculer-mensualite-pret-vpm/index.html">Calculer une mensualité de prêt dans Excel avec la fonction VPM</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+<li><span class="num" aria-hidden="true">3</span><a class="lien-astuce" href="../../astuces/somme-si/index.html">Additionner selon un critère dans Excel avec SOMME.SI</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+</ol></section>
+<aside class="bande-pack">
+  <h2>Des tableaux déjà prêts, plutôt que de partir d'une feuille vide</h2>
+  <p>Le pack de modèles réunit vingt tableaux prêts à remplir (budget, factures, planning, stock, prêt, épargne), avec les formules
+  déjà en place. Il fonctionne dans Excel et dans Google Sheets.</p>
+  <a class="bouton" href="../../pack-modeles/index.html">Voir le contenu du pack</a>
+</aside>
+</main>
+<footer class="pied">
+  <p>Tableur Malin publie une astuce Excel ou Google Sheets par jour, en français.</p>
+  <p><a href="../../astuces/index.html">Toutes les astuces</a> <a href="../../pack-modeles/index.html">Pack de modèles</a>
+  <a href="../../mentions-legales/index.html">Mentions légales</a></p>
+  <p class="discret">Site indépendant, sans lien avec Microsoft ni Google. Excel et Google Sheets sont des marques
+  de leurs propriétaires respectifs.</p>
+</footer>
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>

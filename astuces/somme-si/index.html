@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Additionner selon un critère dans Excel avec SOMME.SI | Tableur Malin</title>
+<meta name="description" content="La formule =SOMME.SI(A2:A20;&quot;Paris&quot;;C2:C20) additionne seulement les lignes qui répondent à un critère. Syntaxe, critères avec &gt; et &lt;, texte partiel, erreurs à éviter, Google Sheets.">
+<link rel="canonical" href="https://tableurmalin.fr/astuces/somme-si/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Tableur Malin">
+<meta property="og:title" content="Additionner selon un critère dans Excel avec SOMME.SI | Tableur Malin">
+<meta property="og:description" content="La formule =SOMME.SI(A2:A20;&quot;Paris&quot;;C2:C20) additionne seulement les lignes qui répondent à un critère. Syntaxe, critères avec &gt; et &lt;, texte partiel, erreurs à éviter, Google Sheets.">
+<meta property="og:url" content="https://tableurmalin.fr/astuces/somme-si/">
+<meta property="og:locale" content="fr_FR">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Additionner selon un critère dans Excel avec SOMME.SI", "description": "La formule =SOMME.SI(A2:A20;\"Paris\";C2:C20) additionne seulement les lignes qui répondent à un critère. Syntaxe, critères avec > et <, texte partiel, erreurs à éviter, Google Sheets.", "inLanguage": "fr", "datePublished": "2026-12-01", "dateModified": "2026-12-01", "mainEntityOfPage": "https://tableurmalin.fr/astuces/somme-si/", "author": {"@type": "Organization", "name": "Tableur Malin", "url": "https://tableurmalin.fr/"}, "publisher": {"@type": "Organization", "name": "Tableur Malin"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "Additionner selon un critère dans Excel avec SOMME.SI", "inLanguage": "fr", "step": [{"@type": "HowToStep", "position": 1, "text": "Repérez la colonne qui contient le critère (par exemple les villes, en A) et celle qui contient les nombres à additionner (les montants, en C)."}, {"@type": "HowToStep", "position": 2, "text": "Dans une cellule vide, tapez =SOMME.SI("}, {"@type": "HowToStep", "position": 3, "text": "Sélectionnez la plage du critère, A2:A20, puis tapez un point-virgule."}, {"@type": "HowToStep", "position": 4, "text": "Tapez le critère entre guillemets, \"Paris\", puis un point-virgule."}, {"@type": "HowToStep", "position": 5, "text": "Sélectionnez la plage à additionner, C2:C20, fermez la parenthèse et validez avec Entrée."}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://tableurmalin.fr/"}, {"@type": "ListItem", "position": 2, "name": "Astuces", "item": "https://tableurmalin.fr/astuces/"}, {"@type": "ListItem", "position": 3, "name": "Additionner selon un critère (SOMME.SI)", "item": "https://tableurmalin.fr/astuces/somme-si/"}]}</script>
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="barre">
+  <a class="marque" href="../../index.html"><span class="marque-cellule" aria-hidden="true"></span>Tableur Malin</a>
+  <nav aria-label="Navigation principale">
+    <a href="../../astuces/index.html">Astuces</a>
+    <a href="../../pack-modeles/index.html">Pack de modèles</a>
+  </nav>
+</header>
+<main id="contenu">
+<nav class="fil" aria-label="Fil d'Ariane"><a href="../../index.html">Accueil</a> / <a href="../index.html">Astuces</a></nav>
+<article class="fiche">
+<h1>Additionner selon un critère dans Excel avec SOMME.SI</h1>
+<p class="fiche-meta">Fonctionne dans Excel, Google Sheets. Niveau débutant.</p>
+<p class="bref">Tapez =SOMME.SI(A2:A20;&quot;Paris&quot;;C2:C20) : Excel regarde la colonne A, retient les lignes où il est écrit Paris et additionne les montants correspondants de la colonne C. Le critère se met entre guillemets, sauf s&#x27;il s&#x27;agit d&#x27;une référence de cellule.</p>
+<h2>Les étapes</h2><ol class="etapes"><li>Repérez la colonne qui contient le critère (par exemple les villes, en A) et celle qui contient les nombres à additionner (les montants, en C).</li><li>Dans une cellule vide, tapez =SOMME.SI(</li><li>Sélectionnez la plage du critère, A2:A20, puis tapez un point-virgule.</li><li>Tapez le critère entre guillemets, "Paris", puis un point-virgule.</li><li>Sélectionnez la plage à additionner, C2:C20, fermez la parenthèse et validez avec <kbd>Entrée</kbd>.</li></ol>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=SOMME.SI(A2:A20;&quot;Paris&quot;;C2:C20)</code><button type="button" class="copier" data-copie="=SOMME.SI(A2:A20;&quot;Paris&quot;;C2:C20)">Copier</button></div><figcaption>Total des montants de la colonne C pour les lignes où A contient Paris.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=SOMME.SI(A2:A20;E1;C2:C20)</code><button type="button" class="copier" data-copie="=SOMME.SI(A2:A20;E1;C2:C20)">Copier</button></div><figcaption>Le critère est lu dans la cellule E1 : changez E1, le total suit.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=SOMME.SI(C2:C20;&quot;&gt;100&quot;)</code><button type="button" class="copier" data-copie="=SOMME.SI(C2:C20;&quot;&gt;100&quot;)">Copier</button></div><figcaption>Total des montants supérieurs à 100 (la même plage sert de critère et de somme).</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=SOMME.SI(C2:C20;&quot;&gt;&quot;&amp;E1)</code><button type="button" class="copier" data-copie="=SOMME.SI(C2:C20;&quot;&gt;&quot;&amp;E1)">Copier</button></div><figcaption>Total des montants supérieurs à la valeur écrite en E1.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=SOMME.SI(A2:A20;&quot;&lt;&gt;Paris&quot;;C2:C20)</code><button type="button" class="copier" data-copie="=SOMME.SI(A2:A20;&quot;&lt;&gt;Paris&quot;;C2:C20)">Copier</button></div><figcaption>Total de toutes les lignes sauf Paris.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=SOMME.SI(A2:A20;&quot;*bois*&quot;;C2:C20)</code><button type="button" class="copier" data-copie="=SOMME.SI(A2:A20;&quot;*bois*&quot;;C2:C20)">Copier</button></div><figcaption>Total des lignes dont le texte contient « bois ».</figcaption></figure>
+<h2>À savoir</h2><p>SOMME.SI répond à une question très courante : « combien pour Paris ? », « combien pour ce client ? », « combien au-dessus de 100 € ? ». Sa syntaxe est SOMME.SI(plage; critère; [somme_plage]) : la plage où chercher, le critère, puis la plage à additionner.</p><p><strong>Le troisième argument est facultatif.</strong> S'il manque, Excel additionne les cellules de la première plage. C'est ce qui se passe dans =SOMME.SI(C2:C20;">100") : la colonne C sert à la fois de critère et de somme.</p><p><strong>Écrire le critère.</strong> Un texte ou une comparaison se met entre guillemets : "Paris", ">100", "<>0". Un nombre seul et une référence de cellule s'écrivent sans guillemets : 100, E1. Pour comparer avec une cellule, collez l'opérateur et la référence avec le signe & : ">"&E1. Si vous écrivez ">E1", Excel cherche le texte E1 et ne trouve rien.</p><p><strong>Texte partiel.</strong> L'astérisque remplace n'importe quelle suite de caractères et le point d'interrogation un seul caractère : "*bois*" retient « Table en bois » comme « Boiserie ». Majuscules et minuscules ne comptent pas : "paris" et "Paris" donnent le même total.</p><p><strong>Plusieurs critères ?</strong> SOMME.SI n'en accepte qu'un. Pour « Paris et le mois de mars », passez à <a href="/astuces/somme-si-ens/">SOMME.SI.ENS</a>, où la plage à additionner se place en premier. Pour compter les lignes au lieu d'additionner, c'est <a href="/astuces/compter-cellules-nb-si/">NB.SI</a>.</p>
+<h2>Dans Google Sheets</h2><p>Dans Google Sheets, SOMME.SI porte le même nom et prend les mêmes arguments dans le même ordre. Les guillemets, les opérateurs et les caractères * et ? fonctionnent de la même façon.</p>
+<h2>Les pièges à éviter</h2><ul><li>Les deux plages doivent avoir la même taille et commencer à la même ligne : A2:A20 avec C2:C20, pas avec C3:C21. Sinon le total correspond aux mauvaises lignes, sans message d&#x27;erreur.</li><li>Un total à 0 vient souvent d&#x27;une espace en trop dans les données (« Paris » suivi d&#x27;une espace) ou de nombres enregistrés comme du texte, alignés à gauche dans leur cellule.</li><li>N&#x27;oubliez pas les guillemets autour d&#x27;une comparaison : &quot;&gt;100&quot; et non &gt;100.</li><li>Avec une cellule, l&#x27;opérateur reste entre guillemets et la référence en dehors : &quot;&gt;&quot;&amp;E1.</li><li>Pour chercher un vrai astérisque ou un vrai point d&#x27;interrogation, faites-le précéder d&#x27;un tilde : &quot;~*&quot;.</li><li>Attention à l&#x27;ordre des arguments si vous passez à SOMME.SI.ENS : la plage à additionner y vient en premier, alors qu&#x27;elle est en dernier dans SOMME.SI.</li></ul>
+</article>
+<section><h2>D'autres astuces</h2><ol class="feuille" start="1">
+<li><span class="num" aria-hidden="true">1</span><a class="lien-astuce" href="../../astuces/modifier-cellule-f2/index.html">Modifier une cellule sans tout retaper avec la touche F2</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+<li><span class="num" aria-hidden="true">2</span><a class="lien-astuce" href="../../astuces/calculer-mensualite-pret-vpm/index.html">Calculer une mensualité de prêt dans Excel avec la fonction VPM</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+<li><span class="num" aria-hidden="true">3</span><a class="lien-astuce" href="../../astuces/nb-si-ens/index.html">Compter selon plusieurs critères dans Excel avec NB.SI.ENS</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+</ol></section>
+<aside class="bande-pack">
+  <h2>Des tableaux déjà prêts, plutôt que de partir d'une feuille vide</h2>
+  <p>Le pack de modèles réunit vingt tableaux prêts à remplir (budget, factures, planning, stock, prêt, épargne), avec les formules
+  déjà en place. Il fonctionne dans Excel et dans Google Sheets.</p>
+  <a class="bouton" href="../../pack-modeles/index.html">Voir le contenu du pack</a>
+</aside>
+</main>
+<footer class="pied">
+  <p>Tableur Malin publie une astuce Excel ou Google Sheets par jour, en français.</p>
+  <p><a href="../../astuces/index.html">Toutes les astuces</a> <a href="../../pack-modeles/index.html">Pack de modèles</a>
+  <a href="../../mentions-legales/index.html">Mentions légales</a></p>
+  <p class="discret">Site indépendant, sans lien avec Microsoft ni Google. Excel et Google Sheets sont des marques
+  de leurs propriétaires respectifs.</p>
+</footer>
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>
