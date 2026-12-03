@@ -39,6 +39,157 @@ PACK_MODELES = [
 
 ASTUCES = [
     {
+        "slug": "rechercher-remplacer-ctrl-h",
+        "titre": "Rechercher et remplacer un mot partout avec Ctrl + H",
+        "court": "Rechercher et remplacer avec Ctrl + H",
+        "description": "Ctrl + H ouvre la boîte Rechercher et remplacer : tapez l'ancien texte, le nouveau, puis "
+                       "cliquez sur Remplacer tout. Fonctionne dans Excel et Google Sheets.",
+        "bref": "Appuyez sur Ctrl + H, tapez dans « Rechercher » le texte à changer et, dans « Remplacer par », le "
+                "nouveau texte, puis cliquez sur « Remplacer tout » : toutes les cellules concernées sont "
+                "modifiées d'un coup. Dans Google Sheets, le raccourci est aussi Ctrl + H sous Windows.",
+        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2026-12-03",
+        "video": "rechercher-remplacer-ctrl-h",
+        "etapes": [
+            "Cliquez dans votre tableau. Pour limiter le changement à certaines cellules, sélectionnez-les d'abord.",
+            "Appuyez sur <kbd>Ctrl</kbd> + <kbd>H</kbd> : la boîte « Rechercher et remplacer » s'ouvre, sur l'onglet « Remplacer » dans Excel.",
+            "Dans « Rechercher », tapez le texte à changer, par exemple <kbd>2025</kbd>.",
+            "Dans « Remplacer par », tapez le nouveau texte, par exemple <kbd>2026</kbd>.",
+            "Pour vérifier avant de tout changer, cliquez sur « Suivant » dans Excel : la première cellule trouvée est sélectionnée. Puis « Remplacer » change une cellule à la fois.",
+            "Quand vous êtes sûr(e), cliquez sur « Remplacer tout » : toutes les cellules concernées sont modifiées d'un coup.",
+        ],
+        "formules": [],
+        "texte": "<p>Une année à mettre à jour, un nom de client qui change, une abréviation à écrire en toutes "
+                 "lettres : corriger cellule après cellule est long et on en oublie toujours une. La boîte "
+                 "« Rechercher et remplacer » fait le travail en une seule opération sur toute la feuille.</p>"
+                 "<p><strong>Où chercher ?</strong> Dans Excel, cliquez sur « Options » pour afficher les réglages. "
+                 "La liste « Dans » permet de choisir « Feuille » ou « Classeur » (tous les onglets). Si vous avez "
+                 "sélectionné des cellules avant d'ouvrir la boîte, seules ces cellules sont concernées.</p>"
+                 "<p><strong>Majuscules et cellule entière.</strong> Dans les options d'Excel, la case "
+                 "« Respecter la casse » distingue « Paris » de « paris ». La case « Correspondre à l'intégralité "
+                 "du contenu de la cellule » ne change que les cellules qui contiennent exactement le texte "
+                 "cherché, et pas celles où il n'est qu'un morceau.</p>"
+                 "<p><strong>Rechercher sans remplacer.</strong> <kbd>Ctrl</kbd> + <kbd>F</kbd> ouvre la même boîte "
+                 "sur l'onglet « Rechercher ». Pratique pour retrouver une cellule dans un grand tableau.</p>"
+                 "<p><strong>Sur Mac.</strong> Dans Excel pour Mac, le raccourci indiqué par Microsoft est aussi "
+                 "<kbd>Ctrl</kbd> + <kbd>H</kbd>. Dans Google Sheets sur Mac, c'est <kbd>Cmd</kbd> + "
+                 "<kbd>Maj</kbd> + <kbd>H</kbd>.</p>",
+        "sheets": "<p>Dans Google Sheets, <kbd>Ctrl</kbd> + <kbd>H</kbd> (sous Windows et ChromeOS) ouvre aussi la "
+                  "boîte « Rechercher et remplacer », avec les boutons « Remplacer » et « Tout remplacer ». Sur "
+                  "Mac, le raccourci est <kbd>Cmd</kbd> + <kbd>Maj</kbd> + <kbd>H</kbd>. La boîte propose "
+                  "notamment « Respecter la casse » ; les autres options et la liste qui choisit la zone "
+                  "(feuille, toutes les feuilles ou plage) sont à repérer directement dans la boîte, leur libellé "
+                  "pouvant varier.</p>",
+        "pieges": [
+            "« Remplacer tout » ne demande pas de confirmation. Si le résultat ne vous convient pas, annulez tout de suite avec Ctrl + Z.",
+            "Un texte court est souvent contenu dans d'autres mots : remplacer « art » changera aussi « départ » et « Martin ». Cochez « Correspondre à l'intégralité du contenu de la cellule » ou vérifiez avec « Suivant » d'abord.",
+            "Excel garde en mémoire les réglages de la dernière recherche : ouvrez « Options » pour contrôler que rien n'est coché par erreur.",
+            "Le remplacement agit sur toute la feuille si une seule cellule est sélectionnée. Sélectionnez la zone voulue avant d'ouvrir la boîte pour ne pas toucher au reste.",
+        ],
+    },
+    {
+        "slug": "heure-actuelle-raccourci",
+        "titre": "Insérer l'heure actuelle dans une cellule avec Ctrl + Maj + ;",
+        "court": "Insérer l'heure actuelle avec Ctrl + Maj + ;",
+        "description": "Le raccourci Ctrl + Maj + ; inscrit l'heure actuelle dans une cellule Excel ou Google Sheets, "
+                       "sans formule. Une heure fixe, qui ne change plus, contrairement à =MAINTENANT().",
+        "bref": "Cliquez dans la cellule, puis appuyez sur Ctrl + Maj + ; (les touches Ctrl, Maj et point-virgule "
+                "ensemble) : l'heure actuelle s'inscrit. Validez avec Entrée. Cette heure reste fixe : elle ne "
+                "changera plus.",
+        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2026-12-03",
+        "video": "heure-actuelle-raccourci",
+        "etapes": [
+            "Cliquez dans la cellule où l'heure doit apparaître.",
+            "Maintenez <kbd>Ctrl</kbd> et <kbd>Maj</kbd> enfoncées, puis appuyez sur la touche <kbd>;</kbd> (point-virgule). L'heure actuelle s'inscrit dans la cellule.",
+            "Validez avec <kbd>Entrée</kbd>.",
+        ],
+        "formules": [("=MAINTENANT()", "L'autre méthode : cette formule donne la date et l'heure du moment. Elle est recalculée de temps en temps, donc l'heure affichée ne reste pas fixe.")],
+        "texte": "<p>Le raccourci inscrit l'heure du moment comme si vous l'aviez tapée à la main. C'est ce qu'il "
+                 "faut pour noter l'heure d'un appel, d'une livraison, d'un passage ou d'une intervention : "
+                 "l'heure ne doit plus bouger ensuite.</p>"
+                 "<p>La formule =MAINTENANT() fait autre chose : elle affiche la date et l'heure de l'horloge de "
+                 "l'ordinateur et se met à jour quand la feuille est recalculée ou rouverte. Microsoft précise "
+                 "que ces cellules ne sont pas mises à jour en continu. Elle sert pour un calcul qui dépend du "
+                 "moment présent, pas pour garder la trace d'un événement.</p>"
+                 "<p><strong>La date, c'est le même principe.</strong> Pour la date du jour, le raccourci est "
+                 "<kbd>Ctrl</kbd> + <kbd>;</kbd> : voyez "
+                 "<a href=\"/astuces/date-du-jour-ctrl-point-virgule/\">insérer la date du jour</a>. Pour avoir la "
+                 "date et l'heure dans la même cellule, Microsoft indique de saisir la date, de taper une espace, "
+                 "puis d'insérer l'heure.</p>"
+                 "<p><strong>Et pour calculer ensuite ?</strong> Une heure saisie ainsi est une vraie heure, "
+                 "avec laquelle on peut compter. Pour additionner des heures, voyez "
+                 "<a href=\"/astuces/additionner-des-heures/\">additionner des heures dans Excel</a>.</p>"
+                 "<p><strong>Sur Mac.</strong> Le raccourci peut différer selon la version d'Excel. Si "
+                 "Ctrl + Maj + ; ne répond pas, essayez avec la touche Contrôle ou la touche Commande ; à défaut, "
+                 "la formule =MAINTENANT() fonctionne partout.</p>",
+        "sheets": "<p>Dans Google Sheets, sur Windows et Chrome OS, l'aide de Google indique "
+                  "<kbd>Ctrl</kbd> + <kbd>Maj</kbd> + <kbd>;</kbd> pour insérer l'heure, <kbd>Ctrl</kbd> + "
+                  "<kbd>;</kbd> pour la date et <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>Maj</kbd> + <kbd>;</kbd> "
+                  "pour la date et l'heure en une seule fois. La formule =MAINTENANT() existe aussi.</p>",
+        "pieges": [
+            "Ne confondez pas avec =MAINTENANT() : une heure saisie avec cette formule peut avoir changé à la prochaine ouverture du fichier. Pour noter l'heure d'un événement, utilisez le raccourci.",
+            "Si la cellule affiche un nombre décimal comme 0,6 au lieu d'une heure, elle est au format Nombre. Faites un clic droit, choisissez Format de cellule, puis la catégorie Heure.",
+            "Le raccourci utilise l'horloge de votre ordinateur : si elle est à une mauvaise heure, la cellule le sera aussi.",
+            "La touche ; est celle du point-virgule. Si Maj la transforme en autre caractère sur votre clavier, c'est bien la touche qui compte : appuyez sur celle qui porte le point-virgule, avec Ctrl et Maj.",
+            "Le raccourci agit sur la cellule sélectionnée ou en cours de saisie. Si rien ne se passe, vérifiez que vous n'êtes pas dans une autre fenêtre ou dans une zone de recherche.",
+        ],
+    },
+    {
+        "slug": "suite-jours-poignee-recopie",
+        "titre": "Créer une suite de jours ou de nombres en tirant la poignée de recopie",
+        "court": "Créer une suite avec la poignée de recopie",
+        "description": "Tapez « Lundi » dans une cellule, tirez le petit carré vert vers le bas : Excel écrit mardi, "
+                       "mercredi, jeudi… tout seul. Même principe pour les mois et pour 1, 2, 3.",
+        "bref": "Tapez « Lundi » dans une cellule, puis tirez vers le bas le petit carré situé en bas à droite de la "
+                "cellule : Excel écrit mardi, mercredi, jeudi, et ainsi de suite. Pour une suite de nombres (1, 2, 3), "
+                "tapez les deux premiers, sélectionnez-les, puis tirez la poignée.",
+        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2026-12-03",
+        "video": "suite-jours-poignee-recopie",
+        "etapes": [
+            "Tapez le premier élément dans une cellule, par exemple « Lundi » ou « Janvier », puis validez avec <kbd>Entrée</kbd>.",
+            "Cliquez de nouveau sur cette cellule : un petit carré apparaît dans son angle inférieur droit. C'est la poignée de recopie.",
+            "Placez le pointeur sur ce carré : il devient une fine croix noire.",
+            "Maintenez le clic et tirez vers le bas (ou vers la droite) jusqu'à la dernière cellule à remplir, puis relâchez : la suite s'écrit toute seule.",
+            "Pour une suite de nombres, tapez les deux premiers (par exemple 1 et 2) dans deux cellules voisines, sélectionnez-les ensemble, puis tirez la poignée : Excel reprend l'écart entre les deux valeurs.",
+        ],
+        "formules": [],
+        "texte": "<p>Écrire à la main les sept jours de la semaine, les douze mois de l'année ou une numérotation de "
+                 "1 à 50 est long, et on finit toujours par faire une faute. Le petit carré situé dans l'angle d'une "
+                 "cellule sélectionnée, la poignée de recopie, sait continuer une série à votre place.</p>"
+                 "<p><strong>Jours et mois.</strong> Dans Excel, une seule cellule de départ suffit : tapez « Lundi », "
+                 "tirez la poignée, et vous obtenez mardi, mercredi, jeudi… Une fois arrivé à dimanche, la série "
+                 "recommence à lundi. Il en va de même pour les mois. Pour sauter un jour sur deux, Microsoft "
+                 "indique de taper deux jours de départ, par exemple lundi et mercredi, avant de tirer.</p>"
+                 "<p><strong>Nombres.</strong> Pour obtenir 2, 4, 6, 8…, tapez 2 et 4 dans deux cellules voisines, "
+                 "sélectionnez-les, puis tirez la poignée. L'écart entre les deux premières valeurs devient le pas de "
+                 "la série. Le même procédé fonctionne pour 1, 2, 3, 4…</p>"
+                 "<p><strong>Dates.</strong> Avec une date de départ, Excel affiche un petit bouton d'options à la "
+                 "fin de la recopie. Selon les versions, il propose notamment « Remplir les jours », « Remplir les "
+                 "jours de la semaine » (les samedis et dimanches sont alors sautés), « Remplir les mois » et "
+                 "« Remplir les années », ainsi que « Copier les cellules » si vous préférez recopier la même valeur "
+                 "partout.</p>"
+                 "<p><strong>Une seule colonne ou une seule ligne à la fois.</strong> On ne peut tirer la poignée que "
+                 "dans une direction : vers le bas ou le haut, ou bien vers la droite ou la gauche.</p>"
+                 "<p><strong>Et pour les formules ?</strong> La même poignée recopie aussi les formules, en "
+                 "adaptant les références. Voyez "
+                 "<a href=\"/astuces/recopier-formule-double-clic/\">le double-clic sur la poignée</a> pour remplir "
+                 "toute une colonne d'un coup, ou "
+                 "<a href=\"/astuces/recopier-vers-le-bas-ctrl-d/\">Ctrl + D</a> pour recopier vers le bas au "
+                 "clavier.</p>",
+        "sheets": "<p>Google Sheets propose la même poignée : un petit carré bleu dans l'angle de la cellule "
+                  "sélectionnée. L'aide de Google recommande de saisir au moins deux valeurs consécutives dans deux "
+                  "cellules voisines, de les sélectionner, puis de tirer le carré : si les valeurs forment une suite "
+                  "de nombres ou de dates, Sheets la prolonge, sinon il répète les valeurs. Pour les jours de la "
+                  "semaine, tapez donc « Lundi » et « Mardi » avant de tirer. Les noms de jours en français n'étant pas "
+                  "mentionnés dans l'aide, faites un essai sur quelques cellules avant de vous y fier.</p>",
+        "pieges": [
+            "Si la même valeur est recopiée partout au lieu de former une suite, tapez deux valeurs de départ (1 et 2, par exemple), sélectionnez-les ensemble, puis tirez de nouveau.",
+            "Si la poignée n'apparaît pas, vérifiez dans les options d'Excel (Fichier, Options, Options avancées) que la poignée de recopie et le glisser-déplacer des cellules sont activés.",
+            "Tirer la poignée écrase le contenu des cellules d'arrivée : vérifiez qu'elles sont vides avant de relâcher.",
+            "Un texte qui n'est pas dans une liste connue d'Excel (« Dossier A », par exemple) est simplement recopié tel quel. Un texte suivi d'un nombre (« Projet 1 ») est en général prolongé en « Projet 2 », « Projet 3 ».",
+            "Si la suite ne continue pas comme prévu, utilisez le bouton d'options qui apparaît à côté des cellules recopiées pour choisir entre copier les cellules et remplir la série.",
+        ],
+    },
+    {
         "slug": "modifier-cellule-f2",
         "titre": "Modifier une cellule sans tout retaper avec la touche F2",
         "court": "Modifier une cellule avec F2",
@@ -1841,6 +1992,7 @@ ASTUCES = [
         "bref": "Pendant que vous écrivez dans la cellule, appuyez sur Alt + Entrée à l'endroit où le texte doit passer "
                 "à la ligne. Dans Google Sheets, le raccourci est Ctrl + Entrée.",
         "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2026-11-13",
+        "video": "retour-ligne-alt-entree",
         "etapes_excel": True,
         "etapes": [
             "Double-cliquez dans la cellule (ou sélectionnez-la et appuyez sur <kbd>F2</kbd>) pour modifier son contenu.",

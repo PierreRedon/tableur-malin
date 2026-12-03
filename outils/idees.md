@@ -33,11 +33,11 @@ Mode d'emploi pour la routine du jour :
 - [x] Sélectionner une ligne entière (Maj + Espace) ou une colonne entière (Ctrl + Espace) — selectionner-colonne-ctrl-espace
 - [x] Afficher toutes les formules de la feuille d'un coup (Ctrl + ") — afficher-les-formules-ctrl-guillemet
 - [x] Modifier une cellule sans double-cliquer (F2) — modifier-cellule-f2
-- [ ] Rechercher et remplacer partout (Ctrl + H)
-- [ ] Insérer l'heure actuelle (Ctrl + :)
+- [x] Rechercher et remplacer partout (Ctrl + H) — rechercher-remplacer-ctrl-h
+- [x] Insérer l'heure actuelle (Ctrl + :) — heure-actuelle-raccourci
 - [ ] Mettre en pourcentage ou en euros au clavier (Ctrl + Maj + %, Ctrl + Maj + $ ou M à vérifier)
 - [ ] Ouvrir Format de cellule (Ctrl + 1 du pavé alphabétique)
-- [ ] Poignée de recopie : créer une suite 1, 2, 3 ou lundi, mardi, mercredi
+- [x] Poignée de recopie : créer une suite 1, 2, 3 ou lundi, mardi, mercredi — suite-jours-poignee-recopie
 - [ ] Poignée de recopie : tous les jours ouvrés, ou tous les mois
 - [ ] Déplacer une colonne en la faisant glisser avec Maj
 - [ ] Inverser lignes et colonnes (Collage spécial, Transposer)
@@ -54,7 +54,7 @@ Mode d'emploi pour la routine du jour :
 - [ ] Liste déroulante (version vidéo de la page liste-deroulante) (pack)
 - [ ] Supprimer les doublons (version vidéo de la page supprimer-les-doublons)
 - [ ] Bloquer une cellule avec F4 dans une formule (version vidéo de bloquer-cellule-formule-dollar-f4)
-- [ ] Retour à la ligne dans une cellule Alt + Entrée (version vidéo)
+- [x] Retour à la ligne dans une cellule Alt + Entrée (version vidéo) — retour-ligne-alt-entree
 - [ ] Séparer une colonne en deux (Données, Convertir)
 - [ ] Analyse rapide (Ctrl + Q) : totaux et graphiques proposés
 - [ ] Ligne des totaux d'un tableau en un clic
