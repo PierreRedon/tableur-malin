@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comprendre les erreurs d&#x27;Excel : #VALEUR!, #REF!, #NOM?, #DIV/0!, #N/A et les autres | Tableur Malin</title>
+<meta name="description" content="Ce que veut dire chaque erreur d&#x27;Excel (#VALEUR!, #REF!, #NOM?, #DIV/0!, #N/A, #NOMBRE!, #NUL!, ####), sa cause la plus fréquente et la façon de la corriger, avec des exemples.">
+<link rel="canonical" href="https://tableurmalin.fr/astuces/comprendre-les-erreurs-excel/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Tableur Malin">
+<meta property="og:title" content="Comprendre les erreurs d&#x27;Excel : #VALEUR!, #REF!, #NOM?, #DIV/0!, #N/A et les autres | Tableur Malin">
+<meta property="og:description" content="Ce que veut dire chaque erreur d&#x27;Excel (#VALEUR!, #REF!, #NOM?, #DIV/0!, #N/A, #NOMBRE!, #NUL!, ####), sa cause la plus fréquente et la façon de la corriger, avec des exemples.">
+<meta property="og:url" content="https://tableurmalin.fr/astuces/comprendre-les-erreurs-excel/">
+<meta property="og:locale" content="fr_FR">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Comprendre les erreurs d'Excel : #VALEUR!, #REF!, #NOM?, #DIV/0!, #N/A et les autres", "description": "Ce que veut dire chaque erreur d'Excel (#VALEUR!, #REF!, #NOM?, #DIV/0!, #N/A, #NOMBRE!, #NUL!, ####), sa cause la plus fréquente et la façon de la corriger, avec des exemples.", "inLanguage": "fr", "datePublished": "2026-12-04", "dateModified": "2026-12-04", "mainEntityOfPage": "https://tableurmalin.fr/astuces/comprendre-les-erreurs-excel/", "author": {"@type": "Organization", "name": "Tableur Malin", "url": "https://tableurmalin.fr/"}, "publisher": {"@type": "Organization", "name": "Tableur Malin"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "Comprendre les erreurs d'Excel : #VALEUR!, #REF!, #NOM?, #DIV/0!, #N/A et les autres", "inLanguage": "fr", "step": [{"@type": "HowToStep", "position": 1, "text": "Lisez le code affiché dans la cellule : il indique la famille du problème (voir la liste plus bas)."}, {"@type": "HowToStep", "position": 2, "text": "Cliquez sur la cellule et regardez la formule dans la barre de formule, ou ouvrez-la avec F2 : Excel colore chaque cellule utilisée par la formule."}, {"@type": "HowToStep", "position": 3, "text": "Cliquez sur le petit losange jaune à point d'exclamation qui apparaît à côté de la cellule : Excel y résume la cause et propose de l'aide."}, {"@type": "HowToStep", "position": 4, "text": "Si la formule est longue, ouvrez l'onglet Formules, groupe Audit de formules, puis « Évaluer la formule » : le calcul se déroule pas à pas et vous voyez à quel moment l'erreur apparaît."}, {"@type": "HowToStep", "position": 5, "text": "Corrigez la cause (une cellule vide, un texte à la place d'un nombre, un nom mal tapé). Ne masquez l'erreur qu'ensuite, et seulement si elle est normale."}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://tableurmalin.fr/"}, {"@type": "ListItem", "position": 2, "name": "Astuces", "item": "https://tableurmalin.fr/astuces/"}, {"@type": "ListItem", "position": 3, "name": "Comprendre les erreurs #VALEUR!, #REF!, #NOM?, #DIV/0!, #N/A", "item": "https://tableurmalin.fr/astuces/comprendre-les-erreurs-excel/"}]}</script>
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="barre">
+  <a class="marque" href="../../index.html"><span class="marque-cellule" aria-hidden="true"></span>Tableur Malin</a>
+  <nav aria-label="Navigation principale">
+    <a href="../../astuces/index.html">Astuces</a>
+    <a href="../../pack-modeles/index.html">Pack de modèles</a>
+  </nav>
+</header>
+<main id="contenu">
+<nav class="fil" aria-label="Fil d'Ariane"><a href="../../index.html">Accueil</a> / <a href="../index.html">Astuces</a></nav>
+<article class="fiche">
+<h1>Comprendre les erreurs d&#x27;Excel : #VALEUR!, #REF!, #NOM?, #DIV/0!, #N/A et les autres</h1>
+<p class="fiche-meta">Fonctionne dans Excel, Google Sheets. Niveau débutant.</p>
+<p class="bref">Chaque code d&#x27;erreur désigne un problème précis : #DIV/0! une division par zéro ou par une cellule vide, #N/A une valeur introuvable, #NOM? un nom de fonction mal écrit, #REF! une cellule supprimée, #VALEUR! du texte là où il faut un nombre. Quant à ####, ce n&#x27;est pas une erreur de calcul : la colonne est trop étroite.</p>
+<h2>Les étapes</h2><ol class="etapes"><li>Lisez le code affiché dans la cellule : il indique la famille du problème (voir la liste plus bas).</li><li>Cliquez sur la cellule et regardez la formule dans la barre de formule, ou ouvrez-la avec <kbd>F2</kbd> : Excel colore chaque cellule utilisée par la formule.</li><li>Cliquez sur le petit losange jaune à point d'exclamation qui apparaît à côté de la cellule : Excel y résume la cause et propose de l'aide.</li><li>Si la formule est longue, ouvrez l'onglet Formules, groupe Audit de formules, puis « Évaluer la formule » : le calcul se déroule pas à pas et vous voyez à quel moment l'erreur apparaît.</li><li>Corrigez la cause (une cellule vide, un texte à la place d'un nombre, un nom mal tapé). Ne masquez l'erreur qu'ensuite, et seulement si elle est normale.</li></ol>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=A2/B2</code><button type="button" class="copier" data-copie="=A2/B2">Copier</button></div><figcaption>#DIV/0! si B2 est vide ou vaut 0.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=RECHERCHEV(E2;A:B;2;FAUX)</code><button type="button" class="copier" data-copie="=RECHERCHEV(E2;A:B;2;FAUX)">Copier</button></div><figcaption>#N/A si la valeur de E2 n&#x27;existe pas dans la colonne A.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=SOMM(A1:A5)</code><button type="button" class="copier" data-copie="=SOMM(A1:A5)">Copier</button></div><figcaption>#NOM? : le nom de la fonction est mal écrit (SOMME).</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=A2+B2</code><button type="button" class="copier" data-copie="=A2+B2">Copier</button></div><figcaption>#VALEUR! si l&#x27;une des deux cellules contient du texte, même un simple espace.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=SOMME(A1:A5 C1:C5)</code><button type="button" class="copier" data-copie="=SOMME(A1:A5 C1:C5)">Copier</button></div><figcaption>#NUL! : il manque le point-virgule entre les deux plages.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=10^400</code><button type="button" class="copier" data-copie="=10^400">Copier</button></div><figcaption>#NOMBRE! : le résultat est trop grand pour Excel.</figcaption></figure>
+<h2>À savoir</h2><p>Une erreur n'est pas une panne : c'est un message. Excel remplace le résultat par un code commençant par # pour dire quel genre de problème il a rencontré. Voici ce que signifie chacun, d'après l'aide de Microsoft, et comment réagir.</p><p><strong>#DIV/0! : division par zéro.</strong> La formule divise par 0 ou par une cellule vide. C'est fréquent dans un tableau pas encore rempli. Complétez le diviseur ou prévoyez le cas avec <a href="/astuces/fonction-si/">SI</a> : =SI(B2=0;"";A2/B2).</p><p><strong>#N/A : valeur non disponible.</strong> Une fonction de recherche (<a href="/astuces/recherchev/">RECHERCHEV</a>, <a href="/astuces/recherchex-remplacer-recherchev/">RECHERCHEX</a>, EQUIV) n'a pas trouvé ce qu'elle cherchait. Vérifiez l'orthographe, les espaces en trop et le format : un nombre stocké comme texte n'est pas reconnu comme le même nombre.</p><p><strong>#NOM? : texte non reconnu.</strong> Excel ne reconnaît pas un mot de la formule. Le plus souvent, le nom de la fonction est mal tapé (SOMM au lieu de SOMME) ou écrit en anglais dans un Excel en français. Autres causes citées par Microsoft : un texte sans guillemets, ou les deux-points oubliés dans une plage (A1A5 au lieu de A1:A5). Pour l'éviter, choisissez la fonction dans la liste qu'Excel propose pendant la saisie.</p><p><strong>#REF! : référence non valide.</strong> La formule visait une cellule qui n'existe plus, en général parce qu'une ligne, une colonne ou une feuille a été supprimée. Si cela vient d'arriver, annulez avec <kbd>Ctrl</kbd> + <kbd>Z</kbd>. Sinon, il faut réécrire la référence dans la formule.</p><p><strong>#VALEUR! : mauvais type de donnée.</strong> La formule attend un nombre et reçoit du texte : =A2+B2 échoue si B2 contient « dix », un espace ou un nombre saisi comme texte. Corrigez la cellule fautive, ou utilisez une fonction qui ignore le texte, comme SOMME à la place d'une suite de +.</p><p><strong>#NOMBRE! : nombre impossible.</strong> Le résultat est trop grand ou trop petit pour Excel, ou une fonction de calcul financier comme TRI ou TAUX ne trouve pas de résultat.</p><p><strong>#NUL! : plages qui ne se croisent pas.</strong> Rare. Un espace s'est glissé entre deux plages à la place du point-virgule ou des deux-points.</p><p><strong>#### : colonne trop étroite.</strong> Le nombre ou la date ne tient pas dans la colonne. <a href="/astuces/ajuster-largeur-colonne-double-clic/">Élargissez-la d'un double-clic</a>. Si les # restent, la cellule contient une date ou une heure négative.</p><p><strong>Faut-il masquer les erreurs ?</strong> Seulement celles qui sont normales, comme une division en attente de données. <a href="/astuces/sierreur/">SIERREUR</a> les remplace par un texte ou une cellule vide, mais elle cache aussi les vraies fautes : corrigez d'abord, masquez ensuite.</p>
+<h2>Dans Google Sheets</h2><p>Google Sheets signale les mêmes familles de problèmes avec des codes très proches (#DIV/0!, #N/A, #REF!, etc.). Le plus pratique : placez le pointeur de la souris sur la cellule en erreur, repérée par un petit triangle rouge dans son coin. Une bulle explique la cause en toutes lettres. SIERREUR y fonctionne de la même façon.</p>
+<h2>Les pièges à éviter</h2><ul><li>Une seule cellule en erreur suffit à faire échouer la somme ou la moyenne de toute la colonne : cherchez la première erreur, pas la dernière.</li><li>Une cellule qui semble vide peut contenir un espace : c&#x27;est du texte, et elle provoque #VALEUR! dans une addition.</li><li>#REF! ne se répare pas en recréant la colonne supprimée : la formule a perdu sa référence, il faut la réécrire (ou annuler tout de suite avec Ctrl + Z).</li><li>Dans un Excel en français, les fonctions s&#x27;écrivent en français et les arguments se séparent par un point-virgule : =SUM(A1,A5) renvoie #NOM? ou un message d&#x27;erreur.</li><li>#### n&#x27;est pas une erreur de formule : n&#x27;y touchez pas, élargissez la colonne.</li><li>N&#x27;entourez pas toutes vos formules de SIERREUR par précaution : vous ne verriez plus les erreurs le jour où une donnée manque vraiment.</li></ul>
+</article>
+<section><h2>D'autres astuces</h2><ol class="feuille" start="1">
+<li><span class="num" aria-hidden="true">1</span><a class="lien-astuce" href="../../astuces/format-pourcentage-raccourci/index.html">Mettre des nombres en pourcentage avec Ctrl + Maj + % (et en euros avec Ctrl + M)</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+<li><span class="num" aria-hidden="true">2</span><a class="lien-astuce" href="../../astuces/rechercher-remplacer-ctrl-h/index.html">Rechercher et remplacer un mot partout avec Ctrl + H</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+<li><span class="num" aria-hidden="true">3</span><a class="lien-astuce" href="../../astuces/heure-actuelle-raccourci/index.html">Insérer l&#x27;heure actuelle dans une cellule avec Ctrl + Maj + ;</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+</ol></section>
+<aside class="bande-pack">
+  <h2>Des tableaux déjà prêts, plutôt que de partir d'une feuille vide</h2>
+  <p>Le pack de modèles réunit vingt tableaux prêts à remplir (budget, factures, planning, stock, prêt, épargne), avec les formules
+  déjà en place. Il fonctionne dans Excel et dans Google Sheets.</p>
+  <a class="bouton" href="../../pack-modeles/index.html">Voir le contenu du pack</a>
+</aside>
+</main>
+<footer class="pied">
+  <p>Tableur Malin publie une astuce Excel ou Google Sheets par jour, en français.</p>
+  <p><a href="../../astuces/index.html">Toutes les astuces</a> <a href="../../pack-modeles/index.html">Pack de modèles</a>
+  <a href="../../mentions-legales/index.html">Mentions légales</a></p>
+  <p class="discret">Site indépendant, sans lien avec Microsoft ni Google. Excel et Google Sheets sont des marques
+  de leurs propriétaires respectifs.</p>
+</footer>
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>

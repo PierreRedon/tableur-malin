@@ -39,6 +39,142 @@ PACK_MODELES = [
 
 ASTUCES = [
     {
+        "slug": "format-pourcentage-raccourci",
+        "titre": "Mettre des nombres en pourcentage avec Ctrl + Maj + % (et en euros avec Ctrl + M)",
+        "court": "Mettre en pourcentage avec Ctrl + Maj + %",
+        "description": "Sélectionnez les cellules et appuyez sur Ctrl + Maj + % : 0,2 s'affiche 20 %. Dans Excel sur "
+                       "un clavier français, Ctrl + M donne le format monétaire. Équivalents Google Sheets et pièges.",
+        "bref": "Sélectionnez les cellules, puis appuyez sur Ctrl + Maj + % : 0,2 s'affiche 20 %, sans rien retaper. "
+                "Pour afficher des montants en euros dans Excel sur un clavier français, le raccourci est Ctrl + M. "
+                "Dans Google Sheets, l'aide de Google indique Ctrl + Maj + 5 pour le pourcentage et Ctrl + Maj + 4 "
+                "pour la devise.",
+        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2026-12-04",
+        "video": "format-pourcentage-raccourci", "etapes_excel": True,
+        "etapes": [
+            "Sélectionnez les cellules qui contiennent les nombres à présenter en pourcentage, par exemple des remises saisies sous la forme 0,2 ou 0,15.",
+            "Appuyez sur <kbd>Ctrl</kbd> + <kbd>Maj</kbd> + <kbd>%</kbd> (la touche <kbd>ù</kbd> du clavier français, qui porte aussi le signe %).",
+            "Les nombres s'affichent en pourcentage, sans décimale : 0,2 devient 20 %, 0,15 devient 15 %. La valeur de la cellule ne change pas, seule sa présentation change.",
+            "Pour des montants, sélectionnez les cellules et appuyez sur <kbd>Ctrl</kbd> + <kbd>M</kbd> : 80 s'affiche 80,00 €.",
+            "Besoin d'une décimale de plus ou de moins ? Dans l'onglet Accueil, groupe Nombre, utilisez les boutons « Ajouter une décimale » et « Réduire les décimales ».",
+        ],
+        "formules": [],
+        "texte": "<p>Un taux ou une remise se saisit souvent sous forme décimale : 0,2 pour 20 %. Le calcul est "
+                 "juste, mais le tableau est difficile à lire. Inutile de retaper les valeurs ou de chercher le "
+                 "bon bouton : le raccourci <kbd>Ctrl</kbd> + <kbd>Maj</kbd> + <kbd>%</kbd> applique le format "
+                 "Pourcentage à toutes les cellules sélectionnées. C'est l'équivalent au clavier du bouton "
+                 "« Style de pourcentage » (%) de l'onglet Accueil, groupe Nombre.</p>"
+                 "<p><strong>Le format ne change pas la valeur.</strong> La cellule contient toujours 0,2 ; Excel "
+                 "l'affiche simplement multipliée par 100 et suivie du signe %. Vos formules continuent donc de "
+                 "fonctionner : =B2*C2 calcule bien 20 % du prix. Pour les calculs eux-mêmes, voyez "
+                 "<a href=\"/astuces/calculer-un-pourcentage/\">calculer un pourcentage</a> et "
+                 "<a href=\"/astuces/pourcentage-augmentation-baisse/\">calculer une augmentation ou une baisse</a>.</p>"
+                 "<p><strong>Attention aux nombres déjà saisis en « 20 ».</strong> Comme l'explique l'aide de "
+                 "Microsoft, Excel multiplie par 100 les nombres déjà présents pour les convertir en pourcentages : "
+                 "un 20 tapé tel quel s'affichera 2000 %. Deux solutions : saisir les taux sous forme décimale "
+                 "(0,2), ou appliquer le format aux cellules vides avant de taper. Dans une cellule déjà au format "
+                 "Pourcentage, taper 20 donne bien 20 %.</p>"
+                 "<p><strong>Pour les euros : Ctrl + M.</strong> Dans Excel pour Windows en français, "
+                 "<kbd>Ctrl</kbd> + <kbd>M</kbd> applique le format monétaire : deux décimales, séparateur de "
+                 "milliers et symbole de la monnaie réglée dans Windows (80 devient 80,00 €, 1234,5 devient "
+                 "1 234,50 €). L'aide de Microsoft, rédigée pour le clavier américain, indique Ctrl + Maj + $ ; "
+                 "sur un clavier français, c'est Ctrl + M qui est habituellement indiqué.</p>"
+                 "<p><strong>Sans raccourci.</strong> Tous ces formats se trouvent dans l'onglet Accueil, groupe "
+                 "Nombre : la liste déroulante propose Standard, Nombre, Monétaire, Comptabilité, Pourcentage, "
+                 "etc. Pour tous les réglages (nombre de décimales, affichage des nombres négatifs), "
+                 "<kbd>Ctrl</kbd> + <kbd>1</kbd> (le 1 du haut du clavier, pas celui du pavé numérique) ouvre "
+                 "la boîte « Format de cellule ».</p>"
+                 "<p><strong>Sur Mac.</strong> Les raccourcis diffèrent selon les versions et les claviers : le "
+                 "plus sûr est de passer par les boutons de l'onglet Accueil, qui sont les mêmes.</p>",
+        "sheets": "<p>Dans Google Sheets, l'aide de Google indique <kbd>Ctrl</kbd> + <kbd>Maj</kbd> + <kbd>5</kbd> "
+                  "pour le format pourcentage et <kbd>Ctrl</kbd> + <kbd>Maj</kbd> + <kbd>4</kbd> pour le format "
+                  "devise (les chiffres du haut du clavier). Si le raccourci ne répond pas sur votre clavier, "
+                  "cliquez sur le bouton % de la barre d'outils, ou passez par le menu Format, Nombre, "
+                  "Pourcentage. Sheets affiche en général deux décimales (20,00 %) : les boutons de la barre "
+                  "d'outils placés à côté du % permettent d'en retirer ou d'en ajouter.</p>",
+        "pieges": [
+            "Un nombre saisi sous la forme 20 devient 2000 % : le format multiplie l'affichage par 100. Saisissez 0,2, ou appliquez le format avant de taper.",
+            "Le raccourci du pourcentage n'affiche aucune décimale : 0,155 s'affiche 16 %, alors que la cellule contient toujours 0,155. Ajoutez une décimale pour voir 15,5 %.",
+            "Le format change l'affichage, pas le nombre. Pour arrondir réellement une valeur, utilisez la fonction ARRONDI.",
+            "Sur un clavier français, le signe % s'obtient avec Maj + ù : le raccourci revient donc à tenir Ctrl et Maj, puis à appuyer sur la touche ù.",
+            "Ctrl + M est le raccourci d'Excel en français sous Windows. Dans Google Sheets, sur Mac ou avec un Excel dans une autre langue, il peut faire autre chose ou ne rien faire : utilisez alors le bouton du format monétaire.",
+            "Si une cellule affiche #### après le changement de format, la colonne est simplement trop étroite pour le nombre : élargissez-la d'un double-clic sur le bord droit de son en-tête.",
+        ],
+    },
+    {
+        "slug": "comprendre-les-erreurs-excel",
+        "titre": "Comprendre les erreurs d'Excel : #VALEUR!, #REF!, #NOM?, #DIV/0!, #N/A et les autres",
+        "court": "Comprendre les erreurs #VALEUR!, #REF!, #NOM?, #DIV/0!, #N/A",
+        "description": "Ce que veut dire chaque erreur d'Excel (#VALEUR!, #REF!, #NOM?, #DIV/0!, #N/A, #NOMBRE!, "
+                       "#NUL!, ####), sa cause la plus fréquente et la façon de la corriger, avec des exemples.",
+        "bref": "Chaque code d'erreur désigne un problème précis : #DIV/0! une division par zéro ou par une cellule "
+                "vide, #N/A une valeur introuvable, #NOM? un nom de fonction mal écrit, #REF! une cellule "
+                "supprimée, #VALEUR! du texte là où il faut un nombre. Quant à ####, ce n'est pas une erreur de "
+                "calcul : la colonne est trop étroite.",
+        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2026-12-04",
+        "etapes": [
+            "Lisez le code affiché dans la cellule : il indique la famille du problème (voir la liste plus bas).",
+            "Cliquez sur la cellule et regardez la formule dans la barre de formule, ou ouvrez-la avec <kbd>F2</kbd> : Excel colore chaque cellule utilisée par la formule.",
+            "Cliquez sur le petit losange jaune à point d'exclamation qui apparaît à côté de la cellule : Excel y résume la cause et propose de l'aide.",
+            "Si la formule est longue, ouvrez l'onglet Formules, groupe Audit de formules, puis « Évaluer la formule » : le calcul se déroule pas à pas et vous voyez à quel moment l'erreur apparaît.",
+            "Corrigez la cause (une cellule vide, un texte à la place d'un nombre, un nom mal tapé). Ne masquez l'erreur qu'ensuite, et seulement si elle est normale.",
+        ],
+        "formules": [
+            ("=A2/B2", "#DIV/0! si B2 est vide ou vaut 0."),
+            ("=RECHERCHEV(E2;A:B;2;FAUX)", "#N/A si la valeur de E2 n'existe pas dans la colonne A."),
+            ("=SOMM(A1:A5)", "#NOM? : le nom de la fonction est mal écrit (SOMME)."),
+            ("=A2+B2", "#VALEUR! si l'une des deux cellules contient du texte, même un simple espace."),
+            ("=SOMME(A1:A5 C1:C5)", "#NUL! : il manque le point-virgule entre les deux plages."),
+            ("=10^400", "#NOMBRE! : le résultat est trop grand pour Excel."),
+        ],
+        "texte": "<p>Une erreur n'est pas une panne : c'est un message. Excel remplace le résultat par un code "
+                 "commençant par # pour dire quel genre de problème il a rencontré. Voici ce que signifie chacun, "
+                 "d'après l'aide de Microsoft, et comment réagir.</p>"
+                 "<p><strong>#DIV/0! : division par zéro.</strong> La formule divise par 0 ou par une cellule "
+                 "vide. C'est fréquent dans un tableau pas encore rempli. Complétez le diviseur ou prévoyez le cas "
+                 "avec <a href=\"/astuces/fonction-si/\">SI</a> : =SI(B2=0;\"\";A2/B2).</p>"
+                 "<p><strong>#N/A : valeur non disponible.</strong> Une fonction de recherche "
+                 "(<a href=\"/astuces/recherchev/\">RECHERCHEV</a>, "
+                 "<a href=\"/astuces/recherchex-remplacer-recherchev/\">RECHERCHEX</a>, EQUIV) n'a pas trouvé ce "
+                 "qu'elle cherchait. Vérifiez l'orthographe, les espaces en trop et le format : un nombre stocké "
+                 "comme texte n'est pas reconnu comme le même nombre.</p>"
+                 "<p><strong>#NOM? : texte non reconnu.</strong> Excel ne reconnaît pas un mot de la formule. Le "
+                 "plus souvent, le nom de la fonction est mal tapé (SOMM au lieu de SOMME) ou écrit en anglais "
+                 "dans un Excel en français. Autres causes citées par Microsoft : un texte sans guillemets, ou "
+                 "les deux-points oubliés dans une plage (A1A5 au lieu de A1:A5). Pour l'éviter, choisissez la "
+                 "fonction dans la liste qu'Excel propose pendant la saisie.</p>"
+                 "<p><strong>#REF! : référence non valide.</strong> La formule visait une cellule qui n'existe "
+                 "plus, en général parce qu'une ligne, une colonne ou une feuille a été supprimée. Si cela vient "
+                 "d'arriver, annulez avec <kbd>Ctrl</kbd> + <kbd>Z</kbd>. Sinon, il faut réécrire la référence "
+                 "dans la formule.</p>"
+                 "<p><strong>#VALEUR! : mauvais type de donnée.</strong> La formule attend un nombre et reçoit "
+                 "du texte : =A2+B2 échoue si B2 contient « dix », un espace ou un nombre saisi comme texte. "
+                 "Corrigez la cellule fautive, ou utilisez une fonction qui ignore le texte, comme SOMME "
+                 "à la place d'une suite de +.</p>"
+                 "<p><strong>#NOMBRE! : nombre impossible.</strong> Le résultat est trop grand ou trop petit pour "
+                 "Excel, ou une fonction de calcul financier comme TRI ou TAUX ne trouve pas de résultat.</p>"
+                 "<p><strong>#NUL! : plages qui ne se croisent pas.</strong> Rare. Un espace s'est glissé entre "
+                 "deux plages à la place du point-virgule ou des deux-points.</p>"
+                 "<p><strong>#### : colonne trop étroite.</strong> Le nombre ou la date ne tient pas dans la "
+                 "colonne. <a href=\"/astuces/ajuster-largeur-colonne-double-clic/\">Élargissez-la d'un "
+                 "double-clic</a>. Si les # restent, la cellule contient une date ou une heure négative.</p>"
+                 "<p><strong>Faut-il masquer les erreurs ?</strong> Seulement celles qui sont normales, comme une "
+                 "division en attente de données. <a href=\"/astuces/sierreur/\">SIERREUR</a> les remplace par un "
+                 "texte ou une cellule vide, mais elle cache aussi les vraies fautes : corrigez d'abord, masquez "
+                 "ensuite.</p>",
+        "sheets": "<p>Google Sheets signale les mêmes familles de problèmes avec des codes très proches "
+                  "(#DIV/0!, #N/A, #REF!, etc.). Le plus pratique : placez le pointeur de la souris sur la cellule "
+                  "en erreur, repérée par un petit triangle rouge dans son coin. Une bulle explique la cause en "
+                  "toutes lettres. SIERREUR y fonctionne de la même façon.</p>",
+        "pieges": [
+            "Une seule cellule en erreur suffit à faire échouer la somme ou la moyenne de toute la colonne : cherchez la première erreur, pas la dernière.",
+            "Une cellule qui semble vide peut contenir un espace : c'est du texte, et elle provoque #VALEUR! dans une addition.",
+            "#REF! ne se répare pas en recréant la colonne supprimée : la formule a perdu sa référence, il faut la réécrire (ou annuler tout de suite avec Ctrl + Z).",
+            "Dans un Excel en français, les fonctions s'écrivent en français et les arguments se séparent par un point-virgule : =SUM(A1,A5) renvoie #NOM? ou un message d'erreur.",
+            "#### n'est pas une erreur de formule : n'y touchez pas, élargissez la colonne.",
+            "N'entourez pas toutes vos formules de SIERREUR par précaution : vous ne verriez plus les erreurs le jour où une donnée manque vraiment.",
+        ],
+    },
+    {
         "slug": "rechercher-remplacer-ctrl-h",
         "titre": "Rechercher et remplacer un mot partout avec Ctrl + H",
         "court": "Rechercher et remplacer avec Ctrl + H",

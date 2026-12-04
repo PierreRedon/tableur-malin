@@ -35,7 +35,7 @@ Mode d'emploi pour la routine du jour :
 - [x] Modifier une cellule sans double-cliquer (F2) — modifier-cellule-f2
 - [x] Rechercher et remplacer partout (Ctrl + H) — rechercher-remplacer-ctrl-h
 - [x] Insérer l'heure actuelle (Ctrl + :) — heure-actuelle-raccourci
-- [ ] Mettre en pourcentage ou en euros au clavier (Ctrl + Maj + %, Ctrl + Maj + $ ou M à vérifier)
+- [x] Mettre en pourcentage (Ctrl + Maj + %) ou en euros (Ctrl + M en français) au clavier — format-pourcentage-raccourci
 - [ ] Ouvrir Format de cellule (Ctrl + 1 du pavé alphabétique)
 - [x] Poignée de recopie : créer une suite 1, 2, 3 ou lundi, mardi, mercredi — suite-jours-poignee-recopie
 - [ ] Poignée de recopie : tous les jours ouvrés, ou tous les mois
@@ -102,7 +102,7 @@ Mode d'emploi pour la routine du jour :
 - [x] NB.SI.ENS : compter selon plusieurs critères — nb-si-ens
 - [x] NBVAL, NB et NB.VIDE : compter les cellules remplies ou vides — compter-cellules-remplies-nbval
 - [x] SIERREUR : remplacer #N/A ou #DIV/0! par un texte propre — sierreur
-- [ ] Comprendre les erreurs #VALEUR!, #REF!, #NOM?, #DIV/0!, #N/A
+- [x] Comprendre les erreurs #VALEUR!, #REF!, #NOM?, #DIV/0!, #N/A — comprendre-les-erreurs-excel
 - [ ] INDEX et EQUIV
 - [ ] GAUCHE, DROITE, STXT : extraire une partie d'un texte
 - [ ] SUPPRESPACE : enlever les espaces en trop
