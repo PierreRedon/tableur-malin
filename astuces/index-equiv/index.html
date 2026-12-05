@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>INDEX et EQUIV dans Excel : retrouver une valeur dans un tableau, même à gauche | Tableur Malin</title>
+<meta name="description" content="=INDEX(A2:A6;EQUIV(E2;B2:B6;0)) retrouve une valeur dans un tableau, y compris à gauche de la colonne de recherche, ce que RECHERCHEV ne sait pas faire. Syntaxe, exemples et pièges.">
+<link rel="canonical" href="https://tableurmalin.fr/astuces/index-equiv/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Tableur Malin">
+<meta property="og:title" content="INDEX et EQUIV dans Excel : retrouver une valeur dans un tableau, même à gauche | Tableur Malin">
+<meta property="og:description" content="=INDEX(A2:A6;EQUIV(E2;B2:B6;0)) retrouve une valeur dans un tableau, y compris à gauche de la colonne de recherche, ce que RECHERCHEV ne sait pas faire. Syntaxe, exemples et pièges.">
+<meta property="og:url" content="https://tableurmalin.fr/astuces/index-equiv/">
+<meta property="og:locale" content="fr_FR">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "INDEX et EQUIV dans Excel : retrouver une valeur dans un tableau, même à gauche", "description": "=INDEX(A2:A6;EQUIV(E2;B2:B6;0)) retrouve une valeur dans un tableau, y compris à gauche de la colonne de recherche, ce que RECHERCHEV ne sait pas faire. Syntaxe, exemples et pièges.", "inLanguage": "fr", "datePublished": "2026-12-05", "dateModified": "2026-12-05", "mainEntityOfPage": "https://tableurmalin.fr/astuces/index-equiv/", "author": {"@type": "Organization", "name": "Tableur Malin", "url": "https://tableurmalin.fr/"}, "publisher": {"@type": "Organization", "name": "Tableur Malin"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "INDEX et EQUIV dans Excel : retrouver une valeur dans un tableau, même à gauche", "inLanguage": "fr", "step": [{"@type": "HowToStep", "position": 1, "text": "Repérez deux colonnes : celle où chercher (par exemple les noms de produits, en B2:B6) et celle qui contient la réponse (par exemple les références, en A2:A6)."}, {"@type": "HowToStep", "position": 2, "text": "Dans une cellule libre, tapez la valeur à chercher, par exemple le nom d'un produit en E2."}, {"@type": "HowToStep", "position": 3, "text": "Dans la cellule du résultat, commencez par la colonne de la réponse : =INDEX(A2:A6;"}, {"@type": "HowToStep", "position": 4, "text": "Ajoutez la recherche de la position : EQUIV(E2;B2:B6;0) puis fermez la parenthèse d'INDEX. La formule complète est =INDEX(A2:A6;EQUIV(E2;B2:B6;0))."}, {"@type": "HowToStep", "position": 5, "text": "Validez avec Entrée. Changez le nom en E2 : la référence affichée suit."}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://tableurmalin.fr/"}, {"@type": "ListItem", "position": 2, "name": "Astuces", "item": "https://tableurmalin.fr/astuces/"}, {"@type": "ListItem", "position": 3, "name": "Rechercher avec INDEX et EQUIV", "item": "https://tableurmalin.fr/astuces/index-equiv/"}]}</script>
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="barre">
+  <a class="marque" href="../../index.html"><span class="marque-cellule" aria-hidden="true"></span>Tableur Malin</a>
+  <nav aria-label="Navigation principale">
+    <a href="../../astuces/index.html">Astuces</a>
+    <a href="../../pack-modeles/index.html">Pack de modèles</a>
+  </nav>
+</header>
+<main id="contenu">
+<nav class="fil" aria-label="Fil d'Ariane"><a href="../../index.html">Accueil</a> / <a href="../index.html">Astuces</a></nav>
+<article class="fiche">
+<h1>INDEX et EQUIV dans Excel : retrouver une valeur dans un tableau, même à gauche</h1>
+<p class="fiche-meta">Fonctionne dans Excel, Google Sheets. Niveau intermédiaire.</p>
+<p class="bref">EQUIV trouve la position d&#x27;une valeur dans une colonne, INDEX renvoie la cellule située à cette position dans une autre colonne. Ensemble : =INDEX(A2:A6;EQUIV(E2;B2:B6;0)) cherche le contenu de E2 dans B2:B6 et renvoie la valeur de la même ligne dans A2:A6. Le 0 final demande une correspondance exacte.</p>
+<h2>Les étapes</h2><ol class="etapes"><li>Repérez deux colonnes : celle où chercher (par exemple les noms de produits, en B2:B6) et celle qui contient la réponse (par exemple les références, en A2:A6).</li><li>Dans une cellule libre, tapez la valeur à chercher, par exemple le nom d'un produit en E2.</li><li>Dans la cellule du résultat, commencez par la colonne de la réponse : =INDEX(A2:A6;</li><li>Ajoutez la recherche de la position : EQUIV(E2;B2:B6;0) puis fermez la parenthèse d'INDEX. La formule complète est =INDEX(A2:A6;EQUIV(E2;B2:B6;0)).</li><li>Validez avec <kbd>Entrée</kbd>. Changez le nom en E2 : la référence affichée suit.</li></ol>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=EQUIV(E2;B2:B6;0)</code><button type="button" class="copier" data-copie="=EQUIV(E2;B2:B6;0)">Copier</button></div><figcaption>Position de la valeur de E2 dans B2:B6 : 3 si elle se trouve sur la 3e ligne de la plage.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=INDEX(A2:A6;3)</code><button type="button" class="copier" data-copie="=INDEX(A2:A6;3)">Copier</button></div><figcaption>Contenu de la 3e cellule de A2:A6, c&#x27;est-à-dire A4.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=INDEX(A2:A6;EQUIV(E2;B2:B6;0))</code><button type="button" class="copier" data-copie="=INDEX(A2:A6;EQUIV(E2;B2:B6;0))">Copier</button></div><figcaption>Les deux réunies : la valeur de la colonne A située sur la ligne où B contient E2.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=INDEX(B2:D6;EQUIV(G1;A2:A6;0);EQUIV(G2;B1:D1;0))</code><button type="button" class="copier" data-copie="=INDEX(B2:D6;EQUIV(G1;A2:A6;0);EQUIV(G2;B1:D1;0))">Copier</button></div><figcaption>Recherche croisée : la ligne trouvée dans A2:A6 et la colonne trouvée dans B1:D1.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=SIERREUR(INDEX(A2:A6;EQUIV(E2;B2:B6;0));&quot;Introuvable&quot;)</code><button type="button" class="copier" data-copie="=SIERREUR(INDEX(A2:A6;EQUIV(E2;B2:B6;0));&quot;Introuvable&quot;)">Copier</button></div><figcaption>Affiche « Introuvable » au lieu de #N/A si la valeur n&#x27;existe pas.</figcaption></figure>
+<h2>À savoir</h2><p><a href="/astuces/recherchev/">RECHERCHEV</a> a une limite connue : elle cherche dans la première colonne d'un tableau et ne renvoie que ce qui se trouve à sa droite. Si la réponse est à gauche, elle ne peut rien. Le duo INDEX et EQUIV n'a pas cette contrainte : la colonne où l'on cherche et celle qui contient la réponse sont indiquées séparément, dans n'importe quel ordre.</p><p><strong>EQUIV donne une position.</strong> Sa syntaxe, d'après l'aide de Microsoft : EQUIV(valeur_cherchée; matrice_recherche; [type]). Elle ne renvoie pas la valeur trouvée, mais son rang dans la plage : 1 pour la première cellule, 2 pour la deuxième, etc. Le troisième argument compte beaucoup : 0 demande une correspondance exacte, dans une liste qui peut être dans n'importe quel ordre.</p><p><strong>INDEX donne le contenu d'une position.</strong> Sa syntaxe : INDEX(matrice; no_lig; [no_col]). =INDEX(A2:A6;3) renvoie la troisième cellule de A2:A6. Sur une plage de plusieurs colonnes, on ajoute le numéro de colonne : =INDEX(A2:C6;3;2) renvoie la cellule de la 3e ligne et de la 2e colonne de la plage, soit B4.</p><p><strong>Ensemble.</strong> On place EQUIV à l'endroit où INDEX attend un numéro de ligne. EQUIV trouve la ligne, INDEX va y lire la réponse. Les deux plages doivent commencer et finir sur les mêmes lignes (A2:A6 et B2:B6), sinon le résultat est décalé.</p><p><strong>Autre avantage : la formule résiste aux colonnes insérées.</strong> RECHERCHEV désigne la colonne du résultat par un numéro écrit en dur (2, 3, 4), qui devient faux si l'on insère une colonne dans le tableau. INDEX désigne une plage, qu'Excel ajuste tout seul.</p><p><strong>Et RECHERCHEX ?</strong> Dans Excel 2021, Microsoft 365 et Google Sheets, <a href="/astuces/recherchex-remplacer-recherchev/">RECHERCHEX</a> fait la même chose en une seule fonction, plus simple à lire. INDEX et EQUIV restent utiles dans les versions plus anciennes d'Excel, pour comprendre un classeur qui les utilise déjà, et pour la recherche croisée ligne et colonne.</p><p><strong>Si la formule renvoie #N/A.</strong> EQUIV n'a pas trouvé la valeur. Les causes citées par Microsoft : des espaces ou des caractères invisibles dans les cellules, un nombre stocké comme texte d'un côté et pas de l'autre, ou un type de recherche qui ne correspond pas au tri des données. Voyez aussi <a href="/astuces/comprendre-les-erreurs-excel/">comprendre les erreurs d'Excel</a> et <a href="/astuces/sierreur/">SIERREUR</a>.</p>
+<h2>Dans Google Sheets</h2><p>Dans Google Sheets en français, les deux fonctions portent les mêmes noms, INDEX et EQUIV, et s'emploient de la même façon : =INDEX(A2:A6;EQUIV(E2;B2:B6;0)). RECHERCHEX y est également disponible.</p>
+<h2>Les pièges à éviter</h2><ul><li>N&#x27;oubliez pas le 0 à la fin d&#x27;EQUIV. Sans lui, EQUIV fait une recherche approchée qui suppose une liste triée par ordre croissant, et peut renvoyer une mauvaise ligne sans afficher d&#x27;erreur.</li><li>Les deux plages doivent avoir la même hauteur et commencer sur la même ligne : A2:A6 avec B2:B6, pas A1:A6 avec B2:B6.</li><li>Si les données s&#x27;allongent, la plage A2:A6 ne suit pas : prévoyez une plage plus longue, des colonnes entières (A:A et B:B), ou mettez la liste sous forme de tableau.</li><li>EQUIV ne distingue pas les majuscules des minuscules : « lampe » et « LAMPE » sont la même valeur.</li><li>Si la valeur existe plusieurs fois, EQUIV s&#x27;arrête à la première trouvée.</li><li>#REF! signifie que le numéro de ligne ou de colonne donné à INDEX sort de la plage : vérifiez que les plages d&#x27;INDEX et d&#x27;EQUIV se correspondent.</li></ul>
+</article>
+<section><h2>D'autres astuces</h2><ol class="feuille" start="1">
+<li><span class="num" aria-hidden="true">1</span><a class="lien-astuce" href="../../astuces/format-de-cellule-ctrl-1/index.html">Ouvrir la boîte Format de cellule au clavier : Ctrl + 1 (Ctrl + Maj + 1 sur un clavier français)</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+<li><span class="num" aria-hidden="true">2</span><a class="lien-astuce" href="../../astuces/format-pourcentage-raccourci/index.html">Mettre des nombres en pourcentage avec Ctrl + Maj + % (et en euros avec Ctrl + M)</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+<li><span class="num" aria-hidden="true">3</span><a class="lien-astuce" href="../../astuces/comprendre-les-erreurs-excel/index.html">Comprendre les erreurs d&#x27;Excel : #VALEUR!, #REF!, #NOM?, #DIV/0!, #N/A et les autres</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+</ol></section>
+<aside class="bande-pack">
+  <h2>Des tableaux déjà prêts, plutôt que de partir d'une feuille vide</h2>
+  <p>Le pack de modèles réunit vingt tableaux prêts à remplir (budget, factures, planning, stock, prêt, épargne), avec les formules
+  déjà en place. Il fonctionne dans Excel et dans Google Sheets.</p>
+  <a class="bouton" href="../../pack-modeles/index.html">Voir le contenu du pack</a>
+</aside>
+</main>
+<footer class="pied">
+  <p>Tableur Malin publie une astuce Excel ou Google Sheets par jour, en français.</p>
+  <p><a href="../../astuces/index.html">Toutes les astuces</a> <a href="../../pack-modeles/index.html">Pack de modèles</a>
+  <a href="../../mentions-legales/index.html">Mentions légales</a></p>
+  <p class="discret">Site indépendant, sans lien avec Microsoft ni Google. Excel et Google Sheets sont des marques
+  de leurs propriétaires respectifs.</p>
+</footer>
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>

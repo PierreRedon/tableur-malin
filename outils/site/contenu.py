@@ -39,6 +39,135 @@ PACK_MODELES = [
 
 ASTUCES = [
     {
+        "slug": "format-de-cellule-ctrl-1",
+        "titre": "Ouvrir la boîte Format de cellule au clavier : Ctrl + 1 (Ctrl + Maj + 1 sur un clavier français)",
+        "court": "Ouvrir Format de cellule avec Ctrl + Maj + 1",
+        "description": "Sélectionnez des cellules et appuyez sur Ctrl + Maj + 1 (le 1 du haut d'un clavier français) : "
+                       "la boîte Format de cellule s'ouvre, avec tous les formats de nombre, de date, de police et "
+                       "de bordure. Exemple, autres accès et pièges.",
+        "bref": "Sélectionnez les cellules, puis appuyez sur Ctrl + 1, le 1 de la rangée du haut. Sur un clavier "
+                "français, ce chiffre s'obtient avec Maj : le raccourci devient Ctrl + Maj + 1. La boîte « Format de "
+                "cellule » s'ouvre : choisissez par exemple la catégorie Date et un modèle en toutes lettres, puis OK.",
+        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2026-12-05",
+        "video": "format-de-cellule-ctrl-1", "etapes_excel": True,
+        "etapes": [
+            "Sélectionnez les cellules à présenter autrement, par exemple une colonne de dates saisies sous la forme 05/12/2026.",
+            "Appuyez sur <kbd>Ctrl</kbd> + <kbd>Maj</kbd> + <kbd>1</kbd> : maintenez Ctrl et Maj, puis appuyez sur la touche <kbd>&amp;</kbd> / <kbd>1</kbd> de la rangée du haut (pas le 1 du pavé numérique).",
+            "La boîte « Format de cellule » s'ouvre sur l'onglet Nombre. À gauche, choisissez une catégorie : Nombre, Monétaire, Date, Heure, Pourcentage, Texte, etc.",
+            "À droite, choisissez le modèle voulu. Pour une date, le modèle « mercredi 14 mars 2012 » l'écrit en toutes lettres. La zone Exemple montre le résultat avec votre propre cellule.",
+            "Cliquez sur OK (ou appuyez sur <kbd>Entrée</kbd>) : 05/12/2026 s'affiche samedi 5 décembre 2026.",
+        ],
+        "formules": [],
+        "texte": "<p>Les boutons de l'onglet Accueil couvrent les formats les plus courants, mais pas tous. Tous les "
+                 "réglages d'apparence d'une cellule sont réunis dans une seule boîte de dialogue, « Format de "
+                 "cellule », et un raccourci l'ouvre directement. L'aide de Microsoft l'indique sous la forme "
+                 "<kbd>Ctrl</kbd> + <kbd>1</kbd>.</p>"
+                 "<p><strong>Sur un clavier français : avec Maj.</strong> L'aide de Microsoft est rédigée pour le "
+                 "clavier américain et prévient que les touches des autres dispositions peuvent ne pas correspondre "
+                 "exactement. Sur un clavier français (AZERTY), les chiffres de la rangée du haut s'obtiennent avec "
+                 "Maj : les aide-mémoire français indiquent donc <kbd>Ctrl</kbd> + <kbd>Maj</kbd> + <kbd>1</kbd>. "
+                 "Le 1 du pavé numérique, lui, n'ouvre pas la boîte.</p>"
+                 "<p><strong>Ce que contient la boîte.</strong> Six onglets : Nombre (formats de nombre, de date, "
+                 "d'heure, de pourcentage), Alignement (dont le "
+                 "<a href=\"/astuces/retour-a-la-ligne-dans-une-cellule/\">renvoi à la ligne automatique</a>), "
+                 "Police, Bordure, Remplissage (la couleur de fond) et Protection.</p>"
+                 "<p><strong>Le format ne change pas la valeur.</strong> Après le passage au modèle en toutes "
+                 "lettres, la cellule contient toujours la même date : la barre de formule affiche encore "
+                 "05/12/2026. Vos calculs (un "
+                 "<a href=\"/astuces/nombre-de-jours-entre-deux-dates/\">nombre de jours entre deux dates</a>, par "
+                 "exemple) continuent donc de fonctionner.</p>"
+                 "<p><strong>Si le raccourci ne répond pas.</strong> Faites un clic droit sur la sélection, puis "
+                 "« Format de cellule ». Autre accès : dans l'onglet Accueil, la petite flèche placée dans le coin "
+                 "inférieur droit du groupe Nombre. Microsoft indique aussi <kbd>Ctrl</kbd> + <kbd>Maj</kbd> + "
+                 "<kbd>F</kbd>, qui ouvre la même boîte pour mettre en forme la police.</p>"
+                 "<p><strong>Pour aller plus vite sur les formats courants.</strong> Le pourcentage et l'euro ont "
+                 "leur propre raccourci : voyez "
+                 "<a href=\"/astuces/format-pourcentage-raccourci/\">mettre en pourcentage avec Ctrl + Maj + %</a>.</p>"
+                 "<p><strong>Sur Mac.</strong> L'aide de Microsoft indique <kbd>⌘</kbd> + <kbd>1</kbd> ; selon le "
+                 "clavier, le plus sûr reste le clic droit, puis « Format de cellule ».</p>",
+        "sheets": "<p>Google Sheets n'a pas de boîte unique équivalente. Les formats de nombre et de date se "
+                  "trouvent dans le menu Format, Nombre : vous y choisissez Nombre, Pourcentage, Devise, Date, etc. "
+                  "Tout en bas du même menu, « Date et heure personnalisées » permet de composer une date en toutes "
+                  "lettres (jour de la semaine, jour, mois en entier, année). La police, les bordures et la couleur "
+                  "de fond se règlent avec les boutons de la barre d'outils.</p>",
+        "pieges": [
+            "Le 1 du pavé numérique n'ouvre pas la boîte : utilisez la touche 1 de la rangée du haut, celle qui porte aussi le signe &.",
+            "Sur un clavier français, n'oubliez pas Maj. Si rien ne se passe, passez par le clic droit, puis « Format de cellule ».",
+            "Si la cellule est en cours de modification (le curseur clignote dedans), la boîte ne propose que l'onglet Police : validez d'abord avec Entrée, puis sélectionnez la cellule.",
+            "Une colonne qui affiche #### après le changement de format est simplement trop étroite pour la date en toutes lettres : élargissez-la d'un double-clic sur le bord droit de son en-tête.",
+            "Si la « date » ne change pas d'aspect, c'est qu'Excel la considère comme du texte (elle est souvent alignée à gauche) : le format ne s'applique qu'aux vraies dates.",
+            "Le format change l'affichage, pas le contenu : pour obtenir réellement le texte « samedi 5 décembre 2026 » dans une cellule, il faut une formule comme =TEXTE(B2;\"jjjj j mmmm aaaa\").",
+        ],
+    },
+    {
+        "slug": "index-equiv",
+        "titre": "INDEX et EQUIV dans Excel : retrouver une valeur dans un tableau, même à gauche",
+        "court": "Rechercher avec INDEX et EQUIV",
+        "description": "=INDEX(A2:A6;EQUIV(E2;B2:B6;0)) retrouve une valeur dans un tableau, y compris à gauche de "
+                       "la colonne de recherche, ce que RECHERCHEV ne sait pas faire. Syntaxe, exemples et pièges.",
+        "bref": "EQUIV trouve la position d'une valeur dans une colonne, INDEX renvoie la cellule située à cette "
+                "position dans une autre colonne. Ensemble : =INDEX(A2:A6;EQUIV(E2;B2:B6;0)) cherche le contenu de "
+                "E2 dans B2:B6 et renvoie la valeur de la même ligne dans A2:A6. Le 0 final demande une "
+                "correspondance exacte.",
+        "outils": "Excel, Google Sheets", "niveau": "Intermédiaire", "date": "2026-12-05",
+        "etapes": [
+            "Repérez deux colonnes : celle où chercher (par exemple les noms de produits, en B2:B6) et celle qui contient la réponse (par exemple les références, en A2:A6).",
+            "Dans une cellule libre, tapez la valeur à chercher, par exemple le nom d'un produit en E2.",
+            "Dans la cellule du résultat, commencez par la colonne de la réponse : =INDEX(A2:A6;",
+            "Ajoutez la recherche de la position : EQUIV(E2;B2:B6;0) puis fermez la parenthèse d'INDEX. La formule complète est =INDEX(A2:A6;EQUIV(E2;B2:B6;0)).",
+            "Validez avec <kbd>Entrée</kbd>. Changez le nom en E2 : la référence affichée suit.",
+        ],
+        "formules": [
+            ("=EQUIV(E2;B2:B6;0)", "Position de la valeur de E2 dans B2:B6 : 3 si elle se trouve sur la 3e ligne de la plage."),
+            ("=INDEX(A2:A6;3)", "Contenu de la 3e cellule de A2:A6, c'est-à-dire A4."),
+            ("=INDEX(A2:A6;EQUIV(E2;B2:B6;0))", "Les deux réunies : la valeur de la colonne A située sur la ligne où B contient E2."),
+            ("=INDEX(B2:D6;EQUIV(G1;A2:A6;0);EQUIV(G2;B1:D1;0))", "Recherche croisée : la ligne trouvée dans A2:A6 et la colonne trouvée dans B1:D1."),
+            ("=SIERREUR(INDEX(A2:A6;EQUIV(E2;B2:B6;0));\"Introuvable\")", "Affiche « Introuvable » au lieu de #N/A si la valeur n'existe pas."),
+        ],
+        "texte": "<p><a href=\"/astuces/recherchev/\">RECHERCHEV</a> a une limite connue : elle cherche dans la "
+                 "première colonne d'un tableau et ne renvoie que ce qui se trouve à sa droite. Si la réponse est "
+                 "à gauche, elle ne peut rien. Le duo INDEX et EQUIV n'a pas cette contrainte : la colonne où l'on "
+                 "cherche et celle qui contient la réponse sont indiquées séparément, dans n'importe quel "
+                 "ordre.</p>"
+                 "<p><strong>EQUIV donne une position.</strong> Sa syntaxe, d'après l'aide de Microsoft : "
+                 "EQUIV(valeur_cherchée; matrice_recherche; [type]). Elle ne renvoie pas la valeur trouvée, mais "
+                 "son rang dans la plage : 1 pour la première cellule, 2 pour la deuxième, etc. Le troisième "
+                 "argument compte beaucoup : 0 demande une correspondance exacte, dans une liste qui peut être "
+                 "dans n'importe quel ordre.</p>"
+                 "<p><strong>INDEX donne le contenu d'une position.</strong> Sa syntaxe : INDEX(matrice; no_lig; "
+                 "[no_col]). =INDEX(A2:A6;3) renvoie la troisième cellule de A2:A6. Sur une plage de plusieurs "
+                 "colonnes, on ajoute le numéro de colonne : =INDEX(A2:C6;3;2) renvoie la cellule de la 3e ligne "
+                 "et de la 2e colonne de la plage, soit B4.</p>"
+                 "<p><strong>Ensemble.</strong> On place EQUIV à l'endroit où INDEX attend un numéro de ligne. "
+                 "EQUIV trouve la ligne, INDEX va y lire la réponse. Les deux plages doivent commencer et finir "
+                 "sur les mêmes lignes (A2:A6 et B2:B6), sinon le résultat est décalé.</p>"
+                 "<p><strong>Autre avantage : la formule résiste aux colonnes insérées.</strong> RECHERCHEV désigne "
+                 "la colonne du résultat par un numéro écrit en dur (2, 3, 4), qui devient faux si l'on insère une "
+                 "colonne dans le tableau. INDEX désigne une plage, qu'Excel ajuste tout seul.</p>"
+                 "<p><strong>Et RECHERCHEX ?</strong> Dans Excel 2021, Microsoft 365 et Google Sheets, "
+                 "<a href=\"/astuces/recherchex-remplacer-recherchev/\">RECHERCHEX</a> fait la même chose en une "
+                 "seule fonction, plus simple à lire. INDEX et EQUIV restent utiles dans les versions plus "
+                 "anciennes d'Excel, pour comprendre un classeur qui les utilise déjà, et pour la recherche "
+                 "croisée ligne et colonne.</p>"
+                 "<p><strong>Si la formule renvoie #N/A.</strong> EQUIV n'a pas trouvé la valeur. Les causes "
+                 "citées par Microsoft : des espaces ou des caractères invisibles dans les cellules, un nombre "
+                 "stocké comme texte d'un côté et pas de l'autre, ou un type de recherche qui ne correspond pas au "
+                 "tri des données. Voyez aussi "
+                 "<a href=\"/astuces/comprendre-les-erreurs-excel/\">comprendre les erreurs d'Excel</a> et "
+                 "<a href=\"/astuces/sierreur/\">SIERREUR</a>.</p>",
+        "sheets": "<p>Dans Google Sheets en français, les deux fonctions portent les mêmes noms, INDEX et EQUIV, et "
+                  "s'emploient de la même façon : =INDEX(A2:A6;EQUIV(E2;B2:B6;0)). RECHERCHEX y est également "
+                  "disponible.</p>",
+        "pieges": [
+            "N'oubliez pas le 0 à la fin d'EQUIV. Sans lui, EQUIV fait une recherche approchée qui suppose une liste triée par ordre croissant, et peut renvoyer une mauvaise ligne sans afficher d'erreur.",
+            "Les deux plages doivent avoir la même hauteur et commencer sur la même ligne : A2:A6 avec B2:B6, pas A1:A6 avec B2:B6.",
+            "Si les données s'allongent, la plage A2:A6 ne suit pas : prévoyez une plage plus longue, des colonnes entières (A:A et B:B), ou mettez la liste sous forme de tableau.",
+            "EQUIV ne distingue pas les majuscules des minuscules : « lampe » et « LAMPE » sont la même valeur.",
+            "Si la valeur existe plusieurs fois, EQUIV s'arrête à la première trouvée.",
+            "#REF! signifie que le numéro de ligne ou de colonne donné à INDEX sort de la plage : vérifiez que les plages d'INDEX et d'EQUIV se correspondent.",
+        ],
+    },
+    {
         "slug": "format-pourcentage-raccourci",
         "titre": "Mettre des nombres en pourcentage avec Ctrl + Maj + % (et en euros avec Ctrl + M)",
         "court": "Mettre en pourcentage avec Ctrl + Maj + %",
@@ -81,8 +210,9 @@ ASTUCES = [
                  "<p><strong>Sans raccourci.</strong> Tous ces formats se trouvent dans l'onglet Accueil, groupe "
                  "Nombre : la liste déroulante propose Standard, Nombre, Monétaire, Comptabilité, Pourcentage, "
                  "etc. Pour tous les réglages (nombre de décimales, affichage des nombres négatifs), "
-                 "<kbd>Ctrl</kbd> + <kbd>1</kbd> (le 1 du haut du clavier, pas celui du pavé numérique) ouvre "
-                 "la boîte « Format de cellule ».</p>"
+                 "<kbd>Ctrl</kbd> + <kbd>Maj</kbd> + <kbd>1</kbd> (le 1 du haut du clavier, pas celui du pavé "
+                 "numérique) ouvre <a href=\"/astuces/format-de-cellule-ctrl-1/\">la boîte « Format de "
+                 "cellule »</a>.</p>"
                  "<p><strong>Sur Mac.</strong> Les raccourcis diffèrent selon les versions et les claviers : le "
                  "plus sûr est de passer par les boutons de l'onglet Accueil, qui sont les mêmes.</p>",
         "sheets": "<p>Dans Google Sheets, l'aide de Google indique <kbd>Ctrl</kbd> + <kbd>Maj</kbd> + <kbd>5</kbd> "
