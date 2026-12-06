@@ -38,7 +38,7 @@ Mode d'emploi pour la routine du jour :
 - [x] Mettre en pourcentage (Ctrl + Maj + %) ou en euros (Ctrl + M en français) au clavier — format-pourcentage-raccourci
 - [x] Ouvrir Format de cellule (Ctrl + 1 du pavé alphabétique, Ctrl + Maj + 1 sur un clavier français) — format-de-cellule-ctrl-1
 - [x] Poignée de recopie : créer une suite 1, 2, 3 ou lundi, mardi, mercredi — suite-jours-poignee-recopie
-- [ ] Poignée de recopie : tous les jours ouvrés, ou tous les mois
+- [x] Poignée de recopie : tous les jours ouvrés, ou tous les mois — jours-ouvres-poignee-recopie
 - [ ] Déplacer une colonne en la faisant glisser avec Maj
 - [ ] Inverser lignes et colonnes (Collage spécial, Transposer)
 - [ ] Coller seulement les valeurs (Ctrl + Maj + V)
@@ -104,7 +104,7 @@ Mode d'emploi pour la routine du jour :
 - [x] SIERREUR : remplacer #N/A ou #DIV/0! par un texte propre — sierreur
 - [x] Comprendre les erreurs #VALEUR!, #REF!, #NOM?, #DIV/0!, #N/A — comprendre-les-erreurs-excel
 - [x] INDEX et EQUIV — index-equiv
-- [ ] GAUCHE, DROITE, STXT : extraire une partie d'un texte
+- [x] GAUCHE, DROITE, STXT : extraire une partie d'un texte — extraire-texte-gauche-droite-stxt
 - [ ] SUPPRESPACE : enlever les espaces en trop
 - [ ] SUBSTITUE : remplacer un caractère dans une colonne
 - [ ] NBCAR : compter les caractères

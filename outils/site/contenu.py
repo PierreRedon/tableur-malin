@@ -39,6 +39,142 @@ PACK_MODELES = [
 
 ASTUCES = [
     {
+        "slug": "jours-ouvres-poignee-recopie",
+        "titre": "Remplir une colonne de dates sans les week-ends, ou mois par mois, avec la poignée de recopie",
+        "court": "Des dates sans week-end avec la poignée de recopie",
+        "description": "Tapez une date, tirez la poignée de recopie, puis cliquez sur le petit bouton d'options : "
+                       "« Incrémenter les jours ouvrés » saute les samedis et dimanches, « Incrémenter les mois » "
+                       "donne la même date chaque mois.",
+        "bref": "Tapez une date, tirez la poignée de recopie vers le bas, puis cliquez sur le petit bouton qui "
+                "apparaît sous la dernière cellule. Choisissez « Incrémenter les jours ouvrés » pour sauter les "
+                "samedis et dimanches, ou « Incrémenter les mois » pour obtenir la même date chaque mois. Selon la "
+                "version d'Excel, ces commandes s'appellent « Remplir les jours de la semaine » et « Remplir les mois ».",
+        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2026-12-06",
+        "video": "jours-ouvres-poignee-recopie", "etapes_excel": True,
+        "etapes": [
+            "Tapez la première date dans une cellule, par exemple 04/12/2026, puis validez avec <kbd>Entrée</kbd>.",
+            "Cliquez de nouveau sur cette cellule, placez le pointeur sur le petit carré de son angle inférieur droit (la poignée de recopie) : il devient une fine croix noire.",
+            "Maintenez le clic et tirez vers le bas jusqu'à la dernière cellule à remplir, puis relâchez. Excel écrit une date par jour, samedis et dimanches compris.",
+            "Un petit bouton apparaît juste sous la dernière cellule remplie : cliquez dessus.",
+            "Choisissez « Incrémenter les jours ouvrés » (ou « Remplir les jours de la semaine », selon la version) : les samedis et dimanches disparaissent de la liste.",
+            "Dans le même menu, « Incrémenter les mois » donne la même date chaque mois (04/12, 04/01, 04/02…) et « Incrémenter les années » la même date chaque année.",
+        ],
+        "formules": [],
+        "texte": "<p>Un planning de permanences, un suivi de chantier, une liste d'échéances : on a souvent besoin "
+                 "d'une colonne de dates qui ne contient que les jours travaillés, ou une seule date par mois. "
+                 "Inutile de les taper une à une, ni de supprimer les week-ends à la main : la "
+                 "<a href=\"/astuces/suite-jours-poignee-recopie/\">poignée de recopie</a> sait le faire, à condition "
+                 "de cliquer sur le petit bouton qu'elle affiche à la fin.</p>"
+                 "<p><strong>Le bouton d'options.</strong> Dès que vous relâchez la souris, Excel affiche un petit "
+                 "bouton carré à côté de la dernière cellule remplie. Il est souvent appelé « Options de recopie "
+                 "incrémentée ». Son menu propose plusieurs façons de remplir les cellules que vous venez de "
+                 "parcourir : vous pouvez changer d'avis autant de fois que vous voulez tant que le bouton est "
+                 "visible.</p>"
+                 "<p><strong>Deux jeux de libellés.</strong> Les versions françaises d'Excel affichent "
+                 "habituellement « Incrémenter les jours ouvrés », « Incrémenter les mois » et « Incrémenter les "
+                 "années ». L'aide en ligne actuelle de Microsoft nomme les mêmes commandes « Remplir les jours de "
+                 "la semaine », « Remplir les mois » et « Remplir les années ». Les deux désignent la même chose : "
+                 "fiez-vous à ce que votre écran affiche.</p>"
+                 "<p><strong>Jours ouvrés : du lundi au vendredi.</strong> D'après Microsoft, cette option écrit "
+                 "les jours suivants en omettant le samedi et le dimanche. Elle ne connaît pas les jours fériés : "
+                 "le 25 décembre ou le 1er mai resteront dans la liste s'ils tombent en semaine.</p>"
+                 "<p><strong>Mois et années.</strong> « Incrémenter les mois » garde le même numéro de jour et "
+                 "avance d'un mois à chaque ligne : pratique pour des loyers, des abonnements ou des échéances de "
+                 "prêt. « Incrémenter les années » fait de même d'année en année.</p>"
+                 "<p><strong>Voir le jour de la semaine.</strong> Pour vérifier d'un coup d'œil que les week-ends "
+                 "ont bien disparu, affichez le jour devant la date : ouvrez "
+                 "<a href=\"/astuces/format-de-cellule-ctrl-1/\">Format de cellule</a>, catégorie Personnalisée, et "
+                 "saisissez le type jjj jj/mm. Le 04/12/2026 s'affiche alors « ven. 04/12 », sans que la date "
+                 "contenue dans la cellule change.</p>"
+                 "<p><strong>Autre chemin.</strong> Dans l'onglet Accueil, le bouton Remplissage (groupe Édition) "
+                 "puis Série ouvre une boîte où l'on choisit une unité de temps, dont le jour ouvré et le mois. "
+                 "Utile pour une longue série dont on connaît la date de fin.</p>",
+        "sheets": "<p>Google Sheets n'affiche pas ce bouton d'options après la recopie. Pour une date par mois, "
+                  "tapez les deux premières dates (04/12/2026 et 04/01/2027) dans deux cellules voisines, "
+                  "sélectionnez-les, puis tirez le petit carré bleu : Sheets prolonge en principe la série, mais "
+                  "vérifiez les premières lignes. La formule =MOIS.DECALER(A2;1), recopiée vers le bas, donne le "
+                  "même résultat à coup sûr. Pour sauter les week-ends, utilisez la fonction des jours ouvrés, "
+                  "nommée SERIE.JOUR.OUVRE dans Excel en français : en A3, =SERIE.JOUR.OUVRE(A2;1) renvoie le jour "
+                  "ouvré qui suit la date de A2. Si Sheets ne reconnaît pas ce nom, saisissez son nom anglais, "
+                  "=WORKDAY(A2;1). Pensez à mettre les cellules au format Date.</p>",
+        "pieges": [
+            "Le bouton d'options disparaît dès que vous saisissez autre chose : si vous l'avez manqué, tirez de nouveau la poignée.",
+            "Si le bouton n'apparaît jamais, il est peut-être désactivé : regardez dans les options d'Excel (Fichier, Options, Options avancées), ou passez par l'onglet Accueil, Remplissage, Série.",
+            "Les jours fériés ne sont pas retirés : seuls les samedis et dimanches le sont.",
+            "Si la même date est recopiée partout, ou si le menu ne propose pas les options de date, Excel considère votre saisie comme du texte (elle est souvent alignée à gauche) : retapez-la sous la forme 04/12/2026.",
+            "En partant d'un 31, « Incrémenter les mois » ne peut pas écrire de 31 dans les mois plus courts : contrôlez les dates obtenues.",
+            "Tirer la poignée écrase le contenu des cellules d'arrivée : vérifiez qu'elles sont vides avant de relâcher.",
+        ],
+    },
+    {
+        "slug": "extraire-texte-gauche-droite-stxt",
+        "titre": "Extraire une partie d'un texte dans Excel : GAUCHE, DROITE et STXT",
+        "court": "Extraire une partie d'un texte : GAUCHE, DROITE, STXT",
+        "description": "=GAUCHE(A2;2) renvoie les 2 premiers caractères d'une cellule, =DROITE(A2;4) les 4 derniers "
+                       "et =STXT(A2;4;4) quatre caractères à partir du quatrième. Syntaxe, exemples et pièges.",
+        "bref": "=GAUCHE(A2;2) renvoie les deux premiers caractères de A2, =DROITE(A2;4) les quatre derniers, et "
+                "=STXT(A2;4;4) quatre caractères en partant du quatrième. Avec FR-2026-0417 en A2, vous obtenez "
+                "FR, 0417 et 2026.",
+        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2026-12-06",
+        "etapes": [
+            "Repérez la colonne qui contient les textes à découper, par exemple des références du type FR-2026-0417 en colonne A.",
+            "Pour le début du texte, tapez dans une colonne voisine =GAUCHE(A2;2) : le 2 est le nombre de caractères à garder. Résultat : FR.",
+            "Pour la fin du texte, tapez =DROITE(A2;4). Résultat : 0417.",
+            "Pour le milieu, tapez =STXT(A2;4;4) : le premier 4 est la position du premier caractère à prendre, le second le nombre de caractères. Résultat : 2026.",
+            "Validez avec <kbd>Entrée</kbd>, puis recopiez les formules vers le bas pour traiter toute la colonne.",
+        ],
+        "formules": [
+            ("=GAUCHE(A2;2)", "Les 2 premiers caractères de A2."),
+            ("=DROITE(A2;4)", "Les 4 derniers caractères de A2."),
+            ("=STXT(A2;4;4)", "4 caractères de A2, à partir du 4e."),
+            ("=GAUCHE(A2;CHERCHE(\" \";A2)-1)", "Tout ce qui précède le premier espace : le prénom dans « Camille Martin »."),
+            ("=DROITE(A2;NBCAR(A2)-CHERCHE(\" \";A2))", "Tout ce qui suit le premier espace : le nom dans « Camille Martin »."),
+            ("=CNUM(DROITE(A2;4))", "Les 4 derniers caractères, convertis en nombre (417 au lieu du texte 0417)."),
+        ],
+        "texte": "<p>Une référence produit, un numéro de dossier, un code postal dont on ne veut que le "
+                 "département : il arrive souvent qu'une seule partie d'une cellule soit utile. Trois fonctions "
+                 "découpent un texte selon l'endroit où se trouve le morceau voulu : au début, à la fin ou au "
+                 "milieu.</p>"
+                 "<p><strong>GAUCHE : le début.</strong> Syntaxe donnée par Microsoft : GAUCHE(texte; [no_car]). "
+                 "Le second argument est le nombre de caractères à extraire. Il est facultatif : sans lui, GAUCHE "
+                 "renvoie un seul caractère. S'il dépasse la longueur du texte, la fonction renvoie le texte "
+                 "entier, sans erreur.</p>"
+                 "<p><strong>DROITE : la fin.</strong> Même écriture, DROITE(texte; [no_car]), mais les caractères "
+                 "sont comptés à partir de la fin. =DROITE(A2;4) renvoie les quatre derniers.</p>"
+                 "<p><strong>STXT : le milieu.</strong> Syntaxe : STXT(texte; no_départ; no_car). no_départ est la "
+                 "position du premier caractère à extraire (1 pour le tout premier), no_car le nombre de "
+                 "caractères voulus. Dans FR-2026-0417, l'année commence au 4e caractère, car le tiret compte "
+                 "pour un : =STXT(A2;4;4) renvoie 2026. Si no_départ dépasse la longueur du texte, STXT renvoie "
+                 "un texte vide ; s'il est inférieur à 1, l'erreur #VALEUR!.</p>"
+                 "<p><strong>Quand la longueur varie.</strong> Un prénom n'a pas toujours le même nombre de "
+                 "lettres. On demande alors à CHERCHE de trouver la position de l'espace : "
+                 "=GAUCHE(A2;CHERCHE(\" \";A2)-1) garde tout ce qui précède. Pour le nom, NBCAR donne la longueur "
+                 "totale, dont on retire la position de l'espace : =DROITE(A2;NBCAR(A2)-CHERCHE(\" \";A2)). "
+                 "Microsoft décrit cette méthode dans sa page sur le fractionnement d'un texte avec des "
+                 "fonctions.</p>"
+                 "<p><strong>Le résultat est du texte.</strong> Même s'il ne contient que des chiffres, le morceau "
+                 "extrait est un texte : il s'aligne à gauche et une somme l'ignore. Pour en faire un nombre, "
+                 "entourez la formule de CNUM, ou multipliez-la par 1.</p>"
+                 "<p><strong>Plus rapide dans certains cas.</strong> Si le découpage suit un modèle simple, le "
+                 "<a href=\"/astuces/remplissage-instantane-ctrl-e/\">remplissage instantané (Ctrl + E)</a> le "
+                 "fait sans formule. L'avantage des fonctions : le résultat se met à jour si le texte d'origine "
+                 "change. Pour l'opération inverse, voyez "
+                 "<a href=\"/astuces/reunir-deux-cellules-concatener/\">réunir deux cellules</a>.</p>",
+        "sheets": "<p>Google Sheets en français propose les trois mêmes fonctions, GAUCHE, DROITE et STXT, avec le "
+                  "point-virgule comme séparateur. L'aide de Google écrit GAUCHE(chaîne; [nombre_de_caractères]) "
+                  "et précise que le nombre de caractères vaut 1 par défaut. Les formules de cette page s'y "
+                  "emploient telles quelles. Sheets dispose aussi de SPLIT, qui coupe un texte à chaque "
+                  "séparateur : =SPLIT(A2;\"-\") répartit FR, 2026 et 0417 dans trois cellules.</p>",
+        "pieges": [
+            "Les espaces et les tirets comptent comme des caractères : comptez-les pour trouver la bonne position.",
+            "Le résultat est un texte, même s'il ressemble à un nombre : 0417 garde son zéro, mais ne s'additionne pas. Utilisez CNUM pour le convertir.",
+            "Sur une date, ces fonctions travaillent sur le numéro interne de la date et non sur ce qui est affiché : pour extraire le jour, le mois ou l'année, utilisez JOUR, MOIS et ANNEE.",
+            "Un espace invisible au début de la cellule décale tout : nettoyez d'abord le texte avec SUPPRESPACE.",
+            "CHERCHE renvoie #VALEUR! si le caractère cherché est absent (un nom sans espace, par exemple) : entourez la formule de SIERREUR pour afficher autre chose.",
+            "Si vous supprimez la colonne d'origine, les formules affichent #REF! : copiez d'abord les résultats, puis collez-les en valeurs.",
+        ],
+    },
+    {
         "slug": "format-de-cellule-ctrl-1",
         "titre": "Ouvrir la boîte Format de cellule au clavier : Ctrl + 1 (Ctrl + Maj + 1 sur un clavier français)",
         "court": "Ouvrir Format de cellule avec Ctrl + Maj + 1",

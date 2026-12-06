@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Extraire une partie d&#x27;un texte dans Excel : GAUCHE, DROITE et STXT | Tableur Malin</title>
+<meta name="description" content="=GAUCHE(A2;2) renvoie les 2 premiers caractères d&#x27;une cellule, =DROITE(A2;4) les 4 derniers et =STXT(A2;4;4) quatre caractères à partir du quatrième. Syntaxe, exemples et pièges.">
+<link rel="canonical" href="https://tableurmalin.fr/astuces/extraire-texte-gauche-droite-stxt/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Tableur Malin">
+<meta property="og:title" content="Extraire une partie d&#x27;un texte dans Excel : GAUCHE, DROITE et STXT | Tableur Malin">
+<meta property="og:description" content="=GAUCHE(A2;2) renvoie les 2 premiers caractères d&#x27;une cellule, =DROITE(A2;4) les 4 derniers et =STXT(A2;4;4) quatre caractères à partir du quatrième. Syntaxe, exemples et pièges.">
+<meta property="og:url" content="https://tableurmalin.fr/astuces/extraire-texte-gauche-droite-stxt/">
+<meta property="og:locale" content="fr_FR">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Extraire une partie d'un texte dans Excel : GAUCHE, DROITE et STXT", "description": "=GAUCHE(A2;2) renvoie les 2 premiers caractères d'une cellule, =DROITE(A2;4) les 4 derniers et =STXT(A2;4;4) quatre caractères à partir du quatrième. Syntaxe, exemples et pièges.", "inLanguage": "fr", "datePublished": "2026-12-06", "dateModified": "2026-12-06", "mainEntityOfPage": "https://tableurmalin.fr/astuces/extraire-texte-gauche-droite-stxt/", "author": {"@type": "Organization", "name": "Tableur Malin", "url": "https://tableurmalin.fr/"}, "publisher": {"@type": "Organization", "name": "Tableur Malin"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "Extraire une partie d'un texte dans Excel : GAUCHE, DROITE et STXT", "inLanguage": "fr", "step": [{"@type": "HowToStep", "position": 1, "text": "Repérez la colonne qui contient les textes à découper, par exemple des références du type FR-2026-0417 en colonne A."}, {"@type": "HowToStep", "position": 2, "text": "Pour le début du texte, tapez dans une colonne voisine =GAUCHE(A2;2) : le 2 est le nombre de caractères à garder. Résultat : FR."}, {"@type": "HowToStep", "position": 3, "text": "Pour la fin du texte, tapez =DROITE(A2;4). Résultat : 0417."}, {"@type": "HowToStep", "position": 4, "text": "Pour le milieu, tapez =STXT(A2;4;4) : le premier 4 est la position du premier caractère à prendre, le second le nombre de caractères. Résultat : 2026."}, {"@type": "HowToStep", "position": 5, "text": "Validez avec Entrée, puis recopiez les formules vers le bas pour traiter toute la colonne."}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://tableurmalin.fr/"}, {"@type": "ListItem", "position": 2, "name": "Astuces", "item": "https://tableurmalin.fr/astuces/"}, {"@type": "ListItem", "position": 3, "name": "Extraire une partie d'un texte : GAUCHE, DROITE, STXT", "item": "https://tableurmalin.fr/astuces/extraire-texte-gauche-droite-stxt/"}]}</script>
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="barre">
+  <a class="marque" href="../../index.html"><span class="marque-cellule" aria-hidden="true"></span>Tableur Malin</a>
+  <nav aria-label="Navigation principale">
+    <a href="../../astuces/index.html">Astuces</a>
+    <a href="../../pack-modeles/index.html">Pack de modèles</a>
+  </nav>
+</header>
+<main id="contenu">
+<nav class="fil" aria-label="Fil d'Ariane"><a href="../../index.html">Accueil</a> / <a href="../index.html">Astuces</a></nav>
+<article class="fiche">
+<h1>Extraire une partie d&#x27;un texte dans Excel : GAUCHE, DROITE et STXT</h1>
+<p class="fiche-meta">Fonctionne dans Excel, Google Sheets. Niveau débutant.</p>
+<p class="bref">=GAUCHE(A2;2) renvoie les deux premiers caractères de A2, =DROITE(A2;4) les quatre derniers, et =STXT(A2;4;4) quatre caractères en partant du quatrième. Avec FR-2026-0417 en A2, vous obtenez FR, 0417 et 2026.</p>
+<h2>Les étapes</h2><ol class="etapes"><li>Repérez la colonne qui contient les textes à découper, par exemple des références du type FR-2026-0417 en colonne A.</li><li>Pour le début du texte, tapez dans une colonne voisine =GAUCHE(A2;2) : le 2 est le nombre de caractères à garder. Résultat : FR.</li><li>Pour la fin du texte, tapez =DROITE(A2;4). Résultat : 0417.</li><li>Pour le milieu, tapez =STXT(A2;4;4) : le premier 4 est la position du premier caractère à prendre, le second le nombre de caractères. Résultat : 2026.</li><li>Validez avec <kbd>Entrée</kbd>, puis recopiez les formules vers le bas pour traiter toute la colonne.</li></ol>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=GAUCHE(A2;2)</code><button type="button" class="copier" data-copie="=GAUCHE(A2;2)">Copier</button></div><figcaption>Les 2 premiers caractères de A2.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=DROITE(A2;4)</code><button type="button" class="copier" data-copie="=DROITE(A2;4)">Copier</button></div><figcaption>Les 4 derniers caractères de A2.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=STXT(A2;4;4)</code><button type="button" class="copier" data-copie="=STXT(A2;4;4)">Copier</button></div><figcaption>4 caractères de A2, à partir du 4e.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=GAUCHE(A2;CHERCHE(&quot; &quot;;A2)-1)</code><button type="button" class="copier" data-copie="=GAUCHE(A2;CHERCHE(&quot; &quot;;A2)-1)">Copier</button></div><figcaption>Tout ce qui précède le premier espace : le prénom dans « Camille Martin ».</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=DROITE(A2;NBCAR(A2)-CHERCHE(&quot; &quot;;A2))</code><button type="button" class="copier" data-copie="=DROITE(A2;NBCAR(A2)-CHERCHE(&quot; &quot;;A2))">Copier</button></div><figcaption>Tout ce qui suit le premier espace : le nom dans « Camille Martin ».</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=CNUM(DROITE(A2;4))</code><button type="button" class="copier" data-copie="=CNUM(DROITE(A2;4))">Copier</button></div><figcaption>Les 4 derniers caractères, convertis en nombre (417 au lieu du texte 0417).</figcaption></figure>
+<h2>À savoir</h2><p>Une référence produit, un numéro de dossier, un code postal dont on ne veut que le département : il arrive souvent qu'une seule partie d'une cellule soit utile. Trois fonctions découpent un texte selon l'endroit où se trouve le morceau voulu : au début, à la fin ou au milieu.</p><p><strong>GAUCHE : le début.</strong> Syntaxe donnée par Microsoft : GAUCHE(texte; [no_car]). Le second argument est le nombre de caractères à extraire. Il est facultatif : sans lui, GAUCHE renvoie un seul caractère. S'il dépasse la longueur du texte, la fonction renvoie le texte entier, sans erreur.</p><p><strong>DROITE : la fin.</strong> Même écriture, DROITE(texte; [no_car]), mais les caractères sont comptés à partir de la fin. =DROITE(A2;4) renvoie les quatre derniers.</p><p><strong>STXT : le milieu.</strong> Syntaxe : STXT(texte; no_départ; no_car). no_départ est la position du premier caractère à extraire (1 pour le tout premier), no_car le nombre de caractères voulus. Dans FR-2026-0417, l'année commence au 4e caractère, car le tiret compte pour un : =STXT(A2;4;4) renvoie 2026. Si no_départ dépasse la longueur du texte, STXT renvoie un texte vide ; s'il est inférieur à 1, l'erreur #VALEUR!.</p><p><strong>Quand la longueur varie.</strong> Un prénom n'a pas toujours le même nombre de lettres. On demande alors à CHERCHE de trouver la position de l'espace : =GAUCHE(A2;CHERCHE(" ";A2)-1) garde tout ce qui précède. Pour le nom, NBCAR donne la longueur totale, dont on retire la position de l'espace : =DROITE(A2;NBCAR(A2)-CHERCHE(" ";A2)). Microsoft décrit cette méthode dans sa page sur le fractionnement d'un texte avec des fonctions.</p><p><strong>Le résultat est du texte.</strong> Même s'il ne contient que des chiffres, le morceau extrait est un texte : il s'aligne à gauche et une somme l'ignore. Pour en faire un nombre, entourez la formule de CNUM, ou multipliez-la par 1.</p><p><strong>Plus rapide dans certains cas.</strong> Si le découpage suit un modèle simple, le <a href="/astuces/remplissage-instantane-ctrl-e/">remplissage instantané (Ctrl + E)</a> le fait sans formule. L'avantage des fonctions : le résultat se met à jour si le texte d'origine change. Pour l'opération inverse, voyez <a href="/astuces/reunir-deux-cellules-concatener/">réunir deux cellules</a>.</p>
+<h2>Dans Google Sheets</h2><p>Google Sheets en français propose les trois mêmes fonctions, GAUCHE, DROITE et STXT, avec le point-virgule comme séparateur. L'aide de Google écrit GAUCHE(chaîne; [nombre_de_caractères]) et précise que le nombre de caractères vaut 1 par défaut. Les formules de cette page s'y emploient telles quelles. Sheets dispose aussi de SPLIT, qui coupe un texte à chaque séparateur : =SPLIT(A2;"-") répartit FR, 2026 et 0417 dans trois cellules.</p>
+<h2>Les pièges à éviter</h2><ul><li>Les espaces et les tirets comptent comme des caractères : comptez-les pour trouver la bonne position.</li><li>Le résultat est un texte, même s&#x27;il ressemble à un nombre : 0417 garde son zéro, mais ne s&#x27;additionne pas. Utilisez CNUM pour le convertir.</li><li>Sur une date, ces fonctions travaillent sur le numéro interne de la date et non sur ce qui est affiché : pour extraire le jour, le mois ou l&#x27;année, utilisez JOUR, MOIS et ANNEE.</li><li>Un espace invisible au début de la cellule décale tout : nettoyez d&#x27;abord le texte avec SUPPRESPACE.</li><li>CHERCHE renvoie #VALEUR! si le caractère cherché est absent (un nom sans espace, par exemple) : entourez la formule de SIERREUR pour afficher autre chose.</li><li>Si vous supprimez la colonne d&#x27;origine, les formules affichent #REF! : copiez d&#x27;abord les résultats, puis collez-les en valeurs.</li></ul>
+</article>
+<section><h2>D'autres astuces</h2><ol class="feuille" start="1">
+<li><span class="num" aria-hidden="true">1</span><a class="lien-astuce" href="../../astuces/jours-ouvres-poignee-recopie/index.html">Remplir une colonne de dates sans les week-ends, ou mois par mois, avec la poignée de recopie</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+<li><span class="num" aria-hidden="true">2</span><a class="lien-astuce" href="../../astuces/format-de-cellule-ctrl-1/index.html">Ouvrir la boîte Format de cellule au clavier : Ctrl + 1 (Ctrl + Maj + 1 sur un clavier français)</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+<li><span class="num" aria-hidden="true">3</span><a class="lien-astuce" href="../../astuces/index-equiv/index.html">INDEX et EQUIV dans Excel : retrouver une valeur dans un tableau, même à gauche</a><span class="meta">Excel, Google Sheets</span><span class="meta">Intermédiaire</span></li>
+</ol></section>
+<aside class="bande-pack">
+  <h2>Des tableaux déjà prêts, plutôt que de partir d'une feuille vide</h2>
+  <p>Le pack de modèles réunit vingt tableaux prêts à remplir (budget, factures, planning, stock, prêt, épargne), avec les formules
+  déjà en place. Il fonctionne dans Excel et dans Google Sheets.</p>
+  <a class="bouton" href="../../pack-modeles/index.html">Voir le contenu du pack</a>
+</aside>
+</main>
+<footer class="pied">
+  <p>Tableur Malin publie une astuce Excel ou Google Sheets par jour, en français.</p>
+  <p><a href="../../astuces/index.html">Toutes les astuces</a> <a href="../../pack-modeles/index.html">Pack de modèles</a>
+  <a href="../../mentions-legales/index.html">Mentions légales</a></p>
+  <p class="discret">Site indépendant, sans lien avec Microsoft ni Google. Excel et Google Sheets sont des marques
+  de leurs propriétaires respectifs.</p>
+</footer>
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>
