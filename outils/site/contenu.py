@@ -39,6 +39,136 @@ PACK_MODELES = [
 
 ASTUCES = [
     {
+        "slug": "deplacer-colonne-maj-glisser",
+        "titre": "Déplacer une colonne dans Excel sans rien écraser : Maj + glisser",
+        "court": "Déplacer une colonne avec Maj + glisser",
+        "description": "Sélectionnez la colonne, maintenez Maj, attrapez le bord de la sélection et faites-la glisser : "
+                       "Excel l'insère à l'endroit du trait vert, sans remplacer les colonnes voisines. Étapes, "
+                       "variante au clavier et pièges.",
+        "bref": "Cliquez sur la lettre de la colonne pour la sélectionner. Maintenez la touche Maj, placez le pointeur "
+                "sur le bord de la sélection, puis faites glisser jusqu'à l'endroit voulu : un trait indique où la "
+                "colonne va s'insérer. Relâchez la souris, puis Maj. Les autres colonnes se décalent, rien n'est écrasé.",
+        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2026-12-07",
+        "video": "deplacer-colonne-maj-glisser", "etapes_excel": True,
+        "etapes": [
+            "Cliquez sur la lettre de la colonne à déplacer, par exemple C : toute la colonne est sélectionnée.",
+            "Maintenez la touche <kbd>Maj</kbd> enfoncée.",
+            "Placez le pointeur sur le bord de la sélection, jusqu'à ce qu'il prenne la forme d'une flèche à quatre pointes (le pointeur de déplacement).",
+            "Cliquez et faites glisser vers la gauche ou vers la droite, sans lâcher Maj : un trait épais montre entre quelles colonnes la vôtre va se placer.",
+            "Relâchez d'abord le bouton de la souris, ensuite la touche Maj : la colonne s'insère à cet endroit et les autres se décalent.",
+        ],
+        "formules": [],
+        "texte": "<p>Le prénom se retrouve trois colonnes après le nom, ou le total n'est pas à la fin du tableau : "
+                 "il faut changer l'ordre des colonnes. Le couper-coller fonctionne, mais il oblige à insérer d'abord "
+                 "une colonne vide, puis à supprimer l'ancienne. Avec la touche Maj, un seul geste suffit.</p>"
+                 "<p><strong>Ce que fait la touche Maj.</strong> L'aide de Microsoft distingue deux gestes. Faire "
+                 "glisser une colonne sans aucune touche la dépose <em>à la place</em> de la colonne d'arrivée, dont "
+                 "le contenu est remplacé. La faire glisser en maintenant Maj la <em>coupe et l'insère</em> entre "
+                 "deux colonnes : tout le reste se décale d'un cran.</p>"
+                 "<p><strong>Où attraper la colonne.</strong> Pas sur sa lettre, mais sur le bord de la sélection : "
+                 "approchez le pointeur du contour de la colonne sélectionnée jusqu'à voir la flèche à quatre "
+                 "pointes. Si le pointeur reste une croix blanche, vous êtes encore à l'intérieur des cellules.</p>"
+                 "<p><strong>L'ordre des gestes compte.</strong> Relâchez la souris avant la touche. Microsoft "
+                 "précise que si l'on relâche la touche avant le bouton de la souris, c'est l'autre opération qui "
+                 "s'applique : ici, un déplacement simple, qui remplace la colonne d'arrivée.</p>"
+                 "<p><strong>Copier au lieu de déplacer.</strong> Toujours d'après Microsoft, maintenir "
+                 "<kbd>Ctrl</kbd> pendant le glissement copie la colonne en remplaçant celle d'arrivée, et "
+                 "<kbd>Maj</kbd> + <kbd>Ctrl</kbd> la copie en l'insérant entre deux colonnes.</p>"
+                 "<p><strong>La même chose sans glisser.</strong> Sélectionnez la colonne, coupez-la avec "
+                 "<kbd>Ctrl</kbd> + <kbd>X</kbd>, faites un clic droit sur la lettre de la colonne devant laquelle "
+                 "elle doit arriver, puis choisissez « Insérer les cellules coupées ». Le résultat est identique, "
+                 "et c'est plus sûr sur un pavé tactile ou dans un très grand tableau.</p>"
+                 "<p><strong>Pour les lignes aussi.</strong> Le geste est le même avec une ligne : sélectionnez-la "
+                 "en cliquant sur son numéro (ou avec "
+                 "<a href=\"/astuces/selectionner-colonne-ctrl-espace/\">Maj + Espace</a>), puis Maj et glisser "
+                 "vers le haut ou vers le bas.</p>"
+                 "<p><strong>Et les formules ?</strong> Quand une colonne est déplacée, Excel ajuste en principe "
+                 "les formules qui s'y réfèrent. Jetez tout de même un œil à vos totaux après l'opération ; en cas "
+                 "de doute, <kbd>Ctrl</kbd> + <kbd>Z</kbd> annule le déplacement.</p>",
+        "sheets": "<p>Dans Google Sheets, la touche Maj n'est pas nécessaire. Cliquez sur la lettre de la colonne "
+                  "pour la sélectionner, puis cliquez de nouveau sur cette lettre et faites-la glisser : la colonne "
+                  "s'insère à l'endroit où vous la relâchez, et les autres se décalent. Le menu Édition contient "
+                  "aussi une commande Déplacer, qui décale la colonne sélectionnée d'un cran vers la gauche ou vers "
+                  "la droite.</p>",
+        "pieges": [
+            "Sans Maj, la colonne déposée remplace celle d'arrivée. Excel affiche alors un avertissement : répondez Annuler si ce n'est pas ce que vous vouliez.",
+            "Relâchez la souris avant la touche Maj, sinon le déplacement redevient un remplacement.",
+            "Attrapez le bord de la sélection, pas la lettre de la colonne : cliquer de nouveau sur les lettres ne fait que changer la sélection.",
+            "D'après Microsoft, on ne peut pas déplacer à la souris des colonnes qui ne se touchent pas : sélectionnez des colonnes voisines, ou déplacez-les une par une.",
+            "Si le tableau contient des cellules fusionnées, Excel peut refuser le déplacement : annulez la fusion avant de recommencer.",
+            "Une erreur de geste ? Ctrl + Z remet tout en place.",
+        ],
+    },
+    {
+        "slug": "supprespace-enlever-espaces",
+        "titre": "Enlever les espaces en trop dans Excel : la fonction SUPPRESPACE",
+        "court": "Enlever les espaces en trop avec SUPPRESPACE",
+        "description": "=SUPPRESPACE(A2) supprime les espaces au début et à la fin d'un texte et ne laisse qu'un seul "
+                       "espace entre les mots. Exemples, cas de l'espace insécable copié d'une page web, et pièges.",
+        "bref": "=SUPPRESPACE(A2) renvoie le texte de A2 sans espace au début ni à la fin, et avec un seul espace "
+                "entre les mots. « ··Camille···Martin· » devient « Camille Martin ». Si des espaces résistent, ce "
+                "sont souvent des espaces insécables : utilisez =SUPPRESPACE(SUBSTITUE(A2;CAR(160);\" \")).",
+        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2026-12-07",
+        "etapes": [
+            "Repérez la colonne à nettoyer, par exemple des noms en colonne A, copiés depuis un autre logiciel.",
+            "Dans une colonne vide voisine, tapez =SUPPRESPACE(A2) puis validez avec <kbd>Entrée</kbd>.",
+            "Recopiez la formule vers le bas pour traiter toute la colonne.",
+            "Sélectionnez les résultats, copiez-les (<kbd>Ctrl</kbd> + <kbd>C</kbd>), puis collez-les sur la colonne d'origine avec un collage spécial « Valeurs » : le texte propre remplace l'ancien.",
+            "Supprimez la colonne de formules, devenue inutile.",
+        ],
+        "formules": [
+            ("=SUPPRESPACE(A2)", "Le texte de A2 sans espace au début ni à la fin, et un seul espace entre les mots."),
+            ("=SUPPRESPACE(SUBSTITUE(A2;CAR(160);\" \"))", "Remplace d'abord les espaces insécables (code 160) par des espaces ordinaires, puis nettoie."),
+            ("=SUPPRESPACE(EPURAGE(A2))", "Retire aussi les caractères non imprimables, par exemple après une importation."),
+            ("=NBCAR(A2)-NBCAR(SUPPRESPACE(A2))", "Nombre d'espaces en trop dans A2 : 0 si la cellule est propre."),
+            ("=RECHERCHEV(SUPPRESPACE(E2);A2:B50;2;FAUX)", "Recherche qui ignore les espaces en trop dans la valeur cherchée."),
+            ("=SUBSTITUE(A2;\" \";\"\")", "Supprime tous les espaces, y compris entre les mots (utile pour un numéro de téléphone ou un IBAN)."),
+        ],
+        "texte": "<p>Deux cellules affichent « Martin », et pourtant Excel refuse de les considérer comme "
+                 "identiques : la recherche renvoie #N/A, le doublon n'est pas détecté, le tri range mal la ligne. "
+                 "Le coupable est très souvent un espace invisible, placé avant ou après le texte. Il arrive avec "
+                 "les copier-coller depuis un site web, un courriel ou un logiciel de gestion.</p>"
+                 "<p><strong>Ce que fait SUPPRESPACE.</strong> D'après Microsoft, la fonction supprime tous les "
+                 "espaces d'un texte, à l'exception des espaces simples entre les mots. Sa syntaxe tient en un "
+                 "argument : SUPPRESPACE(texte), où texte est une cellule ou un texte entre guillemets. Les espaces "
+                 "du début et de la fin disparaissent, et les doubles ou triples espaces au milieu sont ramenés à "
+                 "un seul.</p>"
+                 "<p><strong>Vérifier qu'il y a bien un espace.</strong> Comparez les longueurs : "
+                 "=NBCAR(A2)-NBCAR(SUPPRESPACE(A2)) renvoie le nombre d'espaces en trop. Si le résultat est 0 alors "
+                 "que le problème persiste, il s'agit d'un autre caractère invisible.</p>"
+                 "<p><strong>L'espace insécable, le piège classique.</strong> Microsoft précise que SUPPRESPACE ne "
+                 "retire que l'espace ordinaire (code 32). Les textes venus de pages web contiennent souvent un "
+                 "autre caractère, l'espace insécable (code 160), que la fonction laisse en place. La parade "
+                 "consiste à le remplacer d'abord par un espace ordinaire avec SUBSTITUE : "
+                 "=SUPPRESPACE(SUBSTITUE(A2;CAR(160);\" \")).</p>"
+                 "<p><strong>Les caractères non imprimables.</strong> Après une importation, des caractères de "
+                 "contrôle peuvent aussi se glisser dans les cellules. La fonction EPURAGE les retire ; Microsoft "
+                 "recommande de combiner les deux : =SUPPRESPACE(EPURAGE(A2)).</p>"
+                 "<p><strong>Dans une recherche.</strong> Si c'est la valeur cherchée qui contient l'espace, "
+                 "nettoyez-la directement dans la formule : =RECHERCHEV(SUPPRESPACE(E2);A2:B50;2;FAUX). Si ce sont "
+                 "les données du tableau, mieux vaut les nettoyer une fois pour toutes, comme dans les étapes "
+                 "ci-dessus. Voyez aussi "
+                 "<a href=\"/astuces/recherchev/\">pourquoi RECHERCHEV renvoie #N/A</a>.</p>"
+                 "<p><strong>Sans formule.</strong> Pour supprimer tous les espaces d'une colonne, y compris entre "
+                 "les mots, <a href=\"/astuces/rechercher-remplacer-ctrl-h/\">Rechercher et remplacer (Ctrl + H)</a> "
+                 "suffit : tapez un espace dans « Rechercher », ne mettez rien dans « Remplacer par ». À réserver "
+                 "aux numéros et aux codes, car les prénoms composés et les adresses y perdraient leurs espaces "
+                 "utiles.</p>",
+        "sheets": "<p>Google Sheets en français propose la même fonction, SUPPRESPACE, avec la même écriture : "
+                  "=SUPPRESPACE(A2). Les formules de cette page s'y emploient telles quelles, avec le "
+                  "point-virgule. Sheets dispose aussi d'une commande sans formule : sélectionnez la plage, puis "
+                  "ouvrez le menu Données, « Nettoyage des données », « Supprimer les espaces ». Selon votre "
+                  "version, le libellé peut différer légèrement ; la fonction, elle, marche dans tous les cas.</p>",
+        "pieges": [
+            "SUPPRESPACE ne retire pas l'espace insécable (code 160), fréquent dans les textes copiés du web : ajoutez SUBSTITUE(A2;CAR(160);\" \").",
+            "Le résultat est toujours un texte. Sur un nombre, il ne s'additionne plus : entourez la formule de CNUM pour retrouver un nombre.",
+            "La fonction garde un espace entre les mots : pour les supprimer tous, utilisez SUBSTITUE(A2;\" \";\"\").",
+            "La formule ne modifie pas la cellule d'origine : collez le résultat en valeurs par-dessus avant de supprimer la colonne de formules, sinon vous obtiendrez #REF!.",
+            "En français, les milliers s'écrivent avec une espace (1 250) : un nombre importé sous cette forme peut être un texte. =CNUM(SUBSTITUE(SUBSTITUE(A2;CAR(160);\"\");\" \";\"\")) le convertit.",
+            "Après nettoyage, relancez la suppression des doublons : des lignes qui semblaient différentes peuvent devenir identiques.",
+        ],
+    },
+    {
         "slug": "jours-ouvres-poignee-recopie",
         "titre": "Remplir une colonne de dates sans les week-ends, ou mois par mois, avec la poignée de recopie",
         "court": "Des dates sans week-end avec la poignée de recopie",

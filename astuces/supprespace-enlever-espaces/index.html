@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Enlever les espaces en trop dans Excel : la fonction SUPPRESPACE | Tableur Malin</title>
+<meta name="description" content="=SUPPRESPACE(A2) supprime les espaces au début et à la fin d&#x27;un texte et ne laisse qu&#x27;un seul espace entre les mots. Exemples, cas de l&#x27;espace insécable copié d&#x27;une page web, et pièges.">
+<link rel="canonical" href="https://tableurmalin.fr/astuces/supprespace-enlever-espaces/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Tableur Malin">
+<meta property="og:title" content="Enlever les espaces en trop dans Excel : la fonction SUPPRESPACE | Tableur Malin">
+<meta property="og:description" content="=SUPPRESPACE(A2) supprime les espaces au début et à la fin d&#x27;un texte et ne laisse qu&#x27;un seul espace entre les mots. Exemples, cas de l&#x27;espace insécable copié d&#x27;une page web, et pièges.">
+<meta property="og:url" content="https://tableurmalin.fr/astuces/supprespace-enlever-espaces/">
+<meta property="og:locale" content="fr_FR">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Enlever les espaces en trop dans Excel : la fonction SUPPRESPACE", "description": "=SUPPRESPACE(A2) supprime les espaces au début et à la fin d'un texte et ne laisse qu'un seul espace entre les mots. Exemples, cas de l'espace insécable copié d'une page web, et pièges.", "inLanguage": "fr", "datePublished": "2026-12-07", "dateModified": "2026-12-07", "mainEntityOfPage": "https://tableurmalin.fr/astuces/supprespace-enlever-espaces/", "author": {"@type": "Organization", "name": "Tableur Malin", "url": "https://tableurmalin.fr/"}, "publisher": {"@type": "Organization", "name": "Tableur Malin"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "Enlever les espaces en trop dans Excel : la fonction SUPPRESPACE", "inLanguage": "fr", "step": [{"@type": "HowToStep", "position": 1, "text": "Repérez la colonne à nettoyer, par exemple des noms en colonne A, copiés depuis un autre logiciel."}, {"@type": "HowToStep", "position": 2, "text": "Dans une colonne vide voisine, tapez =SUPPRESPACE(A2) puis validez avec Entrée."}, {"@type": "HowToStep", "position": 3, "text": "Recopiez la formule vers le bas pour traiter toute la colonne."}, {"@type": "HowToStep", "position": 4, "text": "Sélectionnez les résultats, copiez-les (Ctrl + C), puis collez-les sur la colonne d'origine avec un collage spécial « Valeurs » : le texte propre remplace l'ancien."}, {"@type": "HowToStep", "position": 5, "text": "Supprimez la colonne de formules, devenue inutile."}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://tableurmalin.fr/"}, {"@type": "ListItem", "position": 2, "name": "Astuces", "item": "https://tableurmalin.fr/astuces/"}, {"@type": "ListItem", "position": 3, "name": "Enlever les espaces en trop avec SUPPRESPACE", "item": "https://tableurmalin.fr/astuces/supprespace-enlever-espaces/"}]}</script>
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="barre">
+  <a class="marque" href="../../index.html"><span class="marque-cellule" aria-hidden="true"></span>Tableur Malin</a>
+  <nav aria-label="Navigation principale">
+    <a href="../../astuces/index.html">Astuces</a>
+    <a href="../../pack-modeles/index.html">Pack de modèles</a>
+  </nav>
+</header>
+<main id="contenu">
+<nav class="fil" aria-label="Fil d'Ariane"><a href="../../index.html">Accueil</a> / <a href="../index.html">Astuces</a></nav>
+<article class="fiche">
+<h1>Enlever les espaces en trop dans Excel : la fonction SUPPRESPACE</h1>
+<p class="fiche-meta">Fonctionne dans Excel, Google Sheets. Niveau débutant.</p>
+<p class="bref">=SUPPRESPACE(A2) renvoie le texte de A2 sans espace au début ni à la fin, et avec un seul espace entre les mots. « ··Camille···Martin· » devient « Camille Martin ». Si des espaces résistent, ce sont souvent des espaces insécables : utilisez =SUPPRESPACE(SUBSTITUE(A2;CAR(160);&quot; &quot;)).</p>
+<h2>Les étapes</h2><ol class="etapes"><li>Repérez la colonne à nettoyer, par exemple des noms en colonne A, copiés depuis un autre logiciel.</li><li>Dans une colonne vide voisine, tapez =SUPPRESPACE(A2) puis validez avec <kbd>Entrée</kbd>.</li><li>Recopiez la formule vers le bas pour traiter toute la colonne.</li><li>Sélectionnez les résultats, copiez-les (<kbd>Ctrl</kbd> + <kbd>C</kbd>), puis collez-les sur la colonne d'origine avec un collage spécial « Valeurs » : le texte propre remplace l'ancien.</li><li>Supprimez la colonne de formules, devenue inutile.</li></ol>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=SUPPRESPACE(A2)</code><button type="button" class="copier" data-copie="=SUPPRESPACE(A2)">Copier</button></div><figcaption>Le texte de A2 sans espace au début ni à la fin, et un seul espace entre les mots.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=SUPPRESPACE(SUBSTITUE(A2;CAR(160);&quot; &quot;))</code><button type="button" class="copier" data-copie="=SUPPRESPACE(SUBSTITUE(A2;CAR(160);&quot; &quot;))">Copier</button></div><figcaption>Remplace d&#x27;abord les espaces insécables (code 160) par des espaces ordinaires, puis nettoie.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=SUPPRESPACE(EPURAGE(A2))</code><button type="button" class="copier" data-copie="=SUPPRESPACE(EPURAGE(A2))">Copier</button></div><figcaption>Retire aussi les caractères non imprimables, par exemple après une importation.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=NBCAR(A2)-NBCAR(SUPPRESPACE(A2))</code><button type="button" class="copier" data-copie="=NBCAR(A2)-NBCAR(SUPPRESPACE(A2))">Copier</button></div><figcaption>Nombre d&#x27;espaces en trop dans A2 : 0 si la cellule est propre.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=RECHERCHEV(SUPPRESPACE(E2);A2:B50;2;FAUX)</code><button type="button" class="copier" data-copie="=RECHERCHEV(SUPPRESPACE(E2);A2:B50;2;FAUX)">Copier</button></div><figcaption>Recherche qui ignore les espaces en trop dans la valeur cherchée.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=SUBSTITUE(A2;&quot; &quot;;&quot;&quot;)</code><button type="button" class="copier" data-copie="=SUBSTITUE(A2;&quot; &quot;;&quot;&quot;)">Copier</button></div><figcaption>Supprime tous les espaces, y compris entre les mots (utile pour un numéro de téléphone ou un IBAN).</figcaption></figure>
+<h2>À savoir</h2><p>Deux cellules affichent « Martin », et pourtant Excel refuse de les considérer comme identiques : la recherche renvoie #N/A, le doublon n'est pas détecté, le tri range mal la ligne. Le coupable est très souvent un espace invisible, placé avant ou après le texte. Il arrive avec les copier-coller depuis un site web, un courriel ou un logiciel de gestion.</p><p><strong>Ce que fait SUPPRESPACE.</strong> D'après Microsoft, la fonction supprime tous les espaces d'un texte, à l'exception des espaces simples entre les mots. Sa syntaxe tient en un argument : SUPPRESPACE(texte), où texte est une cellule ou un texte entre guillemets. Les espaces du début et de la fin disparaissent, et les doubles ou triples espaces au milieu sont ramenés à un seul.</p><p><strong>Vérifier qu'il y a bien un espace.</strong> Comparez les longueurs : =NBCAR(A2)-NBCAR(SUPPRESPACE(A2)) renvoie le nombre d'espaces en trop. Si le résultat est 0 alors que le problème persiste, il s'agit d'un autre caractère invisible.</p><p><strong>L'espace insécable, le piège classique.</strong> Microsoft précise que SUPPRESPACE ne retire que l'espace ordinaire (code 32). Les textes venus de pages web contiennent souvent un autre caractère, l'espace insécable (code 160), que la fonction laisse en place. La parade consiste à le remplacer d'abord par un espace ordinaire avec SUBSTITUE : =SUPPRESPACE(SUBSTITUE(A2;CAR(160);" ")).</p><p><strong>Les caractères non imprimables.</strong> Après une importation, des caractères de contrôle peuvent aussi se glisser dans les cellules. La fonction EPURAGE les retire ; Microsoft recommande de combiner les deux : =SUPPRESPACE(EPURAGE(A2)).</p><p><strong>Dans une recherche.</strong> Si c'est la valeur cherchée qui contient l'espace, nettoyez-la directement dans la formule : =RECHERCHEV(SUPPRESPACE(E2);A2:B50;2;FAUX). Si ce sont les données du tableau, mieux vaut les nettoyer une fois pour toutes, comme dans les étapes ci-dessus. Voyez aussi <a href="/astuces/recherchev/">pourquoi RECHERCHEV renvoie #N/A</a>.</p><p><strong>Sans formule.</strong> Pour supprimer tous les espaces d'une colonne, y compris entre les mots, <a href="/astuces/rechercher-remplacer-ctrl-h/">Rechercher et remplacer (Ctrl + H)</a> suffit : tapez un espace dans « Rechercher », ne mettez rien dans « Remplacer par ». À réserver aux numéros et aux codes, car les prénoms composés et les adresses y perdraient leurs espaces utiles.</p>
+<h2>Dans Google Sheets</h2><p>Google Sheets en français propose la même fonction, SUPPRESPACE, avec la même écriture : =SUPPRESPACE(A2). Les formules de cette page s'y emploient telles quelles, avec le point-virgule. Sheets dispose aussi d'une commande sans formule : sélectionnez la plage, puis ouvrez le menu Données, « Nettoyage des données », « Supprimer les espaces ». Selon votre version, le libellé peut différer légèrement ; la fonction, elle, marche dans tous les cas.</p>
+<h2>Les pièges à éviter</h2><ul><li>SUPPRESPACE ne retire pas l&#x27;espace insécable (code 160), fréquent dans les textes copiés du web : ajoutez SUBSTITUE(A2;CAR(160);&quot; &quot;).</li><li>Le résultat est toujours un texte. Sur un nombre, il ne s&#x27;additionne plus : entourez la formule de CNUM pour retrouver un nombre.</li><li>La fonction garde un espace entre les mots : pour les supprimer tous, utilisez SUBSTITUE(A2;&quot; &quot;;&quot;&quot;).</li><li>La formule ne modifie pas la cellule d&#x27;origine : collez le résultat en valeurs par-dessus avant de supprimer la colonne de formules, sinon vous obtiendrez #REF!.</li><li>En français, les milliers s&#x27;écrivent avec une espace (1 250) : un nombre importé sous cette forme peut être un texte. =CNUM(SUBSTITUE(SUBSTITUE(A2;CAR(160);&quot;&quot;);&quot; &quot;;&quot;&quot;)) le convertit.</li><li>Après nettoyage, relancez la suppression des doublons : des lignes qui semblaient différentes peuvent devenir identiques.</li></ul>
+</article>
+<section><h2>D'autres astuces</h2><ol class="feuille" start="1">
+<li><span class="num" aria-hidden="true">1</span><a class="lien-astuce" href="../../astuces/deplacer-colonne-maj-glisser/index.html">Déplacer une colonne dans Excel sans rien écraser : Maj + glisser</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+<li><span class="num" aria-hidden="true">2</span><a class="lien-astuce" href="../../astuces/jours-ouvres-poignee-recopie/index.html">Remplir une colonne de dates sans les week-ends, ou mois par mois, avec la poignée de recopie</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+<li><span class="num" aria-hidden="true">3</span><a class="lien-astuce" href="../../astuces/extraire-texte-gauche-droite-stxt/index.html">Extraire une partie d&#x27;un texte dans Excel : GAUCHE, DROITE et STXT</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+</ol></section>
+<aside class="bande-pack">
+  <h2>Des tableaux déjà prêts, plutôt que de partir d'une feuille vide</h2>
+  <p>Le pack de modèles réunit vingt tableaux prêts à remplir (budget, factures, planning, stock, prêt, épargne), avec les formules
+  déjà en place. Il fonctionne dans Excel et dans Google Sheets.</p>
+  <a class="bouton" href="../../pack-modeles/index.html">Voir le contenu du pack</a>
+</aside>
+</main>
+<footer class="pied">
+  <p>Tableur Malin publie une astuce Excel ou Google Sheets par jour, en français.</p>
+  <p><a href="../../astuces/index.html">Toutes les astuces</a> <a href="../../pack-modeles/index.html">Pack de modèles</a>
+  <a href="../../mentions-legales/index.html">Mentions légales</a></p>
+  <p class="discret">Site indépendant, sans lien avec Microsoft ni Google. Excel et Google Sheets sont des marques
+  de leurs propriétaires respectifs.</p>
+</footer>
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>

@@ -39,7 +39,7 @@ Mode d'emploi pour la routine du jour :
 - [x] Ouvrir Format de cellule (Ctrl + 1 du pavé alphabétique, Ctrl + Maj + 1 sur un clavier français) — format-de-cellule-ctrl-1
 - [x] Poignée de recopie : créer une suite 1, 2, 3 ou lundi, mardi, mercredi — suite-jours-poignee-recopie
 - [x] Poignée de recopie : tous les jours ouvrés, ou tous les mois — jours-ouvres-poignee-recopie
-- [ ] Déplacer une colonne en la faisant glisser avec Maj
+- [x] Déplacer une colonne en la faisant glisser avec Maj — deplacer-colonne-maj-glisser
 - [ ] Inverser lignes et colonnes (Collage spécial, Transposer)
 - [ ] Coller seulement les valeurs (Ctrl + Maj + V)
 - [ ] Reproduire la mise en forme (pinceau, double-clic pour le verrouiller)
@@ -105,7 +105,7 @@ Mode d'emploi pour la routine du jour :
 - [x] Comprendre les erreurs #VALEUR!, #REF!, #NOM?, #DIV/0!, #N/A — comprendre-les-erreurs-excel
 - [x] INDEX et EQUIV — index-equiv
 - [x] GAUCHE, DROITE, STXT : extraire une partie d'un texte — extraire-texte-gauche-droite-stxt
-- [ ] SUPPRESPACE : enlever les espaces en trop
+- [x] SUPPRESPACE : enlever les espaces en trop — supprespace-enlever-espaces
 - [ ] SUBSTITUE : remplacer un caractère dans une colonne
 - [ ] NBCAR : compter les caractères
 - [ ] TEXTE : afficher une date ou un nombre comme on veut
