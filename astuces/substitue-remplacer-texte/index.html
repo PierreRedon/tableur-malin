@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Remplacer un caractère dans toute une colonne Excel : la fonction SUBSTITUE | Tableur Malin</title>
+<meta name="description" content="=SUBSTITUE(A2;&quot;-&quot;;&quot; &quot;) remplace chaque tiret de A2 par un espace. Syntaxe, exemples (point en virgule, espaces, parenthèses), différence avec REMPLACER et pièges.">
+<link rel="canonical" href="https://tableurmalin.fr/astuces/substitue-remplacer-texte/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Tableur Malin">
+<meta property="og:title" content="Remplacer un caractère dans toute une colonne Excel : la fonction SUBSTITUE | Tableur Malin">
+<meta property="og:description" content="=SUBSTITUE(A2;&quot;-&quot;;&quot; &quot;) remplace chaque tiret de A2 par un espace. Syntaxe, exemples (point en virgule, espaces, parenthèses), différence avec REMPLACER et pièges.">
+<meta property="og:url" content="https://tableurmalin.fr/astuces/substitue-remplacer-texte/">
+<meta property="og:locale" content="fr_FR">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Remplacer un caractère dans toute une colonne Excel : la fonction SUBSTITUE", "description": "=SUBSTITUE(A2;\"-\";\" \") remplace chaque tiret de A2 par un espace. Syntaxe, exemples (point en virgule, espaces, parenthèses), différence avec REMPLACER et pièges.", "inLanguage": "fr", "datePublished": "2026-12-08", "dateModified": "2026-12-08", "mainEntityOfPage": "https://tableurmalin.fr/astuces/substitue-remplacer-texte/", "author": {"@type": "Organization", "name": "Tableur Malin", "url": "https://tableurmalin.fr/"}, "publisher": {"@type": "Organization", "name": "Tableur Malin"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "Remplacer un caractère dans toute une colonne Excel : la fonction SUBSTITUE", "inLanguage": "fr", "step": [{"@type": "HowToStep", "position": 1, "text": "Repérez la colonne à corriger, par exemple des références en colonne A écrites « AB-2026-01 »."}, {"@type": "HowToStep", "position": 2, "text": "Dans une colonne vide voisine, tapez =SUBSTITUE(A2;\"-\";\" \") puis validez avec Entrée."}, {"@type": "HowToStep", "position": 3, "text": "Recopiez la formule vers le bas pour traiter toute la colonne."}, {"@type": "HowToStep", "position": 4, "text": "Pour garder seulement le résultat, copiez-le, puis collez-le en « Valeurs » sur la colonne d'origine."}, {"@type": "HowToStep", "position": 5, "text": "Supprimez ensuite la colonne de formules."}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://tableurmalin.fr/"}, {"@type": "ListItem", "position": 2, "name": "Astuces", "item": "https://tableurmalin.fr/astuces/"}, {"@type": "ListItem", "position": 3, "name": "Remplacer un caractère avec SUBSTITUE", "item": "https://tableurmalin.fr/astuces/substitue-remplacer-texte/"}]}</script>
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="barre">
+  <a class="marque" href="../../index.html"><span class="marque-cellule" aria-hidden="true"></span>Tableur Malin</a>
+  <nav aria-label="Navigation principale">
+    <a href="../../astuces/index.html">Astuces</a>
+    <a href="../../pack-modeles/index.html">Pack de modèles</a>
+  </nav>
+</header>
+<main id="contenu">
+<nav class="fil" aria-label="Fil d'Ariane"><a href="../../index.html">Accueil</a> / <a href="../index.html">Astuces</a></nav>
+<article class="fiche">
+<h1>Remplacer un caractère dans toute une colonne Excel : la fonction SUBSTITUE</h1>
+<p class="fiche-meta">Fonctionne dans Excel, Google Sheets. Niveau débutant.</p>
+<p class="bref">=SUBSTITUE(A2;&quot;-&quot;;&quot; &quot;) renvoie le texte de A2 où chaque tiret est remplacé par un espace. La fonction prend trois arguments : le texte, ce qu&#x27;il faut remplacer, et par quoi. Un quatrième, facultatif, indique quelle occurrence remplacer ; sans lui, elles le sont toutes.</p>
+<h2>Les étapes</h2><ol class="etapes"><li>Repérez la colonne à corriger, par exemple des références en colonne A écrites « AB-2026-01 ».</li><li>Dans une colonne vide voisine, tapez =SUBSTITUE(A2;"-";" ") puis validez avec <kbd>Entrée</kbd>.</li><li>Recopiez la formule vers le bas pour traiter toute la colonne.</li><li>Pour garder seulement le résultat, copiez-le, puis collez-le en « Valeurs » sur la colonne d'origine.</li><li>Supprimez ensuite la colonne de formules.</li></ol>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=SUBSTITUE(A2;&quot;-&quot;;&quot; &quot;)</code><button type="button" class="copier" data-copie="=SUBSTITUE(A2;&quot;-&quot;;&quot; &quot;)">Copier</button></div><figcaption>Remplace tous les tirets de A2 par un espace.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=SUBSTITUE(A2;&quot; &quot;;&quot;&quot;)</code><button type="button" class="copier" data-copie="=SUBSTITUE(A2;&quot; &quot;;&quot;&quot;)">Copier</button></div><figcaption>Supprime tous les espaces : on remplace par « rien », deux guillemets collés.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=SUBSTITUE(A2;&quot;-&quot;;&quot;/&quot;;1)</code><button type="button" class="copier" data-copie="=SUBSTITUE(A2;&quot;-&quot;;&quot;/&quot;;1)">Copier</button></div><figcaption>Ne remplace que le premier tiret, grâce au quatrième argument.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=CNUM(SUBSTITUE(A2;&quot;.&quot;;&quot;,&quot;))</code><button type="button" class="copier" data-copie="=CNUM(SUBSTITUE(A2;&quot;.&quot;;&quot;,&quot;))">Copier</button></div><figcaption>Transforme « 12.5 » en nombre 12,5 : le point devient une virgule, puis CNUM convertit le texte en nombre.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=SUBSTITUE(SUBSTITUE(A2;&quot;(&quot;;&quot;&quot;);&quot;)&quot;;&quot;&quot;)</code><button type="button" class="copier" data-copie="=SUBSTITUE(SUBSTITUE(A2;&quot;(&quot;;&quot;&quot;);&quot;)&quot;;&quot;&quot;)">Copier</button></div><figcaption>Deux remplacements à la suite : enlève les parenthèses ouvrantes et fermantes.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=NBCAR(A2)-NBCAR(SUBSTITUE(A2;&quot;,&quot;;&quot;&quot;))</code><button type="button" class="copier" data-copie="=NBCAR(A2)-NBCAR(SUBSTITUE(A2;&quot;,&quot;;&quot;&quot;))">Copier</button></div><figcaption>Compte les virgules de A2, en comparant la longueur du texte avec et sans elles.</figcaption></figure>
+<h2>À savoir</h2><p>Des références écrites avec des tirets au lieu d'espaces, des prix exportés avec un point à la place de la virgule, des numéros de téléphone pleins de points : quand le même caractère est à corriger dans des centaines de cellules, SUBSTITUE le fait par formule, sans toucher aux données d'origine.</p><p><strong>La syntaxe.</strong> D'après Microsoft : SUBSTITUE(texte; ancien_texte; nouveau_texte; [no_position]). <em>texte</em> est la cellule à traiter, <em>ancien_texte</em> ce qu'il faut remplacer, <em>nouveau_texte</em> ce qu'on met à la place. Les textes tapés dans la formule s'écrivent entre guillemets.</p><p><strong>Toutes les occurrences, ou une seule.</strong> Sans quatrième argument, chaque occurrence est remplacée. Si vous indiquez un numéro, seule l'occurrence correspondante l'est : Microsoft donne l'exemple =SUBSTITUE(A4;"1";"2";3), qui change uniquement le troisième « 1 » du texte.</p><p><strong>Supprimer un caractère.</strong> Pour enlever au lieu de remplacer, donnez un texte vide comme troisième argument : deux guillemets sans rien entre eux. =SUBSTITUE(A2;".";"") retire tous les points d'un numéro de téléphone.</p><p><strong>Plusieurs remplacements.</strong> Une formule SUBSTITUE ne remplace qu'un texte à la fois. Pour en traiter deux, placez une fonction dans l'autre : le résultat de la première sert de texte de départ à la seconde, comme dans l'exemple des parenthèses ci-dessus.</p><p><strong>SUBSTITUE ou REMPLACER ?</strong> Microsoft distingue les deux : SUBSTITUE remplace un texte précis, où qu'il se trouve ; REMPLACER remplace ce qui se trouve à un emplacement précis (par exemple les trois premiers caractères), quel que soit le texte.</p><p><strong>Sans formule.</strong> Pour corriger directement les cellules, <a href="/astuces/rechercher-remplacer-ctrl-h/">Rechercher et remplacer (Ctrl + H)</a> fait le même travail. La formule garde l'avantage quand les données d'origine doivent rester intactes, ou quand de nouvelles lignes arrivent régulièrement. Pour les espaces en trop, voyez aussi <a href="/astuces/supprespace-enlever-espaces/">SUPPRESPACE</a>.</p>
+<h2>Dans Google Sheets</h2><p>Google Sheets en français propose la même fonction, SUBSTITUE, avec les mêmes arguments dans le même ordre ; l'aide de Google les nomme texte_à_rechercher, rechercher, remplacer_par et numéro_occurrence. Les formules de cette page s'y emploient telles quelles, avec le point-virgule. Google précise que la fonction renvoie du texte et conseille CNUM pour obtenir un nombre.</p>
+<h2>Les pièges à éviter</h2><ul><li>Le résultat est toujours un texte, même s&#x27;il ressemble à un nombre : entourez la formule de CNUM pour pouvoir l&#x27;additionner.</li><li>La fonction tient compte des majuscules et des minuscules : « ventes » ne remplace pas « Ventes ». Si rien ne change, vérifiez d&#x27;abord la casse.</li><li>Elle remplace aussi à l&#x27;intérieur des mots : remplacer « an » modifie aussi « banane ». Testez sur quelques lignes avant de recopier.</li><li>Un espace qui résiste est souvent un espace insécable, copié d&#x27;une page web : remplacez-le avec SUBSTITUE(A2;CAR(160);&quot; &quot;).</li><li>La formule ne modifie pas la cellule d&#x27;origine : collez le résultat en valeurs avant de supprimer la colonne de départ, sinon vous obtiendrez #REF!.</li><li>N&#x27;oubliez pas les guillemets autour des textes tapés dans la formule, et le point-virgule entre les arguments.</li></ul>
+</article>
+<section><h2>D'autres astuces</h2><ol class="feuille" start="1">
+<li><span class="num" aria-hidden="true">1</span><a class="lien-astuce" href="../../astuces/transposer-lignes-colonnes/index.html">Inverser les lignes et les colonnes dans Excel : copier, puis Transposer</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+<li><span class="num" aria-hidden="true">2</span><a class="lien-astuce" href="../../astuces/deplacer-colonne-maj-glisser/index.html">Déplacer une colonne dans Excel sans rien écraser : Maj + glisser</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+<li><span class="num" aria-hidden="true">3</span><a class="lien-astuce" href="../../astuces/supprespace-enlever-espaces/index.html">Enlever les espaces en trop dans Excel : la fonction SUPPRESPACE</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+</ol></section>
+<aside class="bande-pack">
+  <h2>Des tableaux déjà prêts, plutôt que de partir d'une feuille vide</h2>
+  <p>Le pack de modèles réunit vingt tableaux prêts à remplir (budget, factures, planning, stock, prêt, épargne), avec les formules
+  déjà en place. Il fonctionne dans Excel et dans Google Sheets.</p>
+  <a class="bouton" href="../../pack-modeles/index.html">Voir le contenu du pack</a>
+</aside>
+</main>
+<footer class="pied">
+  <p>Tableur Malin publie une astuce Excel ou Google Sheets par jour, en français.</p>
+  <p><a href="../../astuces/index.html">Toutes les astuces</a> <a href="../../pack-modeles/index.html">Pack de modèles</a>
+  <a href="../../mentions-legales/index.html">Mentions légales</a></p>
+  <p class="discret">Site indépendant, sans lien avec Microsoft ni Google. Excel et Google Sheets sont des marques
+  de leurs propriétaires respectifs.</p>
+</footer>
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>

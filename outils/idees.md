@@ -40,7 +40,7 @@ Mode d'emploi pour la routine du jour :
 - [x] Poignée de recopie : créer une suite 1, 2, 3 ou lundi, mardi, mercredi — suite-jours-poignee-recopie
 - [x] Poignée de recopie : tous les jours ouvrés, ou tous les mois — jours-ouvres-poignee-recopie
 - [x] Déplacer une colonne en la faisant glisser avec Maj — deplacer-colonne-maj-glisser
-- [ ] Inverser lignes et colonnes (Collage spécial, Transposer)
+- [x] Inverser lignes et colonnes (Collage spécial, Transposer) — transposer-lignes-colonnes
 - [ ] Coller seulement les valeurs (Ctrl + Maj + V)
 - [ ] Reproduire la mise en forme (pinceau, double-clic pour le verrouiller)
 - [ ] Élargir toutes les colonnes d'un coup (sélection totale puis double-clic)
@@ -106,7 +106,7 @@ Mode d'emploi pour la routine du jour :
 - [x] INDEX et EQUIV — index-equiv
 - [x] GAUCHE, DROITE, STXT : extraire une partie d'un texte — extraire-texte-gauche-droite-stxt
 - [x] SUPPRESPACE : enlever les espaces en trop — supprespace-enlever-espaces
-- [ ] SUBSTITUE : remplacer un caractère dans une colonne
+- [x] SUBSTITUE : remplacer un caractère dans une colonne — substitue-remplacer-texte
 - [ ] NBCAR : compter les caractères
 - [ ] TEXTE : afficher une date ou un nombre comme on veut
 - [ ] AUJOURDHUI et MAINTENANT

@@ -39,6 +39,132 @@ PACK_MODELES = [
 
 ASTUCES = [
     {
+        "slug": "transposer-lignes-colonnes",
+        "titre": "Inverser les lignes et les colonnes dans Excel : copier, puis Transposer",
+        "court": "Inverser lignes et colonnes avec Transposer",
+        "description": "Copiez le tableau, faites un clic droit sur une cellule vide, puis choisissez Transposer dans "
+                       "les options de collage : les lignes deviennent des colonnes. Étapes, variante au clavier, "
+                       "fonction TRANSPOSE et pièges.",
+        "bref": "Sélectionnez le tableau et copiez-le avec Ctrl + C. Faites un clic droit sur une cellule vide, puis, "
+                "sous « Options de collage », cliquez sur le bouton Transposer : les lignes deviennent des colonnes "
+                "et inversement. Le tableau d'origine reste en place, vous pouvez ensuite le supprimer.",
+        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2026-12-08",
+        "video": "transposer-lignes-colonnes", "etapes_excel": True,
+        "etapes": [
+            "Sélectionnez le tableau à retourner, titres compris, par exemple A1:D2.",
+            "Copiez-le avec <kbd>Ctrl</kbd> + <kbd>C</kbd>. Il faut bien copier : avec Couper, la transposition n'est pas proposée.",
+            "Faites un clic droit sur une cellule vide, à un endroit où le nouveau tableau aura la place de s'étendre : elle en sera le coin supérieur gauche.",
+            "Sous « Options de collage », cliquez sur le bouton Transposer (son nom s'affiche quand le pointeur passe dessus).",
+            "Vérifiez le résultat, puis supprimez l'ancien tableau s'il ne sert plus.",
+        ],
+        "formules": [
+            ("=TRANSPOSE(A1:D2)", "Affiche le tableau A1:D2 retourné, et suit les modifications des cellules d'origine."),
+        ],
+        "texte": "<p>Les mois sont en colonnes alors qu'il les faudrait en lignes, ou une liste reçue à l'horizontale "
+                 "doit devenir une colonne pour être triée et filtrée. Inutile de tout retaper : le collage "
+                 "« Transposer » retourne le tableau en une fois. La première ligne devient la première colonne, "
+                 "la deuxième ligne la deuxième colonne, et ainsi de suite.</p>"
+                 "<p><strong>Où trouver la commande.</strong> Après avoir copié, trois chemins mènent au même "
+                 "résultat : le clic droit, puis le bouton Transposer sous « Options de collage » ; l'onglet "
+                 "Accueil, la flèche sous le bouton Coller, puis Transposer ; ou la fenêtre Collage spécial.</p>"
+                 "<p><strong>Au clavier.</strong> D'après l'aide de Microsoft, <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + "
+                 "<kbd>V</kbd> ouvre la fenêtre Collage spécial. Cochez-y la case Transposer (libellée "
+                 "« Transposé » dans certaines versions), puis validez avec OK.</p>"
+                 "<p><strong>Ce qui est collé.</strong> Le collage transposé est une copie : si vous modifiez "
+                 "ensuite le tableau d'origine, la copie ne change pas. Microsoft précise aussi que les données "
+                 "collées remplacent entièrement ce qui se trouvait déjà à cet endroit, contenu comme mise en "
+                 "forme : choisissez une zone vraiment vide.</p>"
+                 "<p><strong>Si le tableau contient des formules.</strong> Excel les adapte à leur nouvelle "
+                 "position. Microsoft recommande de vérifier qu'elles utilisent des références absolues avant de "
+                 "transposer ; voyez <a href=\"/astuces/bloquer-cellule-formule-dollar-f4/\">comment bloquer une "
+                 "cellule avec le signe $</a>. En cas de doute, contrôlez quelques résultats après le collage.</p>"
+                 "<p><strong>Garder un lien avec l'original : la fonction TRANSPOSE.</strong> Pour que le tableau "
+                 "retourné suive les modifications de l'original, utilisez la formule =TRANSPOSE(A1:D2). Dans "
+                 "Excel pour Microsoft 365, tapez-la dans la cellule du coin supérieur gauche et validez avec "
+                 "<kbd>Entrée</kbd> : le résultat s'étend tout seul. Dans les versions plus anciennes, d'après "
+                 "Microsoft, il faut d'abord sélectionner toute la zone d'arrivée (autant de lignes que l'original "
+                 "a de colonnes, et inversement), taper la formule, puis valider avec <kbd>Ctrl</kbd> + "
+                 "<kbd>Maj</kbd> + <kbd>Entrée</kbd>.</p>",
+        "sheets": "<p>Dans Google Sheets, copiez la plage avec <kbd>Ctrl</kbd> + <kbd>C</kbd>, cliquez sur une "
+                  "cellule vide, puis ouvrez le menu Édition, « Collage spécial », et choisissez l'option de "
+                  "transposition (« Transposé » ; le libellé a varié selon les versions). La même commande se "
+                  "trouve dans le menu du clic droit. La fonction porte le même nom que dans Excel : "
+                  "=TRANSPOSE(A1:D2).</p>",
+        "pieges": [
+            "Copiez, ne coupez pas : d'après Microsoft, la transposition ne fonctionne pas après Couper ou Ctrl + X.",
+            "Le collage remplace tout ce qui se trouve dans la zone d'arrivée : collez dans un espace vide, assez grand pour le tableau retourné.",
+            "La zone d'arrivée ne doit pas chevaucher le tableau copié : collez à côté ou en dessous, puis supprimez l'original.",
+            "Dans un tableau Excel (créé avec Ctrl + T), Microsoft indique que Transposer n'est pas disponible : convertissez-le d'abord en plage, ou utilisez la fonction TRANSPOSE.",
+            "Le résultat collé n'est pas lié à l'original : une correction faite d'un côté n'apparaît pas de l'autre. Pour garder le lien, préférez =TRANSPOSE.",
+            "Les largeurs de colonnes ne suivent pas : ajustez-les après le collage.",
+        ],
+    },
+    {
+        "slug": "substitue-remplacer-texte",
+        "titre": "Remplacer un caractère dans toute une colonne Excel : la fonction SUBSTITUE",
+        "court": "Remplacer un caractère avec SUBSTITUE",
+        "description": "=SUBSTITUE(A2;\"-\";\" \") remplace chaque tiret de A2 par un espace. Syntaxe, exemples "
+                       "(point en virgule, espaces, parenthèses), différence avec REMPLACER et pièges.",
+        "bref": "=SUBSTITUE(A2;\"-\";\" \") renvoie le texte de A2 où chaque tiret est remplacé par un espace. "
+                "La fonction prend trois arguments : le texte, ce qu'il faut remplacer, et par quoi. Un quatrième, "
+                "facultatif, indique quelle occurrence remplacer ; sans lui, elles le sont toutes.",
+        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2026-12-08",
+        "etapes": [
+            "Repérez la colonne à corriger, par exemple des références en colonne A écrites « AB-2026-01 ».",
+            "Dans une colonne vide voisine, tapez =SUBSTITUE(A2;\"-\";\" \") puis validez avec <kbd>Entrée</kbd>.",
+            "Recopiez la formule vers le bas pour traiter toute la colonne.",
+            "Pour garder seulement le résultat, copiez-le, puis collez-le en « Valeurs » sur la colonne d'origine.",
+            "Supprimez ensuite la colonne de formules.",
+        ],
+        "formules": [
+            ("=SUBSTITUE(A2;\"-\";\" \")", "Remplace tous les tirets de A2 par un espace."),
+            ("=SUBSTITUE(A2;\" \";\"\")", "Supprime tous les espaces : on remplace par « rien », deux guillemets collés."),
+            ("=SUBSTITUE(A2;\"-\";\"/\";1)", "Ne remplace que le premier tiret, grâce au quatrième argument."),
+            ("=CNUM(SUBSTITUE(A2;\".\";\",\"))", "Transforme « 12.5 » en nombre 12,5 : le point devient une virgule, puis CNUM convertit le texte en nombre."),
+            ("=SUBSTITUE(SUBSTITUE(A2;\"(\";\"\");\")\";\"\")", "Deux remplacements à la suite : enlève les parenthèses ouvrantes et fermantes."),
+            ("=NBCAR(A2)-NBCAR(SUBSTITUE(A2;\",\";\"\"))", "Compte les virgules de A2, en comparant la longueur du texte avec et sans elles."),
+        ],
+        "texte": "<p>Des références écrites avec des tirets au lieu d'espaces, des prix exportés avec un point à la "
+                 "place de la virgule, des numéros de téléphone pleins de points : quand le même caractère est à "
+                 "corriger dans des centaines de cellules, SUBSTITUE le fait par formule, sans toucher aux données "
+                 "d'origine.</p>"
+                 "<p><strong>La syntaxe.</strong> D'après Microsoft : SUBSTITUE(texte; ancien_texte; nouveau_texte; "
+                 "[no_position]). <em>texte</em> est la cellule à traiter, <em>ancien_texte</em> ce qu'il faut "
+                 "remplacer, <em>nouveau_texte</em> ce qu'on met à la place. Les textes tapés dans la formule "
+                 "s'écrivent entre guillemets.</p>"
+                 "<p><strong>Toutes les occurrences, ou une seule.</strong> Sans quatrième argument, chaque "
+                 "occurrence est remplacée. Si vous indiquez un numéro, seule l'occurrence correspondante l'est : "
+                 "Microsoft donne l'exemple =SUBSTITUE(A4;\"1\";\"2\";3), qui change uniquement le troisième « 1 » "
+                 "du texte.</p>"
+                 "<p><strong>Supprimer un caractère.</strong> Pour enlever au lieu de remplacer, donnez un texte "
+                 "vide comme troisième argument : deux guillemets sans rien entre eux. =SUBSTITUE(A2;\".\";\"\") "
+                 "retire tous les points d'un numéro de téléphone.</p>"
+                 "<p><strong>Plusieurs remplacements.</strong> Une formule SUBSTITUE ne remplace qu'un texte à la "
+                 "fois. Pour en traiter deux, placez une fonction dans l'autre : le résultat de la première sert "
+                 "de texte de départ à la seconde, comme dans l'exemple des parenthèses ci-dessus.</p>"
+                 "<p><strong>SUBSTITUE ou REMPLACER ?</strong> Microsoft distingue les deux : SUBSTITUE remplace "
+                 "un texte précis, où qu'il se trouve ; REMPLACER remplace ce qui se trouve à un emplacement "
+                 "précis (par exemple les trois premiers caractères), quel que soit le texte.</p>"
+                 "<p><strong>Sans formule.</strong> Pour corriger directement les cellules, "
+                 "<a href=\"/astuces/rechercher-remplacer-ctrl-h/\">Rechercher et remplacer (Ctrl + H)</a> fait le "
+                 "même travail. La formule garde l'avantage quand les données d'origine doivent rester intactes, "
+                 "ou quand de nouvelles lignes arrivent régulièrement. Pour les espaces en trop, voyez aussi "
+                 "<a href=\"/astuces/supprespace-enlever-espaces/\">SUPPRESPACE</a>.</p>",
+        "sheets": "<p>Google Sheets en français propose la même fonction, SUBSTITUE, avec les mêmes arguments dans "
+                  "le même ordre ; l'aide de Google les nomme texte_à_rechercher, rechercher, remplacer_par et "
+                  "numéro_occurrence. Les formules de cette page s'y emploient telles quelles, avec le "
+                  "point-virgule. Google précise que la fonction renvoie du texte et conseille CNUM pour obtenir "
+                  "un nombre.</p>",
+        "pieges": [
+            "Le résultat est toujours un texte, même s'il ressemble à un nombre : entourez la formule de CNUM pour pouvoir l'additionner.",
+            "La fonction tient compte des majuscules et des minuscules : « ventes » ne remplace pas « Ventes ». Si rien ne change, vérifiez d'abord la casse.",
+            "Elle remplace aussi à l'intérieur des mots : remplacer « an » modifie aussi « banane ». Testez sur quelques lignes avant de recopier.",
+            "Un espace qui résiste est souvent un espace insécable, copié d'une page web : remplacez-le avec SUBSTITUE(A2;CAR(160);\" \").",
+            "La formule ne modifie pas la cellule d'origine : collez le résultat en valeurs avant de supprimer la colonne de départ, sinon vous obtiendrez #REF!.",
+            "N'oubliez pas les guillemets autour des textes tapés dans la formule, et le point-virgule entre les arguments.",
+        ],
+    },
+    {
         "slug": "deplacer-colonne-maj-glisser",
         "titre": "Déplacer une colonne dans Excel sans rien écraser : Maj + glisser",
         "court": "Déplacer une colonne avec Maj + glisser",
