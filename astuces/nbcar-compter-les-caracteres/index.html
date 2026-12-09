@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compter le nombre de caractères d&#x27;une cellule Excel : la fonction NBCAR | Tableur Malin</title>
+<meta name="description" content="=NBCAR(A2) renvoie le nombre de caractères du texte de A2, espaces compris. Syntaxe, exemples (limite de longueur, total d&#x27;une plage, caractères sans les espaces) et pièges.">
+<link rel="canonical" href="https://tableurmalin.fr/astuces/nbcar-compter-les-caracteres/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Tableur Malin">
+<meta property="og:title" content="Compter le nombre de caractères d&#x27;une cellule Excel : la fonction NBCAR | Tableur Malin">
+<meta property="og:description" content="=NBCAR(A2) renvoie le nombre de caractères du texte de A2, espaces compris. Syntaxe, exemples (limite de longueur, total d&#x27;une plage, caractères sans les espaces) et pièges.">
+<meta property="og:url" content="https://tableurmalin.fr/astuces/nbcar-compter-les-caracteres/">
+<meta property="og:locale" content="fr_FR">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Compter le nombre de caractères d'une cellule Excel : la fonction NBCAR", "description": "=NBCAR(A2) renvoie le nombre de caractères du texte de A2, espaces compris. Syntaxe, exemples (limite de longueur, total d'une plage, caractères sans les espaces) et pièges.", "inLanguage": "fr", "datePublished": "2026-12-09", "dateModified": "2026-12-09", "mainEntityOfPage": "https://tableurmalin.fr/astuces/nbcar-compter-les-caracteres/", "author": {"@type": "Organization", "name": "Tableur Malin", "url": "https://tableurmalin.fr/"}, "publisher": {"@type": "Organization", "name": "Tableur Malin"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "Compter le nombre de caractères d'une cellule Excel : la fonction NBCAR", "inLanguage": "fr", "step": [{"@type": "HowToStep", "position": 1, "text": "Placez vos textes dans une colonne, par exemple des titres en colonne A à partir de A2."}, {"@type": "HowToStep", "position": 2, "text": "Dans une colonne vide voisine, tapez =NBCAR(A2) puis validez avec Entrée."}, {"@type": "HowToStep", "position": 3, "text": "Recopiez la formule vers le bas : chaque ligne affiche la longueur de son texte."}, {"@type": "HowToStep", "position": 4, "text": "Pour repérer les textes trop longs, ajoutez une condition, par exemple =SI(NBCAR(A2)>60;\"Trop long\";\"OK\")."}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://tableurmalin.fr/"}, {"@type": "ListItem", "position": 2, "name": "Astuces", "item": "https://tableurmalin.fr/astuces/"}, {"@type": "ListItem", "position": 3, "name": "Compter les caractères avec NBCAR", "item": "https://tableurmalin.fr/astuces/nbcar-compter-les-caracteres/"}]}</script>
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="barre">
+  <a class="marque" href="../../index.html"><span class="marque-cellule" aria-hidden="true"></span>Tableur Malin</a>
+  <nav aria-label="Navigation principale">
+    <a href="../../astuces/index.html">Astuces</a>
+    <a href="../../pack-modeles/index.html">Pack de modèles</a>
+  </nav>
+</header>
+<main id="contenu">
+<nav class="fil" aria-label="Fil d'Ariane"><a href="../../index.html">Accueil</a> / <a href="../index.html">Astuces</a></nav>
+<article class="fiche">
+<h1>Compter le nombre de caractères d&#x27;une cellule Excel : la fonction NBCAR</h1>
+<p class="fiche-meta">Fonctionne dans Excel, Google Sheets. Niveau débutant.</p>
+<p class="bref">=NBCAR(A2) renvoie le nombre de caractères contenus dans la cellule A2. Tout est compté : lettres, chiffres, ponctuation et espaces. La fonction n&#x27;a qu&#x27;un seul argument, le texte ou la cellule à mesurer.</p>
+<h2>Les étapes</h2><ol class="etapes"><li>Placez vos textes dans une colonne, par exemple des titres en colonne A à partir de A2.</li><li>Dans une colonne vide voisine, tapez =NBCAR(A2) puis validez avec <kbd>Entrée</kbd>.</li><li>Recopiez la formule vers le bas : chaque ligne affiche la longueur de son texte.</li><li>Pour repérer les textes trop longs, ajoutez une condition, par exemple =SI(NBCAR(A2)>60;"Trop long";"OK").</li></ol>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=NBCAR(A2)</code><button type="button" class="copier" data-copie="=NBCAR(A2)">Copier</button></div><figcaption>Nombre de caractères de A2, espaces compris.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=SI(NBCAR(A2)&gt;60;&quot;Trop long&quot;;&quot;OK&quot;)</code><button type="button" class="copier" data-copie="=SI(NBCAR(A2)&gt;60;&quot;Trop long&quot;;&quot;OK&quot;)">Copier</button></div><figcaption>Signale les textes de plus de 60 caractères.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=NBCAR(SUPPRESPACE(A2))</code><button type="button" class="copier" data-copie="=NBCAR(SUPPRESPACE(A2))">Copier</button></div><figcaption>Longueur du texte sans les espaces en trop au début, à la fin et entre les mots.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=NBCAR(SUBSTITUE(A2;&quot; &quot;;&quot;&quot;))</code><button type="button" class="copier" data-copie="=NBCAR(SUBSTITUE(A2;&quot; &quot;;&quot;&quot;))">Copier</button></div><figcaption>Nombre de caractères sans aucun espace.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=SOMMEPROD(NBCAR(A2:A20))</code><button type="button" class="copier" data-copie="=SOMMEPROD(NBCAR(A2:A20))">Copier</button></div><figcaption>Total des caractères de toute la plage A2:A20.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=NBCAR(A2)-NBCAR(SUBSTITUE(A2;&quot;,&quot;;&quot;&quot;))</code><button type="button" class="copier" data-copie="=NBCAR(A2)-NBCAR(SUBSTITUE(A2;&quot;,&quot;;&quot;&quot;))">Copier</button></div><figcaption>Compte les virgules de A2, en comparant la longueur avec et sans elles.</figcaption></figure>
+<h2>À savoir</h2><p>Un titre limité à 60 caractères, un SMS à 160, une référence qui doit toujours en compter 8, un code postal auquel il manque un chiffre : dès qu'une longueur compte, NBCAR la mesure pour vous, sur toute une colonne.</p><p><strong>La syntaxe.</strong> D'après Microsoft : NBCAR(texte), où <em>texte</em> est le texte dont vous voulez connaître la longueur. C'est le plus souvent une cellule, mais vous pouvez aussi écrire le texte entre guillemets : =NBCAR("Bonjour") renvoie 7. Une cellule vide renvoie 0.</p><p><strong>Les espaces comptent.</strong> Microsoft le précise : les espaces sont comptés comme des caractères. « Jean Dupont » fait donc 11 caractères, et un espace oublié à la fin d'une cellule, invisible à l'écran, ajoute 1 au résultat. C'est d'ailleurs un bon moyen de le détecter : si NBCAR renvoie un caractère de plus que ce que vous voyez, pensez à <a href="/astuces/supprespace-enlever-espaces/">SUPPRESPACE</a>.</p><p><strong>Contrôler une longueur.</strong> Associez NBCAR à <a href="/astuces/fonction-si/">la fonction SI</a> pour afficher un message, comme dans l'exemple ci-dessus. Pour vérifier qu'un code compte exactement 8 caractères, écrivez =NBCAR(A2)=8 : la formule renvoie VRAI ou FAUX.</p><p><strong>Compter un caractère précis.</strong> NBCAR ne sait compter que le total. Pour savoir combien de virgules contient une cellule, comparez la longueur du texte avec celle du même texte une fois les virgules retirées par <a href="/astuces/substitue-remplacer-texte/">SUBSTITUE</a> : la différence est le nombre cherché.</p><p><strong>Extraire la fin d'un texte.</strong> NBCAR sert souvent avec <a href="/astuces/extraire-texte-gauche-droite-stxt/">GAUCHE, DROITE et STXT</a>. =GAUCHE(A2;NBCAR(A2)-3) renvoie par exemple le texte de A2 sans ses trois derniers caractères.</p>
+<h2>Dans Google Sheets</h2><p>Google Sheets en français utilise le même nom, NBCAR, et la même syntaxe : NBCAR(texte). L'aide de Google précise que la fonction compte tous les caractères, y compris les espaces et les caractères non imprimables, et conseille de vérifier leur présence quand le résultat surprend. Les formules de cette page s'y emploient telles quelles.</p>
+<h2>Les pièges à éviter</h2><ul><li>Les espaces sont comptés, y compris ceux, invisibles, placés avant ou après le texte.</li><li>Sur un nombre ou une date, NBCAR mesure la valeur enregistrée, pas ce qui est affiché : le symbole € ou les barres d&#x27;une date ne comptent pas, et une date renvoie en général 5, la longueur de son numéro de série.</li><li>=NBCAR(A2:A20) ne donne pas le total de la plage : utilisez =SOMMEPROD(NBCAR(A2:A20)).</li><li>Un retour à la ligne dans la cellule compte pour un caractère.</li><li>NBCAR compte les caractères, pas les mots.</li></ul>
+</article>
+<section><h2>D'autres astuces</h2><ol class="feuille" start="1">
+<li><span class="num" aria-hidden="true">1</span><a class="lien-astuce" href="../../astuces/coller-les-valeurs-ctrl-maj-v/index.html">Coller seulement les valeurs dans Excel, sans les formules : Ctrl + Maj + V</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+<li><span class="num" aria-hidden="true">2</span><a class="lien-astuce" href="../../astuces/transposer-lignes-colonnes/index.html">Inverser les lignes et les colonnes dans Excel : copier, puis Transposer</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+<li><span class="num" aria-hidden="true">3</span><a class="lien-astuce" href="../../astuces/substitue-remplacer-texte/index.html">Remplacer un caractère dans toute une colonne Excel : la fonction SUBSTITUE</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+</ol></section>
+<aside class="bande-pack">
+  <h2>Des tableaux déjà prêts, plutôt que de partir d'une feuille vide</h2>
+  <p>Le pack de modèles réunit vingt tableaux prêts à remplir (budget, factures, planning, stock, prêt, épargne), avec les formules
+  déjà en place. Il fonctionne dans Excel et dans Google Sheets.</p>
+  <a class="bouton" href="../../pack-modeles/index.html">Voir le contenu du pack</a>
+</aside>
+</main>
+<footer class="pied">
+  <p>Tableur Malin publie une astuce Excel ou Google Sheets par jour, en français.</p>
+  <p><a href="../../astuces/index.html">Toutes les astuces</a> <a href="../../pack-modeles/index.html">Pack de modèles</a>
+  <a href="../../mentions-legales/index.html">Mentions légales</a></p>
+  <p class="discret">Site indépendant, sans lien avec Microsoft ni Google. Excel et Google Sheets sont des marques
+  de leurs propriétaires respectifs.</p>
+</footer>
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>

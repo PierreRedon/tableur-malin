@@ -39,6 +39,127 @@ PACK_MODELES = [
 
 ASTUCES = [
     {
+        "slug": "coller-les-valeurs-ctrl-maj-v",
+        "titre": "Coller seulement les valeurs dans Excel, sans les formules : Ctrl + Maj + V",
+        "court": "Coller seulement les valeurs avec Ctrl + Maj + V",
+        "description": "Copiez avec Ctrl + C, puis collez avec Ctrl + Maj + V : Excel pour Microsoft 365 ne colle que "
+                       "les valeurs, sans les formules ni la mise en forme. Étapes, solutions pour les autres "
+                       "versions, Google Sheets et pièges.",
+        "bref": "Copiez les cellules avec Ctrl + C, cliquez à l'endroit voulu, puis collez avec Ctrl + Maj + V : dans "
+                "les versions récentes d'Excel pour Microsoft 365, seul le résultat est collé, sans la formule ni la "
+                "mise en forme. Dans les autres versions, faites un clic droit puis cliquez sur le bouton Valeurs, "
+                "sous « Options de collage ».",
+        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2026-12-09",
+        "video": "coller-les-valeurs-ctrl-maj-v", "etapes_excel": True,
+        "etapes": [
+            "Sélectionnez les cellules qui contiennent des formules, par exemple C2:C4.",
+            "Copiez-les avec <kbd>Ctrl</kbd> + <kbd>C</kbd>.",
+            "Cliquez sur la cellule d'arrivée. Pour remplacer les formules par leur résultat, restez simplement sur la même sélection.",
+            "Collez avec <kbd>Ctrl</kbd> + <kbd>Maj</kbd> + <kbd>V</kbd>.",
+            "Cliquez sur une cellule collée et regardez la barre de formule : elle affiche un nombre, plus une formule.",
+        ],
+        "formules": [],
+        "texte": "<p>Un collage ordinaire, avec <kbd>Ctrl</kbd> + <kbd>V</kbd>, emporte tout : la formule, les "
+                 "couleurs, les bordures. C'est souvent gênant. La formule collée ailleurs pointe vers d'autres "
+                 "cellules et affiche un résultat faux ou une erreur, et la mise en forme de départ abîme celle du "
+                 "tableau d'arrivée. Coller les valeurs règle les deux problèmes : seul le résultat visible est "
+                 "collé, comme si vous l'aviez tapé à la main.</p>"
+                 "<p><strong>Le raccourci.</strong> <kbd>Ctrl</kbd> + <kbd>Maj</kbd> + <kbd>V</kbd> est un ajout "
+                 "récent : Microsoft l'a annoncé pour Excel pour Microsoft 365, d'abord sous Windows. S'il ne se "
+                 "passe rien chez vous, votre version ne le propose sans doute pas : utilisez l'une des méthodes "
+                 "ci-dessous, qui existent depuis longtemps.</p>"
+                 "<p><strong>Avec la souris.</strong> Après avoir copié, faites un clic droit sur la cellule "
+                 "d'arrivée. Sous « Options de collage », cliquez sur le bouton Valeurs (une icône avec « 123 » ; "
+                 "son nom s'affiche quand le pointeur passe dessus). La même commande se trouve dans l'onglet "
+                 "Accueil, sous la flèche du bouton Coller. D'après l'aide de Microsoft, Valeurs colle « les "
+                 "résultats des formules, sans mise en forme ni commentaires ».</p>"
+                 "<p><strong>Avec la fenêtre Collage spécial.</strong> <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + "
+                 "<kbd>V</kbd> ouvre la fenêtre Collage spécial : choisissez Valeurs, puis validez avec OK. Vous y "
+                 "trouverez aussi « Valeurs et formats des nombres », utile pour garder l'affichage en euros ou en "
+                 "pourcentage sans reprendre les couleurs ni les bordures.</p>"
+                 "<p><strong>Figer des formules sur place.</strong> Copiez la plage, puis collez les valeurs au "
+                 "même endroit : les formules sont remplacées par leur résultat. C'est l'étape qui permet ensuite "
+                 "de supprimer sans risque la colonne qui servait au calcul, par exemple après un "
+                 "<a href=\"/astuces/substitue-remplacer-texte/\">SUBSTITUE</a> ou un "
+                 "<a href=\"/astuces/supprespace-enlever-espaces/\">SUPPRESPACE</a>. Attention, Microsoft prévient "
+                 "qu'Excel supprime alors définitivement les formules : annulez tout de suite avec "
+                 "<kbd>Ctrl</kbd> + <kbd>Z</kbd> en cas d'erreur, ou travaillez sur une copie du classeur.</p>"
+                 "<p><strong>Dans l'autre sens.</strong> Pour changer la disposition d'un tableau au moment du "
+                 "collage, voyez <a href=\"/astuces/transposer-lignes-colonnes/\">Transposer</a>, qui se trouve "
+                 "dans les mêmes options de collage.</p>",
+        "sheets": "<p>Dans Google Sheets, le raccourci est le même : la liste officielle des raccourcis indique "
+                  "<kbd>Ctrl</kbd> + <kbd>Maj</kbd> + <kbd>V</kbd> pour « Coller uniquement les valeurs » "
+                  "(<kbd>⌘</kbd> + <kbd>Maj</kbd> + <kbd>V</kbd> sur Mac). La commande figure aussi dans le menu "
+                  "Édition, « Collage spécial », et dans le menu du clic droit.</p>",
+        "pieges": [
+            "Le raccourci Ctrl + Maj + V n'existe pas dans toutes les versions d'Excel : s'il ne fait rien, passez par le clic droit et le bouton Valeurs.",
+            "Coller des valeurs sur des formules les efface pour de bon : le résultat ne se mettra plus à jour si les données changent.",
+            "La mise en forme ne suit pas : un prix peut perdre son symbole €, une date peut s'afficher comme un nombre (46000 et quelques). Remettez le format, ou choisissez « Valeurs et formats des nombres » dans Collage spécial.",
+            "Les largeurs de colonnes ne sont pas copiées non plus : ajustez-les après le collage.",
+            "Vérifiez toujours dans la barre de formule : si elle affiche encore un signe =, c'est la formule qui a été collée.",
+        ],
+    },
+    {
+        "slug": "nbcar-compter-les-caracteres",
+        "titre": "Compter le nombre de caractères d'une cellule Excel : la fonction NBCAR",
+        "court": "Compter les caractères avec NBCAR",
+        "description": "=NBCAR(A2) renvoie le nombre de caractères du texte de A2, espaces compris. Syntaxe, exemples "
+                       "(limite de longueur, total d'une plage, caractères sans les espaces) et pièges.",
+        "bref": "=NBCAR(A2) renvoie le nombre de caractères contenus dans la cellule A2. Tout est compté : lettres, "
+                "chiffres, ponctuation et espaces. La fonction n'a qu'un seul argument, le texte ou la cellule à "
+                "mesurer.",
+        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2026-12-09",
+        "etapes": [
+            "Placez vos textes dans une colonne, par exemple des titres en colonne A à partir de A2.",
+            "Dans une colonne vide voisine, tapez =NBCAR(A2) puis validez avec <kbd>Entrée</kbd>.",
+            "Recopiez la formule vers le bas : chaque ligne affiche la longueur de son texte.",
+            "Pour repérer les textes trop longs, ajoutez une condition, par exemple =SI(NBCAR(A2)>60;\"Trop long\";\"OK\").",
+        ],
+        "formules": [
+            ("=NBCAR(A2)", "Nombre de caractères de A2, espaces compris."),
+            ("=SI(NBCAR(A2)>60;\"Trop long\";\"OK\")", "Signale les textes de plus de 60 caractères."),
+            ("=NBCAR(SUPPRESPACE(A2))", "Longueur du texte sans les espaces en trop au début, à la fin et entre les mots."),
+            ("=NBCAR(SUBSTITUE(A2;\" \";\"\"))", "Nombre de caractères sans aucun espace."),
+            ("=SOMMEPROD(NBCAR(A2:A20))", "Total des caractères de toute la plage A2:A20."),
+            ("=NBCAR(A2)-NBCAR(SUBSTITUE(A2;\",\";\"\"))", "Compte les virgules de A2, en comparant la longueur avec et sans elles."),
+        ],
+        "texte": "<p>Un titre limité à 60 caractères, un SMS à 160, une référence qui doit toujours en compter 8, un "
+                 "code postal auquel il manque un chiffre : dès qu'une longueur compte, NBCAR la mesure pour vous, "
+                 "sur toute une colonne.</p>"
+                 "<p><strong>La syntaxe.</strong> D'après Microsoft : NBCAR(texte), où <em>texte</em> est le texte "
+                 "dont vous voulez connaître la longueur. C'est le plus souvent une cellule, mais vous pouvez aussi "
+                 "écrire le texte entre guillemets : =NBCAR(\"Bonjour\") renvoie 7. Une cellule vide renvoie 0.</p>"
+                 "<p><strong>Les espaces comptent.</strong> Microsoft le précise : les espaces sont comptés comme "
+                 "des caractères. « Jean Dupont » fait donc 11 caractères, et un espace oublié à la fin d'une "
+                 "cellule, invisible à l'écran, ajoute 1 au résultat. C'est d'ailleurs un bon moyen de le "
+                 "détecter : si NBCAR renvoie un caractère de plus que ce que vous voyez, pensez à "
+                 "<a href=\"/astuces/supprespace-enlever-espaces/\">SUPPRESPACE</a>.</p>"
+                 "<p><strong>Contrôler une longueur.</strong> Associez NBCAR à "
+                 "<a href=\"/astuces/fonction-si/\">la fonction SI</a> pour afficher un message, comme dans "
+                 "l'exemple ci-dessus. Pour vérifier qu'un code compte exactement 8 caractères, écrivez "
+                 "=NBCAR(A2)=8 : la formule renvoie VRAI ou FAUX.</p>"
+                 "<p><strong>Compter un caractère précis.</strong> NBCAR ne sait compter que le total. Pour "
+                 "savoir combien de virgules contient une cellule, comparez la longueur du texte avec celle du même "
+                 "texte une fois les virgules retirées par "
+                 "<a href=\"/astuces/substitue-remplacer-texte/\">SUBSTITUE</a> : la différence est le nombre "
+                 "cherché.</p>"
+                 "<p><strong>Extraire la fin d'un texte.</strong> NBCAR sert souvent avec "
+                 "<a href=\"/astuces/extraire-texte-gauche-droite-stxt/\">GAUCHE, DROITE et STXT</a>. "
+                 "=GAUCHE(A2;NBCAR(A2)-3) renvoie par exemple le texte de A2 sans ses trois derniers "
+                 "caractères.</p>",
+        "sheets": "<p>Google Sheets en français utilise le même nom, NBCAR, et la même syntaxe : NBCAR(texte). "
+                  "L'aide de Google précise que la fonction compte tous les caractères, y compris les espaces et les "
+                  "caractères non imprimables, et conseille de vérifier leur présence quand le résultat surprend. "
+                  "Les formules de cette page s'y emploient telles quelles.</p>",
+        "pieges": [
+            "Les espaces sont comptés, y compris ceux, invisibles, placés avant ou après le texte.",
+            "Sur un nombre ou une date, NBCAR mesure la valeur enregistrée, pas ce qui est affiché : le symbole € ou les barres d'une date ne comptent pas, et une date renvoie en général 5, la longueur de son numéro de série.",
+            "=NBCAR(A2:A20) ne donne pas le total de la plage : utilisez =SOMMEPROD(NBCAR(A2:A20)).",
+            "Un retour à la ligne dans la cellule compte pour un caractère.",
+            "NBCAR compte les caractères, pas les mots.",
+        ],
+    },
+    {
         "slug": "transposer-lignes-colonnes",
         "titre": "Inverser les lignes et les colonnes dans Excel : copier, puis Transposer",
         "court": "Inverser lignes et colonnes avec Transposer",

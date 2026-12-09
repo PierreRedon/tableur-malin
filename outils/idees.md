@@ -41,7 +41,7 @@ Mode d'emploi pour la routine du jour :
 - [x] Poignée de recopie : tous les jours ouvrés, ou tous les mois — jours-ouvres-poignee-recopie
 - [x] Déplacer une colonne en la faisant glisser avec Maj — deplacer-colonne-maj-glisser
 - [x] Inverser lignes et colonnes (Collage spécial, Transposer) — transposer-lignes-colonnes
-- [ ] Coller seulement les valeurs (Ctrl + Maj + V)
+- [x] Coller seulement les valeurs (Ctrl + Maj + V) — coller-les-valeurs-ctrl-maj-v
 - [ ] Reproduire la mise en forme (pinceau, double-clic pour le verrouiller)
 - [ ] Élargir toutes les colonnes d'un coup (sélection totale puis double-clic)
 - [ ] Colorer automatiquement les valeurs en retard ou négatives (mise en forme conditionnelle) (pack)
@@ -107,7 +107,7 @@ Mode d'emploi pour la routine du jour :
 - [x] GAUCHE, DROITE, STXT : extraire une partie d'un texte — extraire-texte-gauche-droite-stxt
 - [x] SUPPRESPACE : enlever les espaces en trop — supprespace-enlever-espaces
 - [x] SUBSTITUE : remplacer un caractère dans une colonne — substitue-remplacer-texte
-- [ ] NBCAR : compter les caractères
+- [x] NBCAR : compter les caractères — nbcar-compter-les-caracteres
 - [ ] TEXTE : afficher une date ou un nombre comme on veut
 - [ ] AUJOURDHUI et MAINTENANT
 - [ ] JOURSEM, MOIS, ANNEE : extraire le jour, le mois, l'année
