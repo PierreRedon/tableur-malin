@@ -39,6 +39,132 @@ PACK_MODELES = [
 
 ASTUCES = [
     {
+        "slug": "reproduire-la-mise-en-forme-pinceau",
+        "titre": "Copier la mise en forme d'une cellule Excel : le pinceau « Reproduire la mise en forme »",
+        "court": "Copier une mise en forme avec le pinceau",
+        "description": "Cliquez sur la cellule modèle, puis sur le pinceau « Reproduire la mise en forme » de l'onglet "
+                       "Accueil, puis sur les cellules à habiller. Double-clic pour le garder actif, Échap pour "
+                       "arrêter. Étapes, Google Sheets et pièges.",
+        "bref": "Cliquez sur la cellule dont la présentation vous plaît, puis sur le pinceau « Reproduire la mise en "
+                "forme » (onglet Accueil), puis sur la cellule ou la plage à habiller : couleurs, police, bordures et "
+                "format des nombres sont recopiés, sans toucher au contenu. Un double-clic sur le pinceau le garde "
+                "actif pour plusieurs zones ; la touche Échap l'arrête.",
+        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2026-12-10",
+        "video": "reproduire-la-mise-en-forme-pinceau", "etapes_excel": True,
+        "etapes": [
+            "Cliquez sur la cellule qui porte déjà la bonne mise en forme, par exemple le titre A1.",
+            "Dans l'onglet Accueil, groupe Presse-papiers, cliquez sur le pinceau « Reproduire la mise en forme ». Le pointeur de la souris s'accompagne alors d'un petit pinceau.",
+            "Cliquez sur la cellule à habiller, ou faites glisser la souris sur toute une plage : la mise en forme s'applique et le pinceau se désactive.",
+            "Pour habiller plusieurs zones à la suite, double-cliquez sur le pinceau à l'étape 2 : il reste actif après chaque application.",
+            "Quand vous avez terminé, appuyez sur <kbd>Échap</kbd> pour retrouver le pointeur normal.",
+        ],
+        "formules": [],
+        "texte": "<p>Vous avez soigné une cellule : fond de couleur, texte en gras, bordure, montant en euros. Refaire "
+                 "les mêmes réglages un par un sur les autres cellules est long, et on en oublie toujours un. Le "
+                 "pinceau recopie toute la présentation d'un coup, sans modifier ce que contiennent les cellules "
+                 "d'arrivée.</p>"
+                 "<p><strong>Où le trouver.</strong> D'après l'aide de Microsoft, le bouton « Reproduire la mise en "
+                 "forme » se trouve sous l'onglet Accueil, dans le groupe Presse-papiers, à côté de Coller. Son "
+                 "icône est un pinceau. La même aide précise que le pinceau « ne fonctionne qu'une fois » après un "
+                 "simple clic : pour l'appliquer à plusieurs sélections, il faut double-cliquer sur le bouton, puis "
+                 "appuyer sur <kbd>Échap</kbd> pour l'arrêter.</p>"
+                 "<p><strong>Ce qui est recopié.</strong> La présentation visible : police, taille, gras, couleur du "
+                 "texte et du fond, bordures, alignement, et le format du nombre (euros, pourcentage, date). Les "
+                 "valeurs et les formules, elles, ne bougent pas.</p>"
+                 "<p><strong>Une ligne ou une colonne entière.</strong> Le modèle peut être une plage : sélectionnez "
+                 "toute une ligne de titres, cliquez sur le pinceau, puis cliquez sur la première cellule de la "
+                 "ligne à habiller. Vous pouvez aussi peindre sur une autre feuille du classeur : cliquez sur son "
+                 "onglet avant de cliquer sur les cellules.</p>"
+                 "<p><strong>Sans le pinceau.</strong> Copiez la cellule modèle avec <kbd>Ctrl</kbd> + <kbd>C</kbd>, "
+                 "sélectionnez les cellules d'arrivée, ouvrez la fenêtre Collage spécial avec <kbd>Ctrl</kbd> + "
+                 "<kbd>Alt</kbd> + <kbd>V</kbd>, choisissez Formats, puis validez avec OK. C'est l'inverse exact de "
+                 "<a href=\"/astuces/coller-les-valeurs-ctrl-maj-v/\">coller seulement les valeurs</a> : ici, seule "
+                 "la présentation est collée.</p>"
+                 "<p><strong>Pour aller plus loin.</strong> Pour régler la mise en forme de la cellule modèle, "
+                 "ouvrez <a href=\"/astuces/format-de-cellule-ctrl-1/\">la boîte Format de cellule</a>. Et si vos "
+                 "données forment une liste, <a href=\"/astuces/liste-en-tableau-ctrl-t/\">transformez-la en "
+                 "tableau</a> : la présentation suit alors toute seule quand vous ajoutez des lignes.</p>",
+        "sheets": "<p>Google Sheets propose le même outil : un bouton en forme de rouleau à peinture, dans la barre "
+                  "d'outils, près des boutons Annuler et Imprimer (son nom s'affiche quand le pointeur passe "
+                  "dessus). Cliquez sur la cellule modèle, sur le rouleau, puis sur les cellules à habiller. Pour "
+                  "répéter l'opération sur plusieurs zones, vous pouvez aussi copier la cellule modèle avec "
+                  "<kbd>Ctrl</kbd> + <kbd>C</kbd>, puis coller uniquement le format avec <kbd>Ctrl</kbd> + "
+                  "<kbd>Alt</kbd> + <kbd>V</kbd> sur chaque zone ; la commande figure aussi dans le menu Édition, "
+                  "« Collage spécial ».</p>",
+        "pieges": [
+            "Après un simple clic, le pinceau ne sert qu'une fois : pour plusieurs zones, double-cliquez dessus.",
+            "Tant que le pinceau est actif, chaque clic sur une cellule lui applique la mise en forme : appuyez sur Échap avant de continuer à travailler.",
+            "Le format des nombres est recopié lui aussi : peindre un format « euros » sur une date la transforme en montant. Annulez avec Ctrl + Z.",
+            "Si la cellule modèle porte une mise en forme conditionnelle, la règle peut être recopiée avec le reste : vérifiez le résultat sur les cellules d'arrivée.",
+            "Peindre des cellules ne change pas la largeur de leurs colonnes : ajustez-la à part si besoin.",
+        ],
+    },
+    {
+        "slug": "fonction-texte-format",
+        "titre": "Afficher une date ou un nombre comme vous voulez dans Excel : la fonction TEXTE",
+        "court": "Mettre en forme une date ou un nombre avec TEXTE",
+        "description": "=TEXTE(A2;\"jjjj j mmmm aaaa\") transforme une date en « jeudi 10 décembre 2026 ». Syntaxe, "
+                       "codes de format les plus utiles (dates, euros, pourcentages, zéros de début), Google Sheets "
+                       "et pièges.",
+        "bref": "=TEXTE(A2;\"jj/mm/aaaa\") convertit la valeur de A2 en texte, présentée selon le code de format "
+                "placé entre guillemets. La fonction sert surtout à insérer une date ou un montant dans une phrase : "
+                "=\"Facture du \"&TEXTE(A2;\"jj/mm/aaaa\"). Attention, le résultat est du texte : il ne se prête "
+                "plus aux calculs.",
+        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2026-12-10",
+        "etapes": [
+            "Saisissez une date dans A2, par exemple 10/12/2026.",
+            "Dans une autre cellule, tapez =TEXTE(A2;\"jjjj j mmmm aaaa\") puis validez avec <kbd>Entrée</kbd>.",
+            "La cellule affiche « jeudi 10 décembre 2026 ». La date d'origine, en A2, reste intacte.",
+            "Pour l'insérer dans une phrase, assemblez avec le signe & : =\"Rendez-vous le \"&TEXTE(A2;\"jjjj j mmmm\").",
+        ],
+        "formules": [
+            ("=TEXTE(A2;\"jj/mm/aaaa\")", "La date sous la forme 10/12/2026."),
+            ("=TEXTE(A2;\"jjjj j mmmm aaaa\")", "La date en toutes lettres : jeudi 10 décembre 2026."),
+            ("=TEXTE(A2;\"mmmm aaaa\")", "Le mois et l'année : décembre 2026."),
+            ("=TEXTE(B2;\"# ##0,00 €\")", "Un montant avec séparateur de milliers et deux décimales : 1 234,57 €."),
+            ("=TEXTE(B2;\"0,0 %\")", "Un pourcentage avec une décimale : 0,285 devient 28,5 %."),
+            ("=TEXTE(B2;\"00000\")", "Cinq chiffres, avec des zéros devant si besoin : 1000 devient 01000."),
+            ("=\"Facture du \"&TEXTE(A2;\"jj/mm/aaaa\")", "Une date insérée proprement dans une phrase."),
+        ],
+        "texte": "<p>Essayez d'écrire =\"Facture du \"&A2 avec une date en A2 : Excel affiche « Facture du 46366 ». "
+                 "Ce nombre est la façon dont Excel enregistre les dates, et l'assemblage avec & ignore le format "
+                 "de la cellule. La fonction TEXTE règle le problème : elle convertit la valeur en texte, avec la "
+                 "présentation de votre choix.</p>"
+                 "<p><strong>La syntaxe.</strong> D'après Microsoft : TEXTE(valeur; format_texte). <em>valeur</em> "
+                 "est le nombre ou la date à convertir, le plus souvent une cellule. <em>format_texte</em> est un "
+                 "code de format, toujours écrit entre guillemets.</p>"
+                 "<p><strong>Les codes de date.</strong> Dans un Excel en français, Microsoft indique : j et jj "
+                 "pour le jour en chiffres (1 ou 01), jjj et jjjj pour le jour de la semaine (jeu ou jeudi), m et "
+                 "mm pour le mois en chiffres, mmm et mmmm pour le mois en lettres (déc ou décembre), aa et aaaa "
+                 "pour l'année (26 ou 2026). Vous les combinez librement, avec les espaces et les barres que vous "
+                 "voulez.</p>"
+                 "<p><strong>Les codes de nombre.</strong> Un 0 impose l'affichage d'un chiffre, même nul ; un # "
+                 "affiche le chiffre seulement s'il existe. « # ##0,00 € » donne ainsi 1 234,57 €, « 0,0 % » donne "
+                 "28,5 % et « 00000 » complète avec des zéros, pratique pour un code postal ou une référence.</p>"
+                 "<p><strong>Trouver le bon code.</strong> Microsoft conseille d'ouvrir "
+                 "<a href=\"/astuces/format-de-cellule-ctrl-1/\">la boîte Format de cellule</a>, de choisir le "
+                 "format voulu, puis de cliquer sur la catégorie Personnalisée : le code s'y affiche, il ne reste "
+                 "qu'à le copier entre les guillemets de votre formule.</p>"
+                 "<p><strong>Quand ne pas s'en servir.</strong> Microsoft le rappelle : TEXTE convertit les nombres "
+                 "en texte, ce qui complique les calculs ensuite. Pour changer seulement l'affichage d'une cellule, "
+                 "changez plutôt son format. Gardez TEXTE pour les phrases et les libellés, en conservant la valeur "
+                 "d'origine dans sa cellule. Pour l'assemblage lui-même, voyez "
+                 "<a href=\"/astuces/reunir-deux-cellules-concatener/\">réunir le contenu de deux "
+                 "cellules</a>.</p>",
+        "sheets": "<p>Google Sheets en français propose la même fonction, TEXTE(nombre; format), et les codes de "
+                  "nombre (0 et #) s'y emploient de la même manière. Pour les dates, l'aide de Google décrit les "
+                  "codes avec les lettres anglaises d, m et y : si « jj/mm/aaaa » ne donne pas le résultat attendu, "
+                  "écrivez « dd/mm/yyyy », et « dddd d mmmm yyyy » pour la date en toutes lettres. Google précise "
+                  "aussi que le format ne peut pas contenir d'astérisque et que le code « ? » n'est pas accepté.</p>",
+        "pieges": [
+            "Le résultat est du texte : il s'aligne à gauche et ne peut plus être additionné ni comparé comme un nombre. Faites vos calculs sur la cellule d'origine.",
+            "Le code de format doit être entre guillemets, sinon Excel refuse la formule.",
+            "Les codes de date dépendent de la langue d'Excel : j, m, a en français, mais d, m, y dans un Excel en anglais. Un classeur ouvert dans une autre langue peut donc afficher un résultat inattendu.",
+            "Le séparateur de milliers dépend lui aussi des paramètres régionaux, précise Microsoft.",
+            "« mm » désigne les mois dans une date, mais les minutes quand il suit des heures (« hh:mm »).",
+        ],
+    },
+    {
         "slug": "coller-les-valeurs-ctrl-maj-v",
         "titre": "Coller seulement les valeurs dans Excel, sans les formules : Ctrl + Maj + V",
         "court": "Coller seulement les valeurs avec Ctrl + Maj + V",

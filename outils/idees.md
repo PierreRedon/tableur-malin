@@ -42,7 +42,7 @@ Mode d'emploi pour la routine du jour :
 - [x] Déplacer une colonne en la faisant glisser avec Maj — deplacer-colonne-maj-glisser
 - [x] Inverser lignes et colonnes (Collage spécial, Transposer) — transposer-lignes-colonnes
 - [x] Coller seulement les valeurs (Ctrl + Maj + V) — coller-les-valeurs-ctrl-maj-v
-- [ ] Reproduire la mise en forme (pinceau, double-clic pour le verrouiller)
+- [x] Reproduire la mise en forme (pinceau, double-clic pour le verrouiller) — reproduire-la-mise-en-forme-pinceau
 - [ ] Élargir toutes les colonnes d'un coup (sélection totale puis double-clic)
 - [ ] Colorer automatiquement les valeurs en retard ou négatives (mise en forme conditionnelle) (pack)
 - [ ] Barres de données dans les cellules (mise en forme conditionnelle)
@@ -108,7 +108,7 @@ Mode d'emploi pour la routine du jour :
 - [x] SUPPRESPACE : enlever les espaces en trop — supprespace-enlever-espaces
 - [x] SUBSTITUE : remplacer un caractère dans une colonne — substitue-remplacer-texte
 - [x] NBCAR : compter les caractères — nbcar-compter-les-caracteres
-- [ ] TEXTE : afficher une date ou un nombre comme on veut
+- [x] TEXTE : afficher une date ou un nombre comme on veut — fonction-texte-format
 - [ ] AUJOURDHUI et MAINTENANT
 - [ ] JOURSEM, MOIS, ANNEE : extraire le jour, le mois, l'année
 - [ ] FIN.MOIS et MOIS.DECALER : échéances et dates de fin de mois

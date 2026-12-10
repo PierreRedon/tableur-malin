@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Afficher une date ou un nombre comme vous voulez dans Excel : la fonction TEXTE | Tableur Malin</title>
+<meta name="description" content="=TEXTE(A2;&quot;jjjj j mmmm aaaa&quot;) transforme une date en « jeudi 10 décembre 2026 ». Syntaxe, codes de format les plus utiles (dates, euros, pourcentages, zéros de début), Google Sheets et pièges.">
+<link rel="canonical" href="https://tableurmalin.fr/astuces/fonction-texte-format/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Tableur Malin">
+<meta property="og:title" content="Afficher une date ou un nombre comme vous voulez dans Excel : la fonction TEXTE | Tableur Malin">
+<meta property="og:description" content="=TEXTE(A2;&quot;jjjj j mmmm aaaa&quot;) transforme une date en « jeudi 10 décembre 2026 ». Syntaxe, codes de format les plus utiles (dates, euros, pourcentages, zéros de début), Google Sheets et pièges.">
+<meta property="og:url" content="https://tableurmalin.fr/astuces/fonction-texte-format/">
+<meta property="og:locale" content="fr_FR">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Afficher une date ou un nombre comme vous voulez dans Excel : la fonction TEXTE", "description": "=TEXTE(A2;\"jjjj j mmmm aaaa\") transforme une date en « jeudi 10 décembre 2026 ». Syntaxe, codes de format les plus utiles (dates, euros, pourcentages, zéros de début), Google Sheets et pièges.", "inLanguage": "fr", "datePublished": "2026-12-10", "dateModified": "2026-12-10", "mainEntityOfPage": "https://tableurmalin.fr/astuces/fonction-texte-format/", "author": {"@type": "Organization", "name": "Tableur Malin", "url": "https://tableurmalin.fr/"}, "publisher": {"@type": "Organization", "name": "Tableur Malin"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "Afficher une date ou un nombre comme vous voulez dans Excel : la fonction TEXTE", "inLanguage": "fr", "step": [{"@type": "HowToStep", "position": 1, "text": "Saisissez une date dans A2, par exemple 10/12/2026."}, {"@type": "HowToStep", "position": 2, "text": "Dans une autre cellule, tapez =TEXTE(A2;\"jjjj j mmmm aaaa\") puis validez avec Entrée."}, {"@type": "HowToStep", "position": 3, "text": "La cellule affiche « jeudi 10 décembre 2026 ». La date d'origine, en A2, reste intacte."}, {"@type": "HowToStep", "position": 4, "text": "Pour l'insérer dans une phrase, assemblez avec le signe & : =\"Rendez-vous le \"&TEXTE(A2;\"jjjj j mmmm\")."}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://tableurmalin.fr/"}, {"@type": "ListItem", "position": 2, "name": "Astuces", "item": "https://tableurmalin.fr/astuces/"}, {"@type": "ListItem", "position": 3, "name": "Mettre en forme une date ou un nombre avec TEXTE", "item": "https://tableurmalin.fr/astuces/fonction-texte-format/"}]}</script>
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="barre">
+  <a class="marque" href="../../index.html"><span class="marque-cellule" aria-hidden="true"></span>Tableur Malin</a>
+  <nav aria-label="Navigation principale">
+    <a href="../../astuces/index.html">Astuces</a>
+    <a href="../../pack-modeles/index.html">Pack de modèles</a>
+  </nav>
+</header>
+<main id="contenu">
+<nav class="fil" aria-label="Fil d'Ariane"><a href="../../index.html">Accueil</a> / <a href="../index.html">Astuces</a></nav>
+<article class="fiche">
+<h1>Afficher une date ou un nombre comme vous voulez dans Excel : la fonction TEXTE</h1>
+<p class="fiche-meta">Fonctionne dans Excel, Google Sheets. Niveau débutant.</p>
+<p class="bref">=TEXTE(A2;&quot;jj/mm/aaaa&quot;) convertit la valeur de A2 en texte, présentée selon le code de format placé entre guillemets. La fonction sert surtout à insérer une date ou un montant dans une phrase : =&quot;Facture du &quot;&amp;TEXTE(A2;&quot;jj/mm/aaaa&quot;). Attention, le résultat est du texte : il ne se prête plus aux calculs.</p>
+<h2>Les étapes</h2><ol class="etapes"><li>Saisissez une date dans A2, par exemple 10/12/2026.</li><li>Dans une autre cellule, tapez =TEXTE(A2;"jjjj j mmmm aaaa") puis validez avec <kbd>Entrée</kbd>.</li><li>La cellule affiche « jeudi 10 décembre 2026 ». La date d'origine, en A2, reste intacte.</li><li>Pour l'insérer dans une phrase, assemblez avec le signe & : ="Rendez-vous le "&TEXTE(A2;"jjjj j mmmm").</li></ol>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=TEXTE(A2;&quot;jj/mm/aaaa&quot;)</code><button type="button" class="copier" data-copie="=TEXTE(A2;&quot;jj/mm/aaaa&quot;)">Copier</button></div><figcaption>La date sous la forme 10/12/2026.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=TEXTE(A2;&quot;jjjj j mmmm aaaa&quot;)</code><button type="button" class="copier" data-copie="=TEXTE(A2;&quot;jjjj j mmmm aaaa&quot;)">Copier</button></div><figcaption>La date en toutes lettres : jeudi 10 décembre 2026.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=TEXTE(A2;&quot;mmmm aaaa&quot;)</code><button type="button" class="copier" data-copie="=TEXTE(A2;&quot;mmmm aaaa&quot;)">Copier</button></div><figcaption>Le mois et l&#x27;année : décembre 2026.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=TEXTE(B2;&quot;# ##0,00 €&quot;)</code><button type="button" class="copier" data-copie="=TEXTE(B2;&quot;# ##0,00 €&quot;)">Copier</button></div><figcaption>Un montant avec séparateur de milliers et deux décimales : 1 234,57 €.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=TEXTE(B2;&quot;0,0 %&quot;)</code><button type="button" class="copier" data-copie="=TEXTE(B2;&quot;0,0 %&quot;)">Copier</button></div><figcaption>Un pourcentage avec une décimale : 0,285 devient 28,5 %.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=TEXTE(B2;&quot;00000&quot;)</code><button type="button" class="copier" data-copie="=TEXTE(B2;&quot;00000&quot;)">Copier</button></div><figcaption>Cinq chiffres, avec des zéros devant si besoin : 1000 devient 01000.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=&quot;Facture du &quot;&amp;TEXTE(A2;&quot;jj/mm/aaaa&quot;)</code><button type="button" class="copier" data-copie="=&quot;Facture du &quot;&amp;TEXTE(A2;&quot;jj/mm/aaaa&quot;)">Copier</button></div><figcaption>Une date insérée proprement dans une phrase.</figcaption></figure>
+<h2>À savoir</h2><p>Essayez d'écrire ="Facture du "&A2 avec une date en A2 : Excel affiche « Facture du 46366 ». Ce nombre est la façon dont Excel enregistre les dates, et l'assemblage avec & ignore le format de la cellule. La fonction TEXTE règle le problème : elle convertit la valeur en texte, avec la présentation de votre choix.</p><p><strong>La syntaxe.</strong> D'après Microsoft : TEXTE(valeur; format_texte). <em>valeur</em> est le nombre ou la date à convertir, le plus souvent une cellule. <em>format_texte</em> est un code de format, toujours écrit entre guillemets.</p><p><strong>Les codes de date.</strong> Dans un Excel en français, Microsoft indique : j et jj pour le jour en chiffres (1 ou 01), jjj et jjjj pour le jour de la semaine (jeu ou jeudi), m et mm pour le mois en chiffres, mmm et mmmm pour le mois en lettres (déc ou décembre), aa et aaaa pour l'année (26 ou 2026). Vous les combinez librement, avec les espaces et les barres que vous voulez.</p><p><strong>Les codes de nombre.</strong> Un 0 impose l'affichage d'un chiffre, même nul ; un # affiche le chiffre seulement s'il existe. « # ##0,00 € » donne ainsi 1 234,57 €, « 0,0 % » donne 28,5 % et « 00000 » complète avec des zéros, pratique pour un code postal ou une référence.</p><p><strong>Trouver le bon code.</strong> Microsoft conseille d'ouvrir <a href="/astuces/format-de-cellule-ctrl-1/">la boîte Format de cellule</a>, de choisir le format voulu, puis de cliquer sur la catégorie Personnalisée : le code s'y affiche, il ne reste qu'à le copier entre les guillemets de votre formule.</p><p><strong>Quand ne pas s'en servir.</strong> Microsoft le rappelle : TEXTE convertit les nombres en texte, ce qui complique les calculs ensuite. Pour changer seulement l'affichage d'une cellule, changez plutôt son format. Gardez TEXTE pour les phrases et les libellés, en conservant la valeur d'origine dans sa cellule. Pour l'assemblage lui-même, voyez <a href="/astuces/reunir-deux-cellules-concatener/">réunir le contenu de deux cellules</a>.</p>
+<h2>Dans Google Sheets</h2><p>Google Sheets en français propose la même fonction, TEXTE(nombre; format), et les codes de nombre (0 et #) s'y emploient de la même manière. Pour les dates, l'aide de Google décrit les codes avec les lettres anglaises d, m et y : si « jj/mm/aaaa » ne donne pas le résultat attendu, écrivez « dd/mm/yyyy », et « dddd d mmmm yyyy » pour la date en toutes lettres. Google précise aussi que le format ne peut pas contenir d'astérisque et que le code « ? » n'est pas accepté.</p>
+<h2>Les pièges à éviter</h2><ul><li>Le résultat est du texte : il s&#x27;aligne à gauche et ne peut plus être additionné ni comparé comme un nombre. Faites vos calculs sur la cellule d&#x27;origine.</li><li>Le code de format doit être entre guillemets, sinon Excel refuse la formule.</li><li>Les codes de date dépendent de la langue d&#x27;Excel : j, m, a en français, mais d, m, y dans un Excel en anglais. Un classeur ouvert dans une autre langue peut donc afficher un résultat inattendu.</li><li>Le séparateur de milliers dépend lui aussi des paramètres régionaux, précise Microsoft.</li><li>« mm » désigne les mois dans une date, mais les minutes quand il suit des heures (« hh:mm »).</li></ul>
+</article>
+<section><h2>D'autres astuces</h2><ol class="feuille" start="1">
+<li><span class="num" aria-hidden="true">1</span><a class="lien-astuce" href="../../astuces/reproduire-la-mise-en-forme-pinceau/index.html">Copier la mise en forme d&#x27;une cellule Excel : le pinceau « Reproduire la mise en forme »</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+<li><span class="num" aria-hidden="true">2</span><a class="lien-astuce" href="../../astuces/coller-les-valeurs-ctrl-maj-v/index.html">Coller seulement les valeurs dans Excel, sans les formules : Ctrl + Maj + V</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+<li><span class="num" aria-hidden="true">3</span><a class="lien-astuce" href="../../astuces/nbcar-compter-les-caracteres/index.html">Compter le nombre de caractères d&#x27;une cellule Excel : la fonction NBCAR</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+</ol></section>
+<aside class="bande-pack">
+  <h2>Des tableaux déjà prêts, plutôt que de partir d'une feuille vide</h2>
+  <p>Le pack de modèles réunit vingt tableaux prêts à remplir (budget, factures, planning, stock, prêt, épargne), avec les formules
+  déjà en place. Il fonctionne dans Excel et dans Google Sheets.</p>
+  <a class="bouton" href="../../pack-modeles/index.html">Voir le contenu du pack</a>
+</aside>
+</main>
+<footer class="pied">
+  <p>Tableur Malin publie une astuce Excel ou Google Sheets par jour, en français.</p>
+  <p><a href="../../astuces/index.html">Toutes les astuces</a> <a href="../../pack-modeles/index.html">Pack de modèles</a>
+  <a href="../../mentions-legales/index.html">Mentions légales</a></p>
+  <p class="discret">Site indépendant, sans lien avec Microsoft ni Google. Excel et Google Sheets sont des marques
+  de leurs propriétaires respectifs.</p>
+</footer>
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>
