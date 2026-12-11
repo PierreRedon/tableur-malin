@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Afficher la date du jour dans Excel avec AUJOURDHUI et MAINTENANT | Tableur Malin</title>
+<meta name="description" content="=AUJOURDHUI() affiche la date du jour et =MAINTENANT() la date et l&#x27;heure, mises à jour à chaque recalcul. Syntaxe, exemples (échéance, jours restants, retard), Google Sheets et pièges.">
+<link rel="canonical" href="https://tableurmalin.fr/astuces/aujourdhui-maintenant/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Tableur Malin">
+<meta property="og:title" content="Afficher la date du jour dans Excel avec AUJOURDHUI et MAINTENANT | Tableur Malin">
+<meta property="og:description" content="=AUJOURDHUI() affiche la date du jour et =MAINTENANT() la date et l&#x27;heure, mises à jour à chaque recalcul. Syntaxe, exemples (échéance, jours restants, retard), Google Sheets et pièges.">
+<meta property="og:url" content="https://tableurmalin.fr/astuces/aujourdhui-maintenant/">
+<meta property="og:locale" content="fr_FR">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Afficher la date du jour dans Excel avec AUJOURDHUI et MAINTENANT", "description": "=AUJOURDHUI() affiche la date du jour et =MAINTENANT() la date et l'heure, mises à jour à chaque recalcul. Syntaxe, exemples (échéance, jours restants, retard), Google Sheets et pièges.", "inLanguage": "fr", "datePublished": "2026-12-11", "dateModified": "2026-12-11", "mainEntityOfPage": "https://tableurmalin.fr/astuces/aujourdhui-maintenant/", "author": {"@type": "Organization", "name": "Tableur Malin", "url": "https://tableurmalin.fr/"}, "publisher": {"@type": "Organization", "name": "Tableur Malin"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "Afficher la date du jour dans Excel avec AUJOURDHUI et MAINTENANT", "inLanguage": "fr", "step": [{"@type": "HowToStep", "position": 1, "text": "Cliquez sur une cellule vide."}, {"@type": "HowToStep", "position": 2, "text": "Tapez =AUJOURDHUI() avec les deux parenthèses, sans rien entre elles, puis validez avec Entrée."}, {"@type": "HowToStep", "position": 3, "text": "La cellule affiche la date du jour, par exemple 11/12/2026."}, {"@type": "HowToStep", "position": 4, "text": "Pour obtenir aussi l'heure, tapez =MAINTENANT() à la place."}, {"@type": "HowToStep", "position": 5, "text": "Servez-vous ensuite de cette date dans un calcul, par exemple =B2-AUJOURDHUI() pour le nombre de jours restants avant l'échéance écrite en B2."}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://tableurmalin.fr/"}, {"@type": "ListItem", "position": 2, "name": "Astuces", "item": "https://tableurmalin.fr/astuces/"}, {"@type": "ListItem", "position": 3, "name": "La date du jour avec AUJOURDHUI et MAINTENANT", "item": "https://tableurmalin.fr/astuces/aujourdhui-maintenant/"}]}</script>
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="barre">
+  <a class="marque" href="../../index.html"><span class="marque-cellule" aria-hidden="true"></span>Tableur Malin</a>
+  <nav aria-label="Navigation principale">
+    <a href="../../astuces/index.html">Astuces</a>
+    <a href="../../pack-modeles/index.html">Pack de modèles</a>
+  </nav>
+</header>
+<main id="contenu">
+<nav class="fil" aria-label="Fil d'Ariane"><a href="../../index.html">Accueil</a> / <a href="../index.html">Astuces</a></nav>
+<article class="fiche">
+<h1>Afficher la date du jour dans Excel avec AUJOURDHUI et MAINTENANT</h1>
+<p class="fiche-meta">Fonctionne dans Excel, Google Sheets. Niveau débutant.</p>
+<p class="bref">=AUJOURDHUI() affiche la date du jour ; =MAINTENANT() affiche la date et l&#x27;heure. Les deux s&#x27;écrivent avec des parenthèses vides et se mettent à jour toutes seules quand la feuille est recalculée : demain, la cellule affichera la date de demain. Pour une date qui ne doit plus bouger, utilisez plutôt le raccourci Ctrl + ;.</p>
+<h2>Les étapes</h2><ol class="etapes"><li>Cliquez sur une cellule vide.</li><li>Tapez =AUJOURDHUI() avec les deux parenthèses, sans rien entre elles, puis validez avec <kbd>Entrée</kbd>.</li><li>La cellule affiche la date du jour, par exemple 11/12/2026.</li><li>Pour obtenir aussi l'heure, tapez =MAINTENANT() à la place.</li><li>Servez-vous ensuite de cette date dans un calcul, par exemple =B2-AUJOURDHUI() pour le nombre de jours restants avant l'échéance écrite en B2.</li></ol>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=AUJOURDHUI()</code><button type="button" class="copier" data-copie="=AUJOURDHUI()">Copier</button></div><figcaption>La date du jour.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=MAINTENANT()</code><button type="button" class="copier" data-copie="=MAINTENANT()">Copier</button></div><figcaption>La date et l&#x27;heure du moment.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=AUJOURDHUI()+30</code><button type="button" class="copier" data-copie="=AUJOURDHUI()+30">Copier</button></div><figcaption>La date dans 30 jours, pour une échéance de paiement par exemple.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=B2-AUJOURDHUI()</code><button type="button" class="copier" data-copie="=B2-AUJOURDHUI()">Copier</button></div><figcaption>Nombre de jours restants avant la date écrite en B2 (cellule à mettre au format Nombre).</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=SI(B2&lt;AUJOURDHUI();&quot;En retard&quot;;&quot;&quot;)</code><button type="button" class="copier" data-copie="=SI(B2&lt;AUJOURDHUI();&quot;En retard&quot;;&quot;&quot;)">Copier</button></div><figcaption>Affiche « En retard » quand la date de B2 est dépassée.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=ANNEE(AUJOURDHUI())</code><button type="button" class="copier" data-copie="=ANNEE(AUJOURDHUI())">Copier</button></div><figcaption>L&#x27;année en cours.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=MAINTENANT()-AUJOURDHUI()</code><button type="button" class="copier" data-copie="=MAINTENANT()-AUJOURDHUI()">Copier</button></div><figcaption>L&#x27;heure seule, à afficher au format Heure.</figcaption></figure>
+<h2>À savoir</h2><p>Ces deux fonctions donnent à une feuille la notion du temps qui passe : un compte à rebours, un nombre de jours de retard ou un âge restent justes sans que vous ayez à retaper la date.</p><p><strong>La syntaxe.</strong> D'après Microsoft : AUJOURDHUI() et MAINTENANT(). Aucune des deux ne prend d'argument, mais les parenthèses sont obligatoires. AUJOURDHUI renvoie la date du jour ; MAINTENANT renvoie la date et l'heure en cours. Si la cellule était au format Standard, Excel lui applique de lui-même un format de date.</p><p><strong>Quand la valeur change-t-elle ?</strong> Microsoft précise que le résultat de MAINTENANT n'est mis à jour que lorsque la feuille est calculée : à l'ouverture du classeur, ou quand vous modifiez une cellule. L'heure affichée n'avance donc pas en continu comme une horloge. Dans Excel pour Windows, la touche <kbd>F9</kbd> relance le calcul.</p><p><strong>Calculer avec la date du jour.</strong> Pour Excel, une date est un nombre de jours (le 1er janvier 1900 vaut 1) et l'heure en est la partie décimale : 0,5 correspond à midi. Ajouter 30 à AUJOURDHUI() donne donc la date dans 30 jours, et soustraire deux dates donne un nombre de jours. Voyez <a href="/astuces/nombre-de-jours-entre-deux-dates/">le nombre de jours entre deux dates</a> et <a href="/astuces/calculer-un-age/">calculer un âge</a>.</p><p><strong>Date fixe ou date vivante ?</strong> Pour noter le jour d'un paiement, d'une réception ou d'une relance, il ne faut pas de formule : la date changerait le lendemain. Utilisez <a href="/astuces/date-du-jour-ctrl-point-virgule/">le raccourci <kbd>Ctrl</kbd> + <kbd>;</kbd></a> pour la date et <a href="/astuces/heure-actuelle-raccourci/">celui de l'heure</a>, qui inscrivent une valeur définitive.</p><p><strong>Choisir l'affichage.</strong> Pour afficher la date en toutes lettres ou l'heure seule, changez le format dans <a href="/astuces/format-de-cellule-ctrl-1/">la boîte Format de cellule</a>. Pour l'insérer dans une phrase, passez par <a href="/astuces/fonction-texte-format/">la fonction TEXTE</a> : ="Édité le "&TEXTE(AUJOURDHUI();"jj/mm/aaaa").</p>
+<h2>Dans Google Sheets</h2><p>Google Sheets en français propose les mêmes fonctions, AUJOURDHUI() et MAINTENANT(), avec la même écriture. L'aide de Google les range parmi les fonctions « volatiles », dont la valeur change avec le temps, et renvoie pour leur recalcul au menu Fichier, Paramètres, onglet Calcul. Les exemples de calcul ci-dessus fonctionnent à l'identique.</p>
+<h2>Les pièges à éviter</h2><ul><li>N&#x27;oubliez pas les parenthèses : sans elles, Excel affiche l&#x27;erreur #NOM?.</li><li>Ce n&#x27;est pas un horodatage : la valeur aura changé demain. Pour garder la trace d&#x27;une date, utilisez Ctrl + ; ou tapez-la.</li><li>Si la cellule affiche un nombre comme 46367, elle est au format Nombre : appliquez-lui un format Date.</li><li>À l&#x27;inverse, si =B2-AUJOURDHUI() affiche une date étrange au lieu d&#x27;un nombre de jours, remettez la cellule au format Nombre ou Standard.</li><li>MAINTENANT() contient l&#x27;heure : comparer une date à MAINTENANT() peut donner un résultat inattendu en cours de journée. Pour comparer des jours, préférez AUJOURDHUI().</li><li>Si la date ne se met pas à jour, Microsoft conseille de vérifier que le calcul du classeur est réglé sur Automatique (onglet Formules, Options de calcul).</li></ul>
+</article>
+<section><h2>D'autres astuces</h2><ol class="feuille" start="1">
+<li><span class="num" aria-hidden="true">1</span><a class="lien-astuce" href="../../astuces/ajuster-toutes-les-colonnes/index.html">Ajuster la largeur de toutes les colonnes Excel d&#x27;un coup</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+<li><span class="num" aria-hidden="true">2</span><a class="lien-astuce" href="../../astuces/reproduire-la-mise-en-forme-pinceau/index.html">Copier la mise en forme d&#x27;une cellule Excel : le pinceau « Reproduire la mise en forme »</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+<li><span class="num" aria-hidden="true">3</span><a class="lien-astuce" href="../../astuces/fonction-texte-format/index.html">Afficher une date ou un nombre comme vous voulez dans Excel : la fonction TEXTE</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+</ol></section>
+<aside class="bande-pack">
+  <h2>Des tableaux déjà prêts, plutôt que de partir d'une feuille vide</h2>
+  <p>Le pack de modèles réunit vingt tableaux prêts à remplir (budget, factures, planning, stock, prêt, épargne), avec les formules
+  déjà en place. Il fonctionne dans Excel et dans Google Sheets.</p>
+  <a class="bouton" href="../../pack-modeles/index.html">Voir le contenu du pack</a>
+</aside>
+</main>
+<footer class="pied">
+  <p>Tableur Malin publie une astuce Excel ou Google Sheets par jour, en français.</p>
+  <p><a href="../../astuces/index.html">Toutes les astuces</a> <a href="../../pack-modeles/index.html">Pack de modèles</a>
+  <a href="../../mentions-legales/index.html">Mentions légales</a></p>
+  <p class="discret">Site indépendant, sans lien avec Microsoft ni Google. Excel et Google Sheets sont des marques
+  de leurs propriétaires respectifs.</p>
+</footer>
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>

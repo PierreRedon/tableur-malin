@@ -39,6 +39,131 @@ PACK_MODELES = [
 
 ASTUCES = [
     {
+        "slug": "ajuster-toutes-les-colonnes",
+        "titre": "Ajuster la largeur de toutes les colonnes Excel d'un coup",
+        "court": "Ajuster toutes les colonnes d'un coup",
+        "description": "Cliquez sur le bouton Sélectionner tout, dans le coin en haut à gauche de la grille, puis "
+                       "double-cliquez sur le trait entre deux lettres de colonnes : chaque colonne prend la largeur "
+                       "de son contenu. Étapes, ruban, Google Sheets et pièges.",
+        "bref": "Cliquez sur le bouton Sélectionner tout, dans le coin en haut à gauche de la grille (au croisement "
+                "des lettres et des numéros), puis double-cliquez sur le trait qui sépare deux lettres de colonnes : "
+                "toutes les colonnes de la feuille s'ajustent à leur contenu en une fois. Les ##### et les textes "
+                "coupés disparaissent.",
+        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2026-12-11",
+        "video": "ajuster-toutes-les-colonnes", "etapes_excel": True,
+        "etapes": [
+            "Cliquez sur le bouton Sélectionner tout : le petit carré dans le coin en haut à gauche de la grille, au croisement des lettres de colonnes et des numéros de lignes. Toute la feuille est sélectionnée.",
+            "Placez la souris sur le trait qui sépare deux lettres de colonnes, par exemple entre A et B. Le pointeur se transforme en double flèche.",
+            "Double-cliquez. Chaque colonne prend la largeur de sa cellule la plus longue.",
+            "Cliquez sur une cellule pour retirer la sélection.",
+        ],
+        "formules": [],
+        "texte": "<p>Un fichier exporté d'un logiciel, une liste collée depuis un site, un tableau reçu par courriel : "
+                 "bien souvent, toutes les colonnes ont la même largeur, les textes sont coupés et les montants "
+                 "s'affichent sous forme de #####. Régler les colonnes une par une prend du temps. Le même "
+                 "double-clic, précédé d'une sélection de toute la feuille, les règle toutes ensemble.</p>"
+                 "<p><strong>Ce que dit Microsoft.</strong> Pour ajuster rapidement toutes les colonnes d'une "
+                 "feuille, l'aide d'Excel indique de cliquer sur Sélectionner tout, puis de double-cliquer sur une "
+                 "limite entre deux en-têtes de colonne. Le bouton Sélectionner tout se trouve à l'intersection des "
+                 "en-têtes de lignes et de colonnes. Au clavier, <a href=\"/astuces/selectionner-tableau-ctrl-a/\">"
+                 "<kbd>Ctrl</kbd> + <kbd>A</kbd></a> sélectionne aussi toute la feuille (appuyez une seconde fois si "
+                 "seul le tableau est sélectionné).</p>"
+                 "<p><strong>Par le ruban.</strong> Une fois la feuille sélectionnée, vous pouvez aussi passer par "
+                 "l'onglet Accueil : bouton Format, puis, sous « Taille de la cellule », la commande Ajuster la "
+                 "largeur de colonne.</p>"
+                 "<p><strong>Seulement quelques colonnes.</strong> Sélectionnez-les en faisant glisser la souris sur "
+                 "leurs lettres, puis double-cliquez sur l'un des traits entre deux lettres sélectionnées : seules "
+                 "ces colonnes sont ajustées. Pour une seule colonne, voyez "
+                 "<a href=\"/astuces/ajuster-largeur-colonne-double-clic/\">faire disparaître les ##### d'un "
+                 "double-clic</a>.</p>"
+                 "<p><strong>Les lignes aussi.</strong> Toujours d'après Microsoft, un double-clic sur une limite "
+                 "entre deux en-têtes de ligne (les numéros, à gauche) ajuste de la même façon la hauteur de toutes "
+                 "les lignes sélectionnées. C'est utile après "
+                 "<a href=\"/astuces/retour-a-la-ligne-dans-une-cellule/\">un retour à la ligne dans une "
+                 "cellule</a>.</p>"
+                 "<p><strong>Une même largeur partout.</strong> Si vous préférez des colonnes toutes identiques, "
+                 "sélectionnez-les puis faites glisser l'un des traits à la main, sans double-cliquer : toutes les "
+                 "colonnes sélectionnées prennent la largeur choisie.</p>",
+        "sheets": "<p>Dans Google Sheets, le geste est le même : cliquez sur le coin en haut à gauche de la grille "
+                  "(ou appuyez sur <kbd>Ctrl</kbd> + <kbd>A</kbd>) pour tout sélectionner, puis double-cliquez sur "
+                  "le bord droit de l'en-tête d'une colonne. Les colonnes sélectionnées s'ajustent à leur contenu. "
+                  "Un clic droit sur un en-tête sélectionné donne aussi accès à une commande de redimensionnement "
+                  "des colonnes, avec une option d'ajustement automatique au contenu.</p>",
+        "pieges": [
+            "Visez bien le trait entre deux lettres, tout en haut : un double-clic dans la grille ouvre simplement la modification d'une cellule.",
+            "Chaque colonne se cale sur sa cellule la plus longue. Une longue phrase ou un long titre donne donc une colonne très large : réduisez celle-ci à la main ensuite, ou raccourcissez le texte.",
+            "Les colonnes vides ne changent pas de largeur : c'est normal.",
+            "L'ajustement n'est pas permanent : si vous saisissez plus tard une valeur plus longue, refaites le geste.",
+            "Si des ##### restent malgré une colonne large, la cellule contient sans doute une date ou une heure négative.",
+        ],
+    },
+    {
+        "slug": "aujourdhui-maintenant",
+        "titre": "Afficher la date du jour dans Excel avec AUJOURDHUI et MAINTENANT",
+        "court": "La date du jour avec AUJOURDHUI et MAINTENANT",
+        "description": "=AUJOURDHUI() affiche la date du jour et =MAINTENANT() la date et l'heure, mises à jour "
+                       "à chaque recalcul. Syntaxe, exemples (échéance, jours restants, retard), Google Sheets "
+                       "et pièges.",
+        "bref": "=AUJOURDHUI() affiche la date du jour ; =MAINTENANT() affiche la date et l'heure. Les deux s'écrivent "
+                "avec des parenthèses vides et se mettent à jour toutes seules quand la feuille est recalculée : "
+                "demain, la cellule affichera la date de demain. Pour une date qui ne doit plus bouger, utilisez "
+                "plutôt le raccourci Ctrl + ;.",
+        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2026-12-11",
+        "etapes": [
+            "Cliquez sur une cellule vide.",
+            "Tapez =AUJOURDHUI() avec les deux parenthèses, sans rien entre elles, puis validez avec <kbd>Entrée</kbd>.",
+            "La cellule affiche la date du jour, par exemple 11/12/2026.",
+            "Pour obtenir aussi l'heure, tapez =MAINTENANT() à la place.",
+            "Servez-vous ensuite de cette date dans un calcul, par exemple =B2-AUJOURDHUI() pour le nombre de jours restants avant l'échéance écrite en B2.",
+        ],
+        "formules": [
+            ("=AUJOURDHUI()", "La date du jour."),
+            ("=MAINTENANT()", "La date et l'heure du moment."),
+            ("=AUJOURDHUI()+30", "La date dans 30 jours, pour une échéance de paiement par exemple."),
+            ("=B2-AUJOURDHUI()", "Nombre de jours restants avant la date écrite en B2 (cellule à mettre au format Nombre)."),
+            ("=SI(B2<AUJOURDHUI();\"En retard\";\"\")", "Affiche « En retard » quand la date de B2 est dépassée."),
+            ("=ANNEE(AUJOURDHUI())", "L'année en cours."),
+            ("=MAINTENANT()-AUJOURDHUI()", "L'heure seule, à afficher au format Heure."),
+        ],
+        "texte": "<p>Ces deux fonctions donnent à une feuille la notion du temps qui passe : un compte à rebours, "
+                 "un nombre de jours de retard ou un âge restent justes sans que vous ayez à retaper la date.</p>"
+                 "<p><strong>La syntaxe.</strong> D'après Microsoft : AUJOURDHUI() et MAINTENANT(). Aucune des deux "
+                 "ne prend d'argument, mais les parenthèses sont obligatoires. AUJOURDHUI renvoie la date du jour ; "
+                 "MAINTENANT renvoie la date et l'heure en cours. Si la cellule était au format Standard, Excel lui "
+                 "applique de lui-même un format de date.</p>"
+                 "<p><strong>Quand la valeur change-t-elle ?</strong> Microsoft précise que le résultat de "
+                 "MAINTENANT n'est mis à jour que lorsque la feuille est calculée : à l'ouverture du classeur, ou "
+                 "quand vous modifiez une cellule. L'heure affichée n'avance donc pas en continu comme une horloge. "
+                 "Dans Excel pour Windows, la touche <kbd>F9</kbd> relance le calcul.</p>"
+                 "<p><strong>Calculer avec la date du jour.</strong> Pour Excel, une date est un nombre de jours "
+                 "(le 1er janvier 1900 vaut 1) et l'heure en est la partie décimale : 0,5 correspond à midi. Ajouter "
+                 "30 à AUJOURDHUI() donne donc la date dans 30 jours, et soustraire deux dates donne un nombre de "
+                 "jours. Voyez <a href=\"/astuces/nombre-de-jours-entre-deux-dates/\">le nombre de jours entre "
+                 "deux dates</a> et <a href=\"/astuces/calculer-un-age/\">calculer un âge</a>.</p>"
+                 "<p><strong>Date fixe ou date vivante ?</strong> Pour noter le jour d'un paiement, d'une réception "
+                 "ou d'une relance, il ne faut pas de formule : la date changerait le lendemain. Utilisez "
+                 "<a href=\"/astuces/date-du-jour-ctrl-point-virgule/\">le raccourci <kbd>Ctrl</kbd> + "
+                 "<kbd>;</kbd></a> pour la date et <a href=\"/astuces/heure-actuelle-raccourci/\">celui de "
+                 "l'heure</a>, qui inscrivent une valeur définitive.</p>"
+                 "<p><strong>Choisir l'affichage.</strong> Pour afficher la date en toutes lettres ou l'heure "
+                 "seule, changez le format dans <a href=\"/astuces/format-de-cellule-ctrl-1/\">la boîte Format de "
+                 "cellule</a>. Pour l'insérer dans une phrase, passez par "
+                 "<a href=\"/astuces/fonction-texte-format/\">la fonction TEXTE</a> : "
+                 "=\"Édité le \"&TEXTE(AUJOURDHUI();\"jj/mm/aaaa\").</p>",
+        "sheets": "<p>Google Sheets en français propose les mêmes fonctions, AUJOURDHUI() et MAINTENANT(), avec la "
+                  "même écriture. L'aide de Google les range parmi les fonctions « volatiles », dont la valeur "
+                  "change avec le temps, et renvoie pour leur recalcul au menu Fichier, Paramètres, onglet Calcul. "
+                  "Les exemples de calcul ci-dessus fonctionnent à l'identique.</p>",
+        "pieges": [
+            "N'oubliez pas les parenthèses : sans elles, Excel affiche l'erreur #NOM?.",
+            "Ce n'est pas un horodatage : la valeur aura changé demain. Pour garder la trace d'une date, utilisez Ctrl + ; ou tapez-la.",
+            "Si la cellule affiche un nombre comme 46367, elle est au format Nombre : appliquez-lui un format Date.",
+            "À l'inverse, si =B2-AUJOURDHUI() affiche une date étrange au lieu d'un nombre de jours, remettez la cellule au format Nombre ou Standard.",
+            "MAINTENANT() contient l'heure : comparer une date à MAINTENANT() peut donner un résultat inattendu en cours de journée. Pour comparer des jours, préférez AUJOURDHUI().",
+            "Si la date ne se met pas à jour, Microsoft conseille de vérifier que le calcul du classeur est réglé sur Automatique (onglet Formules, Options de calcul).",
+        ],
+    },
+    {
         "slug": "reproduire-la-mise-en-forme-pinceau",
         "titre": "Copier la mise en forme d'une cellule Excel : le pinceau « Reproduire la mise en forme »",
         "court": "Copier une mise en forme avec le pinceau",
