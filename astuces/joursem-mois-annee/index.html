@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Extraire le jour, le mois ou l&#x27;année d&#x27;une date dans Excel : JOUR, MOIS, ANNEE et JOURSEM | Tableur Malin</title>
+<meta name="description" content="=JOUR(A2), =MOIS(A2) et =ANNEE(A2) renvoient le jour, le mois et l&#x27;année d&#x27;une date ; =JOURSEM(A2;2) donne le jour de la semaine, de 1 pour lundi à 7 pour dimanche. Syntaxe, exemples, Google Sheets et pièges.">
+<link rel="canonical" href="https://tableurmalin.fr/astuces/joursem-mois-annee/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Tableur Malin">
+<meta property="og:title" content="Extraire le jour, le mois ou l&#x27;année d&#x27;une date dans Excel : JOUR, MOIS, ANNEE et JOURSEM | Tableur Malin">
+<meta property="og:description" content="=JOUR(A2), =MOIS(A2) et =ANNEE(A2) renvoient le jour, le mois et l&#x27;année d&#x27;une date ; =JOURSEM(A2;2) donne le jour de la semaine, de 1 pour lundi à 7 pour dimanche. Syntaxe, exemples, Google Sheets et pièges.">
+<meta property="og:url" content="https://tableurmalin.fr/astuces/joursem-mois-annee/">
+<meta property="og:locale" content="fr_FR">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Extraire le jour, le mois ou l'année d'une date dans Excel : JOUR, MOIS, ANNEE et JOURSEM", "description": "=JOUR(A2), =MOIS(A2) et =ANNEE(A2) renvoient le jour, le mois et l'année d'une date ; =JOURSEM(A2;2) donne le jour de la semaine, de 1 pour lundi à 7 pour dimanche. Syntaxe, exemples, Google Sheets et pièges.", "inLanguage": "fr", "datePublished": "2026-12-12", "dateModified": "2026-12-12", "mainEntityOfPage": "https://tableurmalin.fr/astuces/joursem-mois-annee/", "author": {"@type": "Organization", "name": "Tableur Malin", "url": "https://tableurmalin.fr/"}, "publisher": {"@type": "Organization", "name": "Tableur Malin"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "Extraire le jour, le mois ou l'année d'une date dans Excel : JOUR, MOIS, ANNEE et JOURSEM", "inLanguage": "fr", "step": [{"@type": "HowToStep", "position": 1, "text": "Vérifiez que la cellule A2 contient une vraie date, par exemple 12/12/2026."}, {"@type": "HowToStep", "position": 2, "text": "Dans une cellule vide, tapez =MOIS(A2) puis validez avec Entrée : la cellule affiche 12."}, {"@type": "HowToStep", "position": 3, "text": "Faites de même avec =ANNEE(A2) pour obtenir 2026 et =JOUR(A2) pour obtenir 12."}, {"@type": "HowToStep", "position": 4, "text": "Pour le jour de la semaine, tapez =JOURSEM(A2;2) : le résultat va de 1 (lundi) à 7 (dimanche). Ici, 6 : c'est un samedi."}, {"@type": "HowToStep", "position": 5, "text": "Recopiez les formules vers le bas pour traiter toute la colonne de dates."}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://tableurmalin.fr/"}, {"@type": "ListItem", "position": 2, "name": "Astuces", "item": "https://tableurmalin.fr/astuces/"}, {"@type": "ListItem", "position": 3, "name": "Extraire le jour, le mois, l'année d'une date", "item": "https://tableurmalin.fr/astuces/joursem-mois-annee/"}]}</script>
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="barre">
+  <a class="marque" href="../../index.html"><span class="marque-cellule" aria-hidden="true"></span>Tableur Malin</a>
+  <nav aria-label="Navigation principale">
+    <a href="../../astuces/index.html">Astuces</a>
+    <a href="../../pack-modeles/index.html">Pack de modèles</a>
+  </nav>
+</header>
+<main id="contenu">
+<nav class="fil" aria-label="Fil d'Ariane"><a href="../../index.html">Accueil</a> / <a href="../index.html">Astuces</a></nav>
+<article class="fiche">
+<h1>Extraire le jour, le mois ou l&#x27;année d&#x27;une date dans Excel : JOUR, MOIS, ANNEE et JOURSEM</h1>
+<p class="fiche-meta">Fonctionne dans Excel, Google Sheets. Niveau débutant.</p>
+<p class="bref">Avec une date en A2 : =JOUR(A2) renvoie le jour du mois, =MOIS(A2) le numéro du mois (1 à 12) et =ANNEE(A2) l&#x27;année. =JOURSEM(A2;2) renvoie le jour de la semaine sous forme de nombre, de 1 pour lundi à 7 pour dimanche. Pour le 12/12/2026, on obtient 12, 12, 2026 et 6 (un samedi).</p>
+<h2>Les étapes</h2><ol class="etapes"><li>Vérifiez que la cellule A2 contient une vraie date, par exemple 12/12/2026.</li><li>Dans une cellule vide, tapez =MOIS(A2) puis validez avec <kbd>Entrée</kbd> : la cellule affiche 12.</li><li>Faites de même avec =ANNEE(A2) pour obtenir 2026 et =JOUR(A2) pour obtenir 12.</li><li>Pour le jour de la semaine, tapez =JOURSEM(A2;2) : le résultat va de 1 (lundi) à 7 (dimanche). Ici, 6 : c'est un samedi.</li><li>Recopiez les formules vers le bas pour traiter toute la colonne de dates.</li></ol>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=JOUR(A2)</code><button type="button" class="copier" data-copie="=JOUR(A2)">Copier</button></div><figcaption>Le jour du mois, de 1 à 31.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=MOIS(A2)</code><button type="button" class="copier" data-copie="=MOIS(A2)">Copier</button></div><figcaption>Le numéro du mois, de 1 (janvier) à 12 (décembre).</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=ANNEE(A2)</code><button type="button" class="copier" data-copie="=ANNEE(A2)">Copier</button></div><figcaption>L&#x27;année, par exemple 2026.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=JOURSEM(A2;2)</code><button type="button" class="copier" data-copie="=JOURSEM(A2;2)">Copier</button></div><figcaption>Le jour de la semaine : 1 pour lundi, 7 pour dimanche.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=SI(JOURSEM(A2;2)&gt;5;&quot;Week-end&quot;;&quot;Semaine&quot;)</code><button type="button" class="copier" data-copie="=SI(JOURSEM(A2;2)&gt;5;&quot;Week-end&quot;;&quot;Semaine&quot;)">Copier</button></div><figcaption>Indique si la date tombe un samedi ou un dimanche.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=TEXTE(A2;&quot;jjjj&quot;)</code><button type="button" class="copier" data-copie="=TEXTE(A2;&quot;jjjj&quot;)">Copier</button></div><figcaption>Le nom du jour en toutes lettres : samedi.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=DATE(ANNEE(A2);MOIS(A2);1)</code><button type="button" class="copier" data-copie="=DATE(ANNEE(A2);MOIS(A2);1)">Copier</button></div><figcaption>Le premier jour du mois de la date écrite en A2.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=SOMMEPROD((MOIS(A2:A100)=12)*(B2:B100))</code><button type="button" class="copier" data-copie="=SOMMEPROD((MOIS(A2:A100)=12)*(B2:B100))">Copier</button></div><figcaption>Total de la colonne B pour les lignes dont la date est en décembre.</figcaption></figure>
+<h2>À savoir</h2><p>Ces quatre fonctions découpent une date en morceaux. Elles servent à regrouper des dépenses par mois, à repérer les week-ends dans un planning ou à comparer deux années.</p><p><strong>La syntaxe.</strong> D'après Microsoft : MOIS(numéro_de_série) et ANNEE(numéro_de_série), où le numéro de série est la date à examiner. JOUR s'écrit de la même façon. ANNEE renvoie un nombre entier compris entre 1900 et 9999. Le résultat est un simple nombre, quel que soit le format d'affichage de la date de départ.</p><p><strong>JOURSEM et son deuxième argument.</strong> La syntaxe est JOURSEM(numéro_de_série;[type_retour]). Sans deuxième argument, ou avec 1, la semaine commence le dimanche : 1 pour dimanche, 7 pour samedi. Avec 2, elle commence le lundi : 1 pour lundi, 7 pour dimanche. C'est le réglage le plus pratique en France. Avec 3, le résultat va de 0 (lundi) à 6 (dimanche). Microsoft cite cet exemple : pour le 14/02/2008, un jeudi, =JOURSEM(A2) renvoie 5 et =JOURSEM(A2;2) renvoie 4.</p><p><strong>Obtenir le nom plutôt que le numéro.</strong> JOURSEM et MOIS renvoient des nombres. Pour afficher « samedi » ou « décembre », passez par <a href="/astuces/fonction-texte-format/">la fonction TEXTE</a> : =TEXTE(A2;"jjjj") pour le jour, =TEXTE(A2;"mmmm") pour le mois. Vous pouvez aussi garder la date telle quelle et changer seulement son affichage dans <a href="/astuces/format-de-cellule-ctrl-1/">la boîte Format de cellule</a>.</p><p><strong>Recomposer une date.</strong> La fonction DATE fait le chemin inverse : DATE(année;mois;jour) fabrique une date à partir de trois nombres. =DATE(ANNEE(A2);MOIS(A2);1) donne ainsi le premier jour du mois, utile pour regrouper des lignes par mois.</p><p><strong>Avec la date du jour.</strong> =ANNEE(AUJOURDHUI()) renvoie l'année en cours et =MOIS(AUJOURDHUI()) le mois en cours : voyez <a href="/astuces/aujourdhui-maintenant/">AUJOURDHUI et MAINTENANT</a>. Pour l'écart entre deux dates, voyez plutôt <a href="/astuces/nombre-de-jours-entre-deux-dates/">le nombre de jours entre deux dates</a>.</p>
+<h2>Dans Google Sheets</h2><p>Google Sheets en français propose les mêmes fonctions : JOUR(date), MOIS(date), ANNEE(date) et JOURSEM(date; [type]). Le type fonctionne comme dans Excel : 1 par défaut (la semaine commence le dimanche), 2 pour une semaine qui commence le lundi, 3 pour un résultat de 0 à 6. L'aide de Google précise que ces fonctions attendent une vraie date : écrire =ANNEE(10/10/2000) ne fonctionne pas, car 10/10/2000 y est lu comme une division. Passez par une cellule ou par la fonction DATE.</p>
+<h2>Les pièges à éviter</h2><ul><li>Sans le 2, JOURSEM compte à partir du dimanche : un lundi donne 2 et non 1. Écrivez toujours le deuxième argument.</li><li>Si le résultat s&#x27;affiche comme une date étrange (06/01/1900, par exemple), la cellule est au format Date : remettez-la au format Standard ou Nombre.</li><li>Une date saisie comme du texte (alignée à gauche) provoque l&#x27;erreur #VALEUR! ou un résultat faux. Ressaisissez-la ou convertissez-la en vraie date.</li><li>Une cellule vide est lue comme le 0 janvier 1900 : MOIS renvoie alors 1 et ANNEE 1900. Dans un total par mois, des lignes vides peuvent donc gonfler janvier.</li><li>MOIS seul ne distingue pas les années : décembre 2025 et décembre 2026 donnent tous deux 12. Ajoutez un test sur ANNEE si vos données couvrent plusieurs années.</li></ul>
+</article>
+<section><h2>D'autres astuces</h2><ol class="feuille" start="1">
+<li><span class="num" aria-hidden="true">1</span><a class="lien-astuce" href="../../astuces/valeurs-negatives-en-rouge/index.html">Mettre les valeurs négatives en rouge dans Excel avec la mise en forme conditionnelle</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+<li><span class="num" aria-hidden="true">2</span><a class="lien-astuce" href="../../astuces/ajuster-toutes-les-colonnes/index.html">Ajuster la largeur de toutes les colonnes Excel d&#x27;un coup</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+<li><span class="num" aria-hidden="true">3</span><a class="lien-astuce" href="../../astuces/aujourdhui-maintenant/index.html">Afficher la date du jour dans Excel avec AUJOURDHUI et MAINTENANT</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+</ol></section>
+<aside class="bande-pack">
+  <h2>Des tableaux déjà prêts, plutôt que de partir d'une feuille vide</h2>
+  <p>Le pack de modèles réunit vingt tableaux prêts à remplir (budget, factures, planning, stock, prêt, épargne), avec les formules
+  déjà en place. Il fonctionne dans Excel et dans Google Sheets.</p>
+  <a class="bouton" href="../../pack-modeles/index.html">Voir le contenu du pack</a>
+</aside>
+</main>
+<footer class="pied">
+  <p>Tableur Malin publie une astuce Excel ou Google Sheets par jour, en français.</p>
+  <p><a href="../../astuces/index.html">Toutes les astuces</a> <a href="../../pack-modeles/index.html">Pack de modèles</a>
+  <a href="../../mentions-legales/index.html">Mentions légales</a></p>
+  <p class="discret">Site indépendant, sans lien avec Microsoft ni Google. Excel et Google Sheets sont des marques
+  de leurs propriétaires respectifs.</p>
+</footer>
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>

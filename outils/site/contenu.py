@@ -39,6 +39,132 @@ PACK_MODELES = [
 
 ASTUCES = [
     {
+        "slug": "valeurs-negatives-en-rouge",
+        "titre": "Mettre les valeurs négatives en rouge dans Excel avec la mise en forme conditionnelle",
+        "court": "Colorer les montants négatifs en rouge",
+        "description": "Sélectionnez les cellules, puis Accueil, Mise en forme conditionnelle, Règles de mise en "
+                       "surbrillance des cellules, Inférieur à, tapez 0 et validez : les négatifs passent en rouge "
+                       "et la couleur suit la valeur. Étapes, dates en retard, Google Sheets et pièges.",
+        "bref": "Sélectionnez les montants, puis, dans l'onglet Accueil, cliquez sur Mise en forme conditionnelle, "
+                "Règles de mise en surbrillance des cellules, Inférieur à. Tapez 0, gardez le format « Remplissage "
+                "rouge clair avec texte rouge foncé » et validez par OK. Les valeurs négatives se colorent, et la "
+                "couleur se met à jour toute seule quand un montant change.",
+        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2026-12-12",
+        "video": "valeurs-negatives-en-rouge", "etapes_excel": True,
+        "etapes": [
+            "Sélectionnez les cellules à surveiller, par exemple la colonne des soldes (sans son titre).",
+            "Dans l'onglet Accueil, cliquez sur Mise en forme conditionnelle.",
+            "Pointez sur Règles de mise en surbrillance des cellules, puis cliquez sur Inférieur à.",
+            "Dans la boîte qui s'ouvre, tapez 0.",
+            "Gardez le format proposé, « Remplissage rouge clair avec texte rouge foncé », ou choisissez-en un autre dans la liste, puis cliquez sur OK.",
+        ],
+        "formules": [],
+        "texte": "<p>Dans un budget, un relevé de compte ou un suivi de stock, ce sont les valeurs négatives qu'il "
+                 "faut voir en premier. Les colorer à la main ne tient pas : dès qu'un montant change, la couleur "
+                 "est fausse. La mise en forme conditionnelle, elle, applique la couleur selon une règle. Tant que "
+                 "la règle est vraie, la cellule est colorée ; dès qu'elle ne l'est plus, la couleur disparaît.</p>"
+                 "<p><strong>Où se trouve la commande.</strong> D'après l'aide de Microsoft, le bouton Mise en "
+                 "forme conditionnelle se trouve dans l'onglet Accueil, groupe Styles. Son sous-menu Règles de mise "
+                 "en surbrillance des cellules réunit les règles les plus simples : Supérieur à, Inférieur à, "
+                 "Entre, Égal à, Texte qui contient, Une date se produisant, Valeurs en double.</p>"
+                 "<p><strong>Un autre seuil que zéro.</strong> La même règle sert à repérer un stock sous son "
+                 "minimum (Inférieur à 10, par exemple) ou une note sous la moyenne. À la place d'un nombre, vous "
+                 "pouvez aussi cliquer sur une cellule qui contient le seuil : il suffira de changer cette cellule "
+                 "pour déplacer la limite.</p>"
+                 "<p><strong>Les dates en retard.</strong> Une date est un nombre pour Excel : une échéance dépassée "
+                 "est donc une date « inférieure à » la date du jour. Sélectionnez la colonne des échéances, "
+                 "choisissez Inférieur à et tapez =AUJOURDHUI() dans la boîte. Chaque matin, les retards se "
+                 "mettent à jour. Voyez <a href=\"/astuces/aujourdhui-maintenant/\">AUJOURDHUI et MAINTENANT</a>.</p>"
+                 "<p><strong>Modifier ou retirer la règle.</strong> Toujours dans le menu Mise en forme "
+                 "conditionnelle, la commande Gérer les règles ouvre la liste des règles de la feuille, que vous "
+                 "pouvez modifier ou supprimer. Effacer les règles propose de les retirer des cellules "
+                 "sélectionnées ou de la feuille entière.</p>"
+                 "<p><strong>Seulement le texte en rouge.</strong> Si vous ne voulez pas de fond coloré, la liste "
+                 "des formats de la boîte propose d'autres présentations, dont un format personnalisé. Pour des "
+                 "montants, <a href=\"/astuces/format-de-cellule-ctrl-1/\">la boîte Format de cellule</a> offre "
+                 "aussi, dans les catégories Nombre et Monétaire, des modèles qui affichent les nombres négatifs en "
+                 "rouge, sans aucune règle.</p>",
+        "sheets": "<p>Dans Google Sheets, sélectionnez les cellules, puis ouvrez le menu Format, Mise en forme "
+                  "conditionnelle : un panneau s'affiche à droite. Sous « Mettre en forme les cellules si », "
+                  "choisissez « Inférieur(e) à » et tapez 0. Sous « Style de mise en forme », choisissez la couleur "
+                  "du texte ou du fond, puis cliquez sur OK. Pour supprimer la règle, rouvrez le panneau, pointez "
+                  "la règle et cliquez sur Supprimer.</p>",
+        "pieges": [
+            "Ne sélectionnez pas toute la feuille : limitez la règle aux cellules concernées, sinon elle s'appliquera aussi à des cellules sans rapport.",
+            "Un nombre stocké comme texte (aligné à gauche, parfois avec un petit triangle vert) n'est pas vu comme un nombre : la règle risque de ne pas le colorer.",
+            "Une couleur posée à la main reste en place quand la valeur change. Si une cellule reste rouge à tort, vérifiez qu'il ne s'agit pas d'un remplissage manuel.",
+            "Appliquer deux fois la commande crée deux règles. En cas de couleurs inattendues, ouvrez Gérer les règles et supprimez les doublons.",
+            "Zéro n'est pas « inférieur à 0 » : une cellule à 0 ne sera pas colorée. Pour l'inclure, utilisez un seuil comme 0,01 ou une autre règle.",
+        ],
+    },
+    {
+        "slug": "joursem-mois-annee",
+        "titre": "Extraire le jour, le mois ou l'année d'une date dans Excel : JOUR, MOIS, ANNEE et JOURSEM",
+        "court": "Extraire le jour, le mois, l'année d'une date",
+        "description": "=JOUR(A2), =MOIS(A2) et =ANNEE(A2) renvoient le jour, le mois et l'année d'une date ; "
+                       "=JOURSEM(A2;2) donne le jour de la semaine, de 1 pour lundi à 7 pour dimanche. Syntaxe, "
+                       "exemples, Google Sheets et pièges.",
+        "bref": "Avec une date en A2 : =JOUR(A2) renvoie le jour du mois, =MOIS(A2) le numéro du mois (1 à 12) et "
+                "=ANNEE(A2) l'année. =JOURSEM(A2;2) renvoie le jour de la semaine sous forme de nombre, de 1 pour "
+                "lundi à 7 pour dimanche. Pour le 12/12/2026, on obtient 12, 12, 2026 et 6 (un samedi).",
+        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2026-12-12",
+        "etapes": [
+            "Vérifiez que la cellule A2 contient une vraie date, par exemple 12/12/2026.",
+            "Dans une cellule vide, tapez =MOIS(A2) puis validez avec <kbd>Entrée</kbd> : la cellule affiche 12.",
+            "Faites de même avec =ANNEE(A2) pour obtenir 2026 et =JOUR(A2) pour obtenir 12.",
+            "Pour le jour de la semaine, tapez =JOURSEM(A2;2) : le résultat va de 1 (lundi) à 7 (dimanche). Ici, 6 : c'est un samedi.",
+            "Recopiez les formules vers le bas pour traiter toute la colonne de dates.",
+        ],
+        "formules": [
+            ("=JOUR(A2)", "Le jour du mois, de 1 à 31."),
+            ("=MOIS(A2)", "Le numéro du mois, de 1 (janvier) à 12 (décembre)."),
+            ("=ANNEE(A2)", "L'année, par exemple 2026."),
+            ("=JOURSEM(A2;2)", "Le jour de la semaine : 1 pour lundi, 7 pour dimanche."),
+            ("=SI(JOURSEM(A2;2)>5;\"Week-end\";\"Semaine\")", "Indique si la date tombe un samedi ou un dimanche."),
+            ("=TEXTE(A2;\"jjjj\")", "Le nom du jour en toutes lettres : samedi."),
+            ("=DATE(ANNEE(A2);MOIS(A2);1)", "Le premier jour du mois de la date écrite en A2."),
+            ("=SOMMEPROD((MOIS(A2:A100)=12)*(B2:B100))", "Total de la colonne B pour les lignes dont la date est en décembre."),
+        ],
+        "texte": "<p>Ces quatre fonctions découpent une date en morceaux. Elles servent à regrouper des dépenses "
+                 "par mois, à repérer les week-ends dans un planning ou à comparer deux années.</p>"
+                 "<p><strong>La syntaxe.</strong> D'après Microsoft : MOIS(numéro_de_série) et "
+                 "ANNEE(numéro_de_série), où le numéro de série est la date à examiner. JOUR s'écrit de la même "
+                 "façon. ANNEE renvoie un nombre entier compris entre 1900 et 9999. Le résultat est un simple "
+                 "nombre, quel que soit le format d'affichage de la date de départ.</p>"
+                 "<p><strong>JOURSEM et son deuxième argument.</strong> La syntaxe est "
+                 "JOURSEM(numéro_de_série;[type_retour]). Sans deuxième argument, ou avec 1, la semaine commence le "
+                 "dimanche : 1 pour dimanche, 7 pour samedi. Avec 2, elle commence le lundi : 1 pour lundi, 7 pour "
+                 "dimanche. C'est le réglage le plus pratique en France. Avec 3, le résultat va de 0 (lundi) à 6 "
+                 "(dimanche). Microsoft cite cet exemple : pour le 14/02/2008, un jeudi, =JOURSEM(A2) renvoie 5 "
+                 "et =JOURSEM(A2;2) renvoie 4.</p>"
+                 "<p><strong>Obtenir le nom plutôt que le numéro.</strong> JOURSEM et MOIS renvoient des nombres. "
+                 "Pour afficher « samedi » ou « décembre », passez par <a href=\"/astuces/fonction-texte-format/\">"
+                 "la fonction TEXTE</a> : =TEXTE(A2;\"jjjj\") pour le jour, =TEXTE(A2;\"mmmm\") pour le mois. "
+                 "Vous pouvez aussi garder la date telle quelle et changer seulement son affichage dans "
+                 "<a href=\"/astuces/format-de-cellule-ctrl-1/\">la boîte Format de cellule</a>.</p>"
+                 "<p><strong>Recomposer une date.</strong> La fonction DATE fait le chemin inverse : "
+                 "DATE(année;mois;jour) fabrique une date à partir de trois nombres. "
+                 "=DATE(ANNEE(A2);MOIS(A2);1) donne ainsi le premier jour du mois, utile pour regrouper des lignes "
+                 "par mois.</p>"
+                 "<p><strong>Avec la date du jour.</strong> =ANNEE(AUJOURDHUI()) renvoie l'année en cours et "
+                 "=MOIS(AUJOURDHUI()) le mois en cours : voyez <a href=\"/astuces/aujourdhui-maintenant/\">"
+                 "AUJOURDHUI et MAINTENANT</a>. Pour l'écart entre deux dates, voyez plutôt "
+                 "<a href=\"/astuces/nombre-de-jours-entre-deux-dates/\">le nombre de jours entre deux dates</a>.</p>",
+        "sheets": "<p>Google Sheets en français propose les mêmes fonctions : JOUR(date), MOIS(date), ANNEE(date) "
+                  "et JOURSEM(date; [type]). Le type fonctionne comme dans Excel : 1 par défaut (la semaine commence "
+                  "le dimanche), 2 pour une semaine qui commence le lundi, 3 pour un résultat de 0 à 6. L'aide de "
+                  "Google précise que ces fonctions attendent une vraie date : écrire =ANNEE(10/10/2000) ne "
+                  "fonctionne pas, car 10/10/2000 y est lu comme une division. Passez par une cellule ou par la "
+                  "fonction DATE.</p>",
+        "pieges": [
+            "Sans le 2, JOURSEM compte à partir du dimanche : un lundi donne 2 et non 1. Écrivez toujours le deuxième argument.",
+            "Si le résultat s'affiche comme une date étrange (06/01/1900, par exemple), la cellule est au format Date : remettez-la au format Standard ou Nombre.",
+            "Une date saisie comme du texte (alignée à gauche) provoque l'erreur #VALEUR! ou un résultat faux. Ressaisissez-la ou convertissez-la en vraie date.",
+            "Une cellule vide est lue comme le 0 janvier 1900 : MOIS renvoie alors 1 et ANNEE 1900. Dans un total par mois, des lignes vides peuvent donc gonfler janvier.",
+            "MOIS seul ne distingue pas les années : décembre 2025 et décembre 2026 donnent tous deux 12. Ajoutez un test sur ANNEE si vos données couvrent plusieurs années.",
+        ],
+    },
+    {
         "slug": "ajuster-toutes-les-colonnes",
         "titre": "Ajuster la largeur de toutes les colonnes Excel d'un coup",
         "court": "Ajuster toutes les colonnes d'un coup",
