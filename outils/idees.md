@@ -45,7 +45,7 @@ Mode d'emploi pour la routine du jour :
 - [x] Reproduire la mise en forme (pinceau, double-clic pour le verrouiller) — reproduire-la-mise-en-forme-pinceau
 - [x] Élargir toutes les colonnes d'un coup (sélection totale puis double-clic) — ajuster-toutes-les-colonnes
 - [x] Colorer automatiquement les valeurs en retard ou négatives (mise en forme conditionnelle) (pack) — valeurs-negatives-en-rouge
-- [ ] Barres de données dans les cellules (mise en forme conditionnelle)
+- [x] Barres de données dans les cellules (mise en forme conditionnelle) — barres-de-donnees
 - [ ] Repérer les doublons en couleur (mise en forme conditionnelle)
 - [ ] Cases à cocher dans les cellules (Insertion, Case à cocher) (pack)
 - [ ] Mini-graphique dans une cellule (Sparkline)
@@ -111,7 +111,7 @@ Mode d'emploi pour la routine du jour :
 - [x] TEXTE : afficher une date ou un nombre comme on veut — fonction-texte-format
 - [x] AUJOURDHUI et MAINTENANT — aujourdhui-maintenant
 - [x] JOURSEM, MOIS, ANNEE : extraire le jour, le mois, l'année — joursem-mois-annee
-- [ ] FIN.MOIS et MOIS.DECALER : échéances et dates de fin de mois
+- [x] FIN.MOIS et MOIS.DECALER : échéances et dates de fin de mois — fin-mois-mois-decaler
 - [ ] NB.JOURS.OUVRES : compter les jours travaillés
 - [ ] SERIE.JOUR.OUVRE : date d'échéance en jours ouvrés
 - [ ] MAX, MIN, GRANDE.VALEUR, PETITE.VALEUR

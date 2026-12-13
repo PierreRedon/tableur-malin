@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FIN.MOIS et MOIS.DECALER dans Excel : dernier jour du mois et date décalée de plusieurs mois | Tableur Malin</title>
+<meta name="description" content="=FIN.MOIS(A2;0) renvoie le dernier jour du mois de la date en A2 ; =MOIS.DECALER(A2;3) renvoie la même date trois mois plus tard. Syntaxe, exemples d&#x27;échéances, Google Sheets et pièges.">
+<link rel="canonical" href="https://tableurmalin.fr/astuces/fin-mois-mois-decaler/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Tableur Malin">
+<meta property="og:title" content="FIN.MOIS et MOIS.DECALER dans Excel : dernier jour du mois et date décalée de plusieurs mois | Tableur Malin">
+<meta property="og:description" content="=FIN.MOIS(A2;0) renvoie le dernier jour du mois de la date en A2 ; =MOIS.DECALER(A2;3) renvoie la même date trois mois plus tard. Syntaxe, exemples d&#x27;échéances, Google Sheets et pièges.">
+<meta property="og:url" content="https://tableurmalin.fr/astuces/fin-mois-mois-decaler/">
+<meta property="og:locale" content="fr_FR">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "FIN.MOIS et MOIS.DECALER dans Excel : dernier jour du mois et date décalée de plusieurs mois", "description": "=FIN.MOIS(A2;0) renvoie le dernier jour du mois de la date en A2 ; =MOIS.DECALER(A2;3) renvoie la même date trois mois plus tard. Syntaxe, exemples d'échéances, Google Sheets et pièges.", "inLanguage": "fr", "datePublished": "2026-12-13", "dateModified": "2026-12-13", "mainEntityOfPage": "https://tableurmalin.fr/astuces/fin-mois-mois-decaler/", "author": {"@type": "Organization", "name": "Tableur Malin", "url": "https://tableurmalin.fr/"}, "publisher": {"@type": "Organization", "name": "Tableur Malin"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "FIN.MOIS et MOIS.DECALER dans Excel : dernier jour du mois et date décalée de plusieurs mois", "inLanguage": "fr", "step": [{"@type": "HowToStep", "position": 1, "text": "Vérifiez que la cellule A2 contient une vraie date, par exemple 13/12/2026."}, {"@type": "HowToStep", "position": 2, "text": "Dans une cellule vide, tapez =FIN.MOIS(A2;0) puis validez avec Entrée."}, {"@type": "HowToStep", "position": 3, "text": "Si la cellule affiche un nombre comme 46387, appliquez-lui le format Date : elle affiche alors 31/12/2026."}, {"@type": "HowToStep", "position": 4, "text": "Pour décaler une date d'un nombre de mois, tapez =MOIS.DECALER(A2;3) : le résultat est le 13/03/2027."}, {"@type": "HowToStep", "position": 5, "text": "Utilisez un nombre de mois négatif pour remonter dans le temps : =MOIS.DECALER(A2;-1) donne le 13/11/2026."}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://tableurmalin.fr/"}, {"@type": "ListItem", "position": 2, "name": "Astuces", "item": "https://tableurmalin.fr/astuces/"}, {"@type": "ListItem", "position": 3, "name": "Fin de mois et échéances : FIN.MOIS et MOIS.DECALER", "item": "https://tableurmalin.fr/astuces/fin-mois-mois-decaler/"}]}</script>
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="barre">
+  <a class="marque" href="../../index.html"><span class="marque-cellule" aria-hidden="true"></span>Tableur Malin</a>
+  <nav aria-label="Navigation principale">
+    <a href="../../astuces/index.html">Astuces</a>
+    <a href="../../pack-modeles/index.html">Pack de modèles</a>
+  </nav>
+</header>
+<main id="contenu">
+<nav class="fil" aria-label="Fil d'Ariane"><a href="../../index.html">Accueil</a> / <a href="../index.html">Astuces</a></nav>
+<article class="fiche">
+<h1>FIN.MOIS et MOIS.DECALER dans Excel : dernier jour du mois et date décalée de plusieurs mois</h1>
+<p class="fiche-meta">Fonctionne dans Excel, Google Sheets. Niveau débutant.</p>
+<p class="bref">Avec une date en A2 : =FIN.MOIS(A2;0) renvoie le dernier jour de son mois, =FIN.MOIS(A2;1) le dernier jour du mois suivant, et =MOIS.DECALER(A2;3) la même date trois mois plus tard. Pour le 13/12/2026, on obtient le 31/12/2026, le 31/01/2027 et le 13/03/2027. Si un nombre comme 46387 s&#x27;affiche, mettez la cellule au format Date.</p>
+<h2>Les étapes</h2><ol class="etapes"><li>Vérifiez que la cellule A2 contient une vraie date, par exemple 13/12/2026.</li><li>Dans une cellule vide, tapez =FIN.MOIS(A2;0) puis validez avec <kbd>Entrée</kbd>.</li><li>Si la cellule affiche un nombre comme 46387, appliquez-lui le format Date : elle affiche alors 31/12/2026.</li><li>Pour décaler une date d'un nombre de mois, tapez =MOIS.DECALER(A2;3) : le résultat est le 13/03/2027.</li><li>Utilisez un nombre de mois négatif pour remonter dans le temps : =MOIS.DECALER(A2;-1) donne le 13/11/2026.</li></ol>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=FIN.MOIS(A2;0)</code><button type="button" class="copier" data-copie="=FIN.MOIS(A2;0)">Copier</button></div><figcaption>Le dernier jour du mois de la date écrite en A2.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=FIN.MOIS(A2;1)</code><button type="button" class="copier" data-copie="=FIN.MOIS(A2;1)">Copier</button></div><figcaption>Le dernier jour du mois suivant.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=FIN.MOIS(A2;-1)+1</code><button type="button" class="copier" data-copie="=FIN.MOIS(A2;-1)+1">Copier</button></div><figcaption>Le premier jour du mois de la date écrite en A2.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=MOIS.DECALER(A2;1)</code><button type="button" class="copier" data-copie="=MOIS.DECALER(A2;1)">Copier</button></div><figcaption>La même date un mois plus tard.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=MOIS.DECALER(A2;12)</code><button type="button" class="copier" data-copie="=MOIS.DECALER(A2;12)">Copier</button></div><figcaption>La même date un an plus tard.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=FIN.MOIS(A2+30;0)</code><button type="button" class="copier" data-copie="=FIN.MOIS(A2+30;0)">Copier</button></div><figcaption>La fin du mois atteinte 30 jours après la date en A2.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=FIN.MOIS(A2;0)-A2</code><button type="button" class="copier" data-copie="=FIN.MOIS(A2;0)-A2">Copier</button></div><figcaption>Le nombre de jours qui restent avant la fin du mois.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=JOUR(FIN.MOIS(A2;0))</code><button type="button" class="copier" data-copie="=JOUR(FIN.MOIS(A2;0))">Copier</button></div><figcaption>Le nombre de jours du mois : 28, 29, 30 ou 31.</figcaption></figure>
+<h2>À savoir</h2><p>Ajouter 30 jours à une date ne donne pas « un mois plus tard » : les mois n'ont pas tous la même longueur. Ces deux fonctions raisonnent en mois entiers. Elles servent à calculer une échéance, la fin d'une période d'essai, une date de renouvellement d'abonnement ou la fin d'un trimestre.</p><p><strong>FIN.MOIS.</strong> D'après Microsoft, FIN.MOIS(date_départ;mois) renvoie le numéro de série du dernier jour du mois situé avant ou après la date de départ, selon le nombre de mois indiqué. Avec 0, on reste dans le mois de la date ; une valeur positive avance, une valeur négative recule. Microsoft donne cet exemple : avec le 1er janvier 2011 en A2, =FIN.MOIS(A2;1) renvoie le 28 février 2011 et =FIN.MOIS(A2;-3) le 31 octobre 2010.</p><p><strong>MOIS.DECALER.</strong> La syntaxe est la même : une date, puis un nombre de mois. Le résultat tombe le même jour du mois. L'exemple de Microsoft : avec le 15 janvier 2011 en A2, =MOIS.DECALER(A2;1) renvoie le 15 février 2011 et =MOIS.DECALER(A2;-1) le 15 décembre 2010. Quand le jour n'existe pas dans le mois d'arrivée, la fonction s'arrête au dernier jour de ce mois : un mois après le 31 janvier 2027, on obtient le 28 février 2027.</p><p><strong>Un nombre au lieu d'une date.</strong> Les deux fonctions renvoient un numéro de série, c'est-à-dire la façon dont Excel range les dates : le 1er janvier 1900 vaut 1. Si la cellule affiche 46387 au lieu de 31/12/2026, changez simplement son format dans <a href="/astuces/format-de-cellule-ctrl-1/">la boîte Format de cellule</a>, catégorie Date.</p><p><strong>Le premier jour du mois.</strong> Il n'existe pas de fonction « début de mois », mais le premier jour d'un mois est le lendemain du dernier jour du mois précédent : =FIN.MOIS(A2;-1)+1. On peut aussi l'obtenir avec <a href="/astuces/joursem-mois-annee/">ANNEE et MOIS</a> : =DATE(ANNEE(A2);MOIS(A2);1).</p><p><strong>Échéances « fin de mois ».</strong> Pour une échéance fixée à la fin du mois qui suit un délai de 30 jours, ajoutez d'abord les jours, puis cherchez la fin du mois : =FIN.MOIS(A2+30;0). Si le délai se compte dans l'autre sens (fin du mois, puis 30 jours), la formule devient =FIN.MOIS(A2;0)+30. Les deux calculs ne donnent pas la même date : vérifiez lequel s'applique dans votre cas.</p><p><strong>Avec la date du jour.</strong> =FIN.MOIS(AUJOURDHUI();0) renvoie le dernier jour du mois en cours, à chaque ouverture du classeur : voyez <a href="/astuces/aujourdhui-maintenant/">AUJOURDHUI et MAINTENANT</a>. Pour compter les jours entre deux dates, voyez <a href="/astuces/nombre-de-jours-entre-deux-dates/">le nombre de jours entre deux dates</a>.</p>
+<h2>Dans Google Sheets</h2><p>Google Sheets en français propose les deux fonctions sous les mêmes noms : FIN.MOIS(date_début; mois) et MOIS.DECALER(date_début; mois), avec un nombre de mois négatif pour reculer et positif pour avancer. L'aide de Google précise que la date doit être une cellule contenant une date, le résultat d'une fonction comme DATE, ou un numéro de série : écrire directement 10/10/2000 dans la formule est lu comme une division. Comme dans Excel, si un nombre s'affiche, passez par Format, Nombre, Date.</p>
+<h2>Les pièges à éviter</h2><ul><li>Un résultat comme 46387 n&#x27;est pas une erreur : c&#x27;est la date sous forme de numéro de série. Mettez la cellule au format Date.</li><li>MOIS.DECALER ne « revient » pas au 31 : un mois après le 31 janvier donne le 28 février, et un mois plus tard encore le 28 mars. Pour viser toujours la fin du mois, utilisez FIN.MOIS.</li><li>Une date saisie comme du texte (alignée à gauche) provoque l&#x27;erreur #VALEUR!. Ressaisissez-la ou convertissez-la en vraie date.</li><li>Le nombre de mois est tronqué à sa partie entière : avec 1,9, la fonction calcule avec 1 mois, sans arrondir à 2.</li><li>FIN.MOIS(A2;1) n&#x27;est pas « dans un mois » mais « le dernier jour du mois suivant ». Pour la même date un mois plus tard, c&#x27;est MOIS.DECALER qu&#x27;il faut.</li></ul>
+</article>
+<section><h2>D'autres astuces</h2><ol class="feuille" start="1">
+<li><span class="num" aria-hidden="true">1</span><a class="lien-astuce" href="../../astuces/barres-de-donnees/index.html">Afficher des barres de données dans les cellules Excel (mise en forme conditionnelle)</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+<li><span class="num" aria-hidden="true">2</span><a class="lien-astuce" href="../../astuces/valeurs-negatives-en-rouge/index.html">Mettre les valeurs négatives en rouge dans Excel avec la mise en forme conditionnelle</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+<li><span class="num" aria-hidden="true">3</span><a class="lien-astuce" href="../../astuces/joursem-mois-annee/index.html">Extraire le jour, le mois ou l&#x27;année d&#x27;une date dans Excel : JOUR, MOIS, ANNEE et JOURSEM</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+</ol></section>
+<aside class="bande-pack">
+  <h2>Des tableaux déjà prêts, plutôt que de partir d'une feuille vide</h2>
+  <p>Le pack de modèles réunit vingt tableaux prêts à remplir (budget, factures, planning, stock, prêt, épargne), avec les formules
+  déjà en place. Il fonctionne dans Excel et dans Google Sheets.</p>
+  <a class="bouton" href="../../pack-modeles/index.html">Voir le contenu du pack</a>
+</aside>
+</main>
+<footer class="pied">
+  <p>Tableur Malin publie une astuce Excel ou Google Sheets par jour, en français.</p>
+  <p><a href="../../astuces/index.html">Toutes les astuces</a> <a href="../../pack-modeles/index.html">Pack de modèles</a>
+  <a href="../../mentions-legales/index.html">Mentions légales</a></p>
+  <p class="discret">Site indépendant, sans lien avec Microsoft ni Google. Excel et Google Sheets sont des marques
+  de leurs propriétaires respectifs.</p>
+</footer>
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>

@@ -39,6 +39,148 @@ PACK_MODELES = [
 
 ASTUCES = [
     {
+        "slug": "barres-de-donnees",
+        "titre": "Afficher des barres de données dans les cellules Excel (mise en forme conditionnelle)",
+        "court": "Une barre dans chaque cellule pour comparer des nombres",
+        "description": "Sélectionnez les nombres, puis Accueil, Mise en forme conditionnelle, Barres de données et "
+                       "une couleur : chaque cellule reçoit une barre proportionnelle à sa valeur, qui se met à "
+                       "jour toute seule. Étapes, réglages, Google Sheets et pièges.",
+        "bref": "Sélectionnez les nombres à comparer, puis, dans l'onglet Accueil, cliquez sur Mise en forme "
+                "conditionnelle, Barres de données, et choisissez une couleur. Une barre se dessine dans chaque "
+                "cellule : plus le nombre est grand, plus la barre est longue. Si un nombre change, sa barre "
+                "s'ajuste toute seule.",
+        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2026-12-13",
+        "video": "barres-de-donnees", "etapes_excel": True,
+        "etapes": [
+            "Sélectionnez les nombres à comparer, par exemple la colonne des ventes (sans son titre ni la ligne de total).",
+            "Dans l'onglet Accueil, cliquez sur Mise en forme conditionnelle.",
+            "Pointez sur Barres de données.",
+            "Cliquez sur l'une des couleurs proposées, en dégradé ou en remplissage uni.",
+            "Les barres apparaissent aussitôt dans les cellules. Modifiez un nombre pour vérifier : sa barre change de longueur.",
+        ],
+        "formules": [],
+        "texte": "<p>Dans une colonne de vingt nombres, l'œil ne voit pas tout de suite lequel est le plus grand. "
+                 "Les barres de données transforment la colonne en petit graphique, sans rien ajouter à la "
+                 "feuille : le nombre reste dans la cellule, et une barre colorée se dessine derrière lui. "
+                 "Meilleures ventes, plus grosses dépenses, avancement de plusieurs tâches : tout se compare d'un "
+                 "coup d'œil.</p>"
+                 "<p><strong>Où se trouve la commande.</strong> D'après l'aide de Microsoft, on sélectionne les "
+                 "cellules puis, dans l'onglet Accueil, groupe Style, on clique sur Mise en forme conditionnelle, "
+                 "on choisit Barres de données et on sélectionne une icône de barre. C'est la même famille d'outils "
+                 "que <a href=\"/astuces/valeurs-negatives-en-rouge/\">la règle qui colore les montants "
+                 "négatifs</a>.</p>"
+                 "<p><strong>Comment la longueur est calculée.</strong> Par défaut, Excel compare les cellules "
+                 "sélectionnées entre elles : la plus grande valeur reçoit la barre la plus longue, et les autres "
+                 "une barre proportionnelle. Une barre ne dit donc rien dans l'absolu : elle situe un nombre par "
+                 "rapport aux autres nombres de la sélection.</p>"
+                 "<p><strong>Régler les barres.</strong> Dans le menu Mise en forme conditionnelle, Gérer les "
+                 "règles permet de modifier la règle. Vous y choisissez le type de Minimum et de Maximum (valeur "
+                 "inférieure ou supérieure, nombre, pourcentage, centile ou formule), la couleur de la barre, une "
+                 "bordure, et un Remplissage uni ou un Remplissage dégradé. Pour des pourcentages d'avancement, "
+                 "fixez par exemple le minimum au nombre 0 et le maximum au nombre 1 : une cellule à 50 % sera "
+                 "alors remplie à moitié, quelles que soient les autres.</p>"
+                 "<p><strong>Montrer la barre sans le nombre.</strong> Dans la même boîte, la case Afficher la "
+                 "barre uniquement masque la valeur de la cellule. Pratique pour garder le nombre dans une colonne "
+                 "et sa barre dans la colonne voisine : recopiez les nombres à côté avec une formule comme =B2, "
+                 "puis appliquez les barres à cette copie.</p>"
+                 "<p><strong>Valeurs négatives.</strong> Le bouton Valeur négative et axe règle la couleur des "
+                 "barres négatives et la position de l'axe. La liste Orientation de la barre permet de dessiner "
+                 "les barres de gauche à droite ou de droite à gauche.</p>"
+                 "<p><strong>Retirer les barres.</strong> Sélectionnez les cellules, puis Mise en forme "
+                 "conditionnelle, Effacer les règles, Effacer les règles des cellules sélectionnées.</p>",
+        "sheets": "<p>Dans Google Sheets, le panneau Format, Mise en forme conditionnelle propose des règles de "
+                  "couleur (une couleur unique ou un dégradé de couleurs) ; nous n'y avons pas trouvé de barres de "
+                  "données. On obtient un résultat proche avec la fonction SPARKLINE, dans la cellule voisine. "
+                  "Avec les paramètres régionaux France, tapez en C2 : "
+                  "<code>=SPARKLINE(B2;{\"charttype\"\\\"bar\";\"max\"\\MAX($B$2:$B$5)})</code>, puis recopiez "
+                  "vers le bas. L'option « max » fixe la valeur qui correspond à une barre pleine, et l'option "
+                  "« color1 » sa couleur. Avec des paramètres régionaux États-Unis, la barre oblique inverse "
+                  "devient une virgule, comme dans l'exemple de l'aide de Google : "
+                  "<code>=SPARKLINE(A2:E2,{\"charttype\",\"bar\";\"max\",40})</code>.</p>",
+        "pieges": [
+            "N'incluez pas la ligne de total dans la sélection : elle recevrait la barre la plus longue et écraserait toutes les autres.",
+            "Les barres comparent les cellules d'une même sélection. Deux colonnes mises en forme séparément n'ont pas la même échelle : ne comparez pas leurs barres entre elles.",
+            "Dans une colonne étroite, le nombre et la barre se chevauchent et se lisent mal. Élargissez la colonne ou préférez un remplissage dégradé, plus clair du côté du nombre.",
+            "Si une formule de la plage renvoie une erreur, Excel n'applique pas la mise en forme à cette cellule, selon l'aide de Microsoft. Traitez l'erreur avec SIERREUR.",
+            "Appliquer la commande deux fois crée deux règles. En cas d'affichage étrange, ouvrez Gérer les règles et supprimez les doublons.",
+        ],
+    },
+    {
+        "slug": "fin-mois-mois-decaler",
+        "titre": "FIN.MOIS et MOIS.DECALER dans Excel : dernier jour du mois et date décalée de plusieurs mois",
+        "court": "Fin de mois et échéances : FIN.MOIS et MOIS.DECALER",
+        "description": "=FIN.MOIS(A2;0) renvoie le dernier jour du mois de la date en A2 ; =MOIS.DECALER(A2;3) "
+                       "renvoie la même date trois mois plus tard. Syntaxe, exemples d'échéances, Google Sheets "
+                       "et pièges.",
+        "bref": "Avec une date en A2 : =FIN.MOIS(A2;0) renvoie le dernier jour de son mois, =FIN.MOIS(A2;1) le "
+                "dernier jour du mois suivant, et =MOIS.DECALER(A2;3) la même date trois mois plus tard. Pour le "
+                "13/12/2026, on obtient le 31/12/2026, le 31/01/2027 et le 13/03/2027. Si un nombre comme 46387 "
+                "s'affiche, mettez la cellule au format Date.",
+        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2026-12-13",
+        "etapes": [
+            "Vérifiez que la cellule A2 contient une vraie date, par exemple 13/12/2026.",
+            "Dans une cellule vide, tapez =FIN.MOIS(A2;0) puis validez avec <kbd>Entrée</kbd>.",
+            "Si la cellule affiche un nombre comme 46387, appliquez-lui le format Date : elle affiche alors 31/12/2026.",
+            "Pour décaler une date d'un nombre de mois, tapez =MOIS.DECALER(A2;3) : le résultat est le 13/03/2027.",
+            "Utilisez un nombre de mois négatif pour remonter dans le temps : =MOIS.DECALER(A2;-1) donne le 13/11/2026.",
+        ],
+        "formules": [
+            ("=FIN.MOIS(A2;0)", "Le dernier jour du mois de la date écrite en A2."),
+            ("=FIN.MOIS(A2;1)", "Le dernier jour du mois suivant."),
+            ("=FIN.MOIS(A2;-1)+1", "Le premier jour du mois de la date écrite en A2."),
+            ("=MOIS.DECALER(A2;1)", "La même date un mois plus tard."),
+            ("=MOIS.DECALER(A2;12)", "La même date un an plus tard."),
+            ("=FIN.MOIS(A2+30;0)", "La fin du mois atteinte 30 jours après la date en A2."),
+            ("=FIN.MOIS(A2;0)-A2", "Le nombre de jours qui restent avant la fin du mois."),
+            ("=JOUR(FIN.MOIS(A2;0))", "Le nombre de jours du mois : 28, 29, 30 ou 31."),
+        ],
+        "texte": "<p>Ajouter 30 jours à une date ne donne pas « un mois plus tard » : les mois n'ont pas tous la "
+                 "même longueur. Ces deux fonctions raisonnent en mois entiers. Elles servent à calculer une "
+                 "échéance, la fin d'une période d'essai, une date de renouvellement d'abonnement ou la fin d'un "
+                 "trimestre.</p>"
+                 "<p><strong>FIN.MOIS.</strong> D'après Microsoft, FIN.MOIS(date_départ;mois) renvoie le numéro de "
+                 "série du dernier jour du mois situé avant ou après la date de départ, selon le nombre de mois "
+                 "indiqué. Avec 0, on reste dans le mois de la date ; une valeur positive avance, une valeur "
+                 "négative recule. Microsoft donne cet exemple : avec le 1er janvier 2011 en A2, =FIN.MOIS(A2;1) "
+                 "renvoie le 28 février 2011 et =FIN.MOIS(A2;-3) le 31 octobre 2010.</p>"
+                 "<p><strong>MOIS.DECALER.</strong> La syntaxe est la même : une date, puis un nombre de mois. Le "
+                 "résultat tombe le même jour du mois. L'exemple de Microsoft : avec le 15 janvier 2011 en A2, "
+                 "=MOIS.DECALER(A2;1) renvoie le 15 février 2011 et =MOIS.DECALER(A2;-1) le 15 décembre 2010. "
+                 "Quand le jour n'existe pas dans le mois d'arrivée, la fonction s'arrête au dernier jour de ce "
+                 "mois : un mois après le 31 janvier 2027, on obtient le 28 février 2027.</p>"
+                 "<p><strong>Un nombre au lieu d'une date.</strong> Les deux fonctions renvoient un numéro de "
+                 "série, c'est-à-dire la façon dont Excel range les dates : le 1er janvier 1900 vaut 1. Si la "
+                 "cellule affiche 46387 au lieu de 31/12/2026, changez simplement son format dans "
+                 "<a href=\"/astuces/format-de-cellule-ctrl-1/\">la boîte Format de cellule</a>, catégorie Date.</p>"
+                 "<p><strong>Le premier jour du mois.</strong> Il n'existe pas de fonction « début de mois », mais "
+                 "le premier jour d'un mois est le lendemain du dernier jour du mois précédent : "
+                 "=FIN.MOIS(A2;-1)+1. On peut aussi l'obtenir avec "
+                 "<a href=\"/astuces/joursem-mois-annee/\">ANNEE et MOIS</a> : =DATE(ANNEE(A2);MOIS(A2);1).</p>"
+                 "<p><strong>Échéances « fin de mois ».</strong> Pour une échéance fixée à la fin du mois qui suit "
+                 "un délai de 30 jours, ajoutez d'abord les jours, puis cherchez la fin du mois : "
+                 "=FIN.MOIS(A2+30;0). Si le délai se compte dans l'autre sens (fin du mois, puis 30 jours), la "
+                 "formule devient =FIN.MOIS(A2;0)+30. Les deux calculs ne donnent pas la même date : vérifiez "
+                 "lequel s'applique dans votre cas.</p>"
+                 "<p><strong>Avec la date du jour.</strong> =FIN.MOIS(AUJOURDHUI();0) renvoie le dernier jour du "
+                 "mois en cours, à chaque ouverture du classeur : voyez "
+                 "<a href=\"/astuces/aujourdhui-maintenant/\">AUJOURDHUI et MAINTENANT</a>. Pour compter les jours "
+                 "entre deux dates, voyez <a href=\"/astuces/nombre-de-jours-entre-deux-dates/\">le nombre de "
+                 "jours entre deux dates</a>.</p>",
+        "sheets": "<p>Google Sheets en français propose les deux fonctions sous les mêmes noms : "
+                  "FIN.MOIS(date_début; mois) et MOIS.DECALER(date_début; mois), avec un nombre de mois négatif "
+                  "pour reculer et positif pour avancer. L'aide de Google précise que la date doit être une "
+                  "cellule contenant une date, le résultat d'une fonction comme DATE, ou un numéro de série : "
+                  "écrire directement 10/10/2000 dans la formule est lu comme une division. Comme dans Excel, "
+                  "si un nombre s'affiche, passez par Format, Nombre, Date.</p>",
+        "pieges": [
+            "Un résultat comme 46387 n'est pas une erreur : c'est la date sous forme de numéro de série. Mettez la cellule au format Date.",
+            "MOIS.DECALER ne « revient » pas au 31 : un mois après le 31 janvier donne le 28 février, et un mois plus tard encore le 28 mars. Pour viser toujours la fin du mois, utilisez FIN.MOIS.",
+            "Une date saisie comme du texte (alignée à gauche) provoque l'erreur #VALEUR!. Ressaisissez-la ou convertissez-la en vraie date.",
+            "Le nombre de mois est tronqué à sa partie entière : avec 1,9, la fonction calcule avec 1 mois, sans arrondir à 2.",
+            "FIN.MOIS(A2;1) n'est pas « dans un mois » mais « le dernier jour du mois suivant ». Pour la même date un mois plus tard, c'est MOIS.DECALER qu'il faut.",
+        ],
+    },
+    {
         "slug": "valeurs-negatives-en-rouge",
         "titre": "Mettre les valeurs négatives en rouge dans Excel avec la mise en forme conditionnelle",
         "court": "Colorer les montants négatifs en rouge",
