@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compter les jours ouvrés entre deux dates dans Excel : la fonction NB.JOURS.OUVRES | Tableur Malin</title>
+<meta name="description" content="=NB.JOURS.OUVRES(A2;B2) compte les jours du lundi au vendredi entre deux dates, bornes comprises. Ajoutez une plage de jours fériés en troisième argument pour les retirer. Syntaxe, exemples, NB.JOURS.OUVRES.INTL, Google Sheets et pièges.">
+<link rel="canonical" href="https://tableurmalin.fr/astuces/nb-jours-ouvres/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Tableur Malin">
+<meta property="og:title" content="Compter les jours ouvrés entre deux dates dans Excel : la fonction NB.JOURS.OUVRES | Tableur Malin">
+<meta property="og:description" content="=NB.JOURS.OUVRES(A2;B2) compte les jours du lundi au vendredi entre deux dates, bornes comprises. Ajoutez une plage de jours fériés en troisième argument pour les retirer. Syntaxe, exemples, NB.JOURS.OUVRES.INTL, Google Sheets et pièges.">
+<meta property="og:url" content="https://tableurmalin.fr/astuces/nb-jours-ouvres/">
+<meta property="og:locale" content="fr_FR">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Compter les jours ouvrés entre deux dates dans Excel : la fonction NB.JOURS.OUVRES", "description": "=NB.JOURS.OUVRES(A2;B2) compte les jours du lundi au vendredi entre deux dates, bornes comprises. Ajoutez une plage de jours fériés en troisième argument pour les retirer. Syntaxe, exemples, NB.JOURS.OUVRES.INTL, Google Sheets et pièges.", "inLanguage": "fr", "datePublished": "2026-12-14", "dateModified": "2026-12-14", "mainEntityOfPage": "https://tableurmalin.fr/astuces/nb-jours-ouvres/", "author": {"@type": "Organization", "name": "Tableur Malin", "url": "https://tableurmalin.fr/"}, "publisher": {"@type": "Organization", "name": "Tableur Malin"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "Compter les jours ouvrés entre deux dates dans Excel : la fonction NB.JOURS.OUVRES", "inLanguage": "fr", "step": [{"@type": "HowToStep", "position": 1, "text": "Saisissez la date de début en A2 (par exemple 01/12/2026) et la date de fin en B2 (31/12/2026)."}, {"@type": "HowToStep", "position": 2, "text": "Dans une cellule vide, tapez =NB.JOURS.OUVRES(A2;B2) puis validez avec Entrée : la cellule affiche 23."}, {"@type": "HowToStep", "position": 3, "text": "Pour tenir compte des jours fériés, saisissez-les dans une colonne à part, un par cellule, par exemple 25/12/2026 en E2."}, {"@type": "HowToStep", "position": 4, "text": "Ajoutez cette plage en troisième argument : =NB.JOURS.OUVRES(A2;B2;E2:E12). Le résultat passe à 22."}, {"@type": "HowToStep", "position": 5, "text": "Si le résultat s'affiche comme une date, remettez la cellule au format Standard."}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://tableurmalin.fr/"}, {"@type": "ListItem", "position": 2, "name": "Astuces", "item": "https://tableurmalin.fr/astuces/"}, {"@type": "ListItem", "position": 3, "name": "Compter les jours ouvrés entre deux dates", "item": "https://tableurmalin.fr/astuces/nb-jours-ouvres/"}]}</script>
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="barre">
+  <a class="marque" href="../../index.html"><span class="marque-cellule" aria-hidden="true"></span>Tableur Malin</a>
+  <nav aria-label="Navigation principale">
+    <a href="../../astuces/index.html">Astuces</a>
+    <a href="../../pack-modeles/index.html">Pack de modèles</a>
+  </nav>
+</header>
+<main id="contenu">
+<nav class="fil" aria-label="Fil d'Ariane"><a href="../../index.html">Accueil</a> / <a href="../index.html">Astuces</a></nav>
+<article class="fiche">
+<h1>Compter les jours ouvrés entre deux dates dans Excel : la fonction NB.JOURS.OUVRES</h1>
+<p class="fiche-meta">Fonctionne dans Excel, Google Sheets. Niveau débutant.</p>
+<p class="bref">Avec la date de début en A2 et la date de fin en B2, tapez =NB.JOURS.OUVRES(A2;B2) : Excel compte les jours du lundi au vendredi, les deux dates comprises. Pour retirer les jours fériés, listez-les dans une plage et ajoutez-la : =NB.JOURS.OUVRES(A2;B2;E2:E12). Du 01/12/2026 au 31/12/2026, on obtient 23 jours, et 22 si le 25 décembre figure dans la liste.</p>
+<h2>Les étapes</h2><ol class="etapes"><li>Saisissez la date de début en A2 (par exemple 01/12/2026) et la date de fin en B2 (31/12/2026).</li><li>Dans une cellule vide, tapez =NB.JOURS.OUVRES(A2;B2) puis validez avec <kbd>Entrée</kbd> : la cellule affiche 23.</li><li>Pour tenir compte des jours fériés, saisissez-les dans une colonne à part, un par cellule, par exemple 25/12/2026 en E2.</li><li>Ajoutez cette plage en troisième argument : =NB.JOURS.OUVRES(A2;B2;E2:E12). Le résultat passe à 22.</li><li>Si le résultat s'affiche comme une date, remettez la cellule au format Standard.</li></ol>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=NB.JOURS.OUVRES(A2;B2)</code><button type="button" class="copier" data-copie="=NB.JOURS.OUVRES(A2;B2)">Copier</button></div><figcaption>Jours du lundi au vendredi entre A2 et B2, les deux dates comprises.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=NB.JOURS.OUVRES(A2;B2;E2:E12)</code><button type="button" class="copier" data-copie="=NB.JOURS.OUVRES(A2;B2;E2:E12)">Copier</button></div><figcaption>Le même calcul, sans les jours fériés listés en E2:E12.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=NB.JOURS.OUVRES(A2;B2;$E$2:$E$12)</code><button type="button" class="copier" data-copie="=NB.JOURS.OUVRES(A2;B2;$E$2:$E$12)">Copier</button></div><figcaption>La même formule, prête à être recopiée vers le bas : la plage des jours fériés ne bouge pas.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=NB.JOURS.OUVRES(AUJOURDHUI();B2)</code><button type="button" class="copier" data-copie="=NB.JOURS.OUVRES(AUJOURDHUI();B2)">Copier</button></div><figcaption>Jours ouvrés restants d&#x27;ici l&#x27;échéance écrite en B2, aujourd&#x27;hui compris.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=NB.JOURS.OUVRES.INTL(A2;B2;11)</code><button type="button" class="copier" data-copie="=NB.JOURS.OUVRES.INTL(A2;B2;11)">Copier</button></div><figcaption>Seul le dimanche est chômé : compte les jours du lundi au samedi.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=NB.JOURS.OUVRES.INTL(A2;B2;&quot;0000011&quot;)</code><button type="button" class="copier" data-copie="=NB.JOURS.OUVRES.INTL(A2;B2;&quot;0000011&quot;)">Copier</button></div><figcaption>Week-end décrit par sept caractères, du lundi au dimanche : 1 pour un jour chômé, 0 pour un jour travaillé.</figcaption></figure>
+<h2>À savoir</h2><p>Combien de jours de travail d'ici la fin du mois ? Combien de jours un chantier a-t-il réellement duré ? Une simple soustraction entre deux dates compte tous les jours, samedis et dimanches compris. NB.JOURS.OUVRES ne garde que les jours travaillés.</p><p><strong>La syntaxe.</strong> D'après Microsoft : NB.JOURS.OUVRES(date_début;date_fin;[jours_fériés]). Les deux dates sont obligatoires. Le troisième argument est facultatif : c'est une plage de cellules (ou une liste) contenant les dates à exclure. La fonction renvoie le nombre de jours ouvrés entiers compris entre les deux dates, sans les week-ends ni les jours fériés indiqués.</p><p><strong>Les deux bornes sont comptées.</strong> Du lundi 14/12/2026 au vendredi 18/12/2026, la fonction renvoie 5, alors que la soustraction B2-A2 donne 4. Pensez-y si vous comparez avec <a href="/astuces/nombre-de-jours-entre-deux-dates/">le nombre de jours entre deux dates</a>.</p><p><strong>L'exemple de Microsoft.</strong> Pour un projet du 01/10/2012 au 01/03/2013, =NB.JOURS.OUVRES(A2;A3) renvoie 110. Avec un jour férié en A4, =NB.JOURS.OUVRES(A2;A3;A4) renvoie 109, et avec trois jours fériés en A4:A6, 107.</p><p><strong>Les jours fériés ne sont pas connus d'Excel.</strong> Aucun calendrier n'est intégré : c'est à vous de saisir la liste des dates à exclure (jours fériés, fermeture annuelle, ponts) et de la tenir à jour chaque année. Un jour férié qui tombe un samedi ou un dimanche ne change rien au résultat, puisqu'il n'était déjà pas compté.</p><p><strong>Un autre week-end, ou le samedi travaillé.</strong> NB.JOURS.OUVRES considère toujours le samedi et le dimanche comme chômés. Sa variante NB.JOURS.OUVRES.INTL(date_début;date_fin;[week-end];[jours_fériés]) permet de choisir : le numéro 1 (ou rien) correspond à samedi et dimanche, 2 à dimanche et lundi, et ainsi de suite jusqu'à 7 pour vendredi et samedi ; les numéros 11 à 17 désignent un seul jour chômé, de 11 pour le dimanche à 17 pour le samedi. Pour compter du lundi au samedi, ce que l'on appelle couramment les jours ouvrables, écrivez donc =NB.JOURS.OUVRES.INTL(A2;B2;11) : pour décembre 2026, on obtient 27.</p><p><strong>Le week-end sur mesure.</strong> À la place du numéro, vous pouvez écrire sept caractères entre guillemets, un par jour en commençant par le lundi : 1 pour un jour chômé, 0 pour un jour travaillé. "0000011" correspond au samedi et au dimanche, "0010011" ajoute le mercredi.</p><p><strong>À ne pas confondre.</strong> NB.JOURS.OUVRES compte des jours entre deux dates. Pour faire l'inverse, c'est-à-dire trouver la date qui tombe un certain nombre de jours ouvrés après une date de départ, la fonction s'appelle SERIE.JOUR.OUVRE. Pour une échéance en mois, voyez <a href="/astuces/fin-mois-mois-decaler/">FIN.MOIS et MOIS.DECALER</a>.</p>
+<h2>Dans Google Sheets</h2><p>Google Sheets en français propose la même fonction, avec la même écriture : NB.JOURS.OUVRES(date_début; date_fin; [jours_fériés]), ainsi que NB.JOURS.OUVRES.INTL pour choisir les jours de week-end. L'aide de Google précise que les dates doivent être de vraies dates : écrire =NB.JOURS.OUVRES(10/10/2000;10/10/2001) ne fonctionne pas, car 10/10/2000 y est lu comme une division. Passez par des cellules ou par la fonction DATE.</p>
+<h2>Les pièges à éviter</h2><ul><li>Les deux dates sont comptées : du lundi au vendredi d&#x27;une même semaine, le résultat est 5 et non 4. Retirez 1 si vous voulez un écart.</li><li>Excel ne connaît aucun jour férié. Sans troisième argument, le 25 décembre ou le 1er mai sont comptés comme des jours travaillés s&#x27;ils tombent en semaine.</li><li>Une date saisie comme du texte (alignée à gauche) provoque l&#x27;erreur #VALEUR!. Ressaisissez-la ou convertissez-la en vraie date.</li><li>Si la date de début est postérieure à la date de fin, le résultat est négatif. Vérifiez l&#x27;ordre des deux cellules.</li><li>En recopiant la formule vers le bas, la plage des jours fériés se décale. Fixez-la avec des signes $ : $E$2:$E$12.</li></ul>
+</article>
+<section><h2>D'autres astuces</h2><ol class="feuille" start="1">
+<li><span class="num" aria-hidden="true">1</span><a class="lien-astuce" href="../../astuces/reperer-les-doublons/index.html">Repérer les doublons en couleur dans Excel avec la mise en forme conditionnelle</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+<li><span class="num" aria-hidden="true">2</span><a class="lien-astuce" href="../../astuces/barres-de-donnees/index.html">Afficher des barres de données dans les cellules Excel (mise en forme conditionnelle)</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+<li><span class="num" aria-hidden="true">3</span><a class="lien-astuce" href="../../astuces/fin-mois-mois-decaler/index.html">FIN.MOIS et MOIS.DECALER dans Excel : dernier jour du mois et date décalée de plusieurs mois</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+</ol></section>
+<aside class="bande-pack">
+  <h2>Des tableaux déjà prêts, plutôt que de partir d'une feuille vide</h2>
+  <p>Le pack de modèles réunit vingt tableaux prêts à remplir (budget, factures, planning, stock, prêt, épargne), avec les formules
+  déjà en place. Il fonctionne dans Excel et dans Google Sheets.</p>
+  <a class="bouton" href="../../pack-modeles/index.html">Voir le contenu du pack</a>
+</aside>
+</main>
+<footer class="pied">
+  <p>Tableur Malin publie une astuce Excel ou Google Sheets par jour, en français.</p>
+  <p><a href="../../astuces/index.html">Toutes les astuces</a> <a href="../../pack-modeles/index.html">Pack de modèles</a>
+  <a href="../../mentions-legales/index.html">Mentions légales</a></p>
+  <p class="discret">Site indépendant, sans lien avec Microsoft ni Google. Excel et Google Sheets sont des marques
+  de leurs propriétaires respectifs.</p>
+</footer>
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>

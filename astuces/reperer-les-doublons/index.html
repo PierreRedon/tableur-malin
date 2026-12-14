@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Repérer les doublons en couleur dans Excel avec la mise en forme conditionnelle | Tableur Malin</title>
+<meta name="description" content="Sélectionnez la colonne, puis Accueil, Mise en forme conditionnelle, Règles de mise en surbrillance des cellules, Valeurs en double et OK : chaque valeur présente plusieurs fois se colore, sans rien supprimer. Étapes, formule NB.SI, Google Sheets et pièges.">
+<link rel="canonical" href="https://tableurmalin.fr/astuces/reperer-les-doublons/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Tableur Malin">
+<meta property="og:title" content="Repérer les doublons en couleur dans Excel avec la mise en forme conditionnelle | Tableur Malin">
+<meta property="og:description" content="Sélectionnez la colonne, puis Accueil, Mise en forme conditionnelle, Règles de mise en surbrillance des cellules, Valeurs en double et OK : chaque valeur présente plusieurs fois se colore, sans rien supprimer. Étapes, formule NB.SI, Google Sheets et pièges.">
+<meta property="og:url" content="https://tableurmalin.fr/astuces/reperer-les-doublons/">
+<meta property="og:locale" content="fr_FR">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Repérer les doublons en couleur dans Excel avec la mise en forme conditionnelle", "description": "Sélectionnez la colonne, puis Accueil, Mise en forme conditionnelle, Règles de mise en surbrillance des cellules, Valeurs en double et OK : chaque valeur présente plusieurs fois se colore, sans rien supprimer. Étapes, formule NB.SI, Google Sheets et pièges.", "inLanguage": "fr", "datePublished": "2026-12-14", "dateModified": "2026-12-14", "mainEntityOfPage": "https://tableurmalin.fr/astuces/reperer-les-doublons/", "author": {"@type": "Organization", "name": "Tableur Malin", "url": "https://tableurmalin.fr/"}, "publisher": {"@type": "Organization", "name": "Tableur Malin"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "Repérer les doublons en couleur dans Excel avec la mise en forme conditionnelle", "inLanguage": "fr", "step": [{"@type": "HowToStep", "position": 1, "text": "Sélectionnez les cellules à contrôler, par exemple la colonne des noms (sans son titre)."}, {"@type": "HowToStep", "position": 2, "text": "Dans l'onglet Accueil, cliquez sur Mise en forme conditionnelle."}, {"@type": "HowToStep", "position": 3, "text": "Pointez sur Règles de mise en surbrillance des cellules, puis cliquez sur Valeurs en double."}, {"@type": "HowToStep", "position": 4, "text": "Dans la boîte qui s'ouvre, laissez « en double » dans la première liste."}, {"@type": "HowToStep", "position": 5, "text": "Gardez le format proposé, « Remplissage rouge clair avec texte rouge foncé », ou choisissez-en un autre, puis cliquez sur OK."}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://tableurmalin.fr/"}, {"@type": "ListItem", "position": 2, "name": "Astuces", "item": "https://tableurmalin.fr/astuces/"}, {"@type": "ListItem", "position": 3, "name": "Repérer les doublons en couleur", "item": "https://tableurmalin.fr/astuces/reperer-les-doublons/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Repérer les doublons en couleur dans Excel avec la mise en forme conditionnelle", "description": "Sélectionnez la colonne, puis Accueil, Mise en forme conditionnelle, Règles de mise en surbrillance des cellules, Valeurs en double et OK : chaque valeur présente plusieurs fois se colore, sans rien supprimer. Étapes, formule NB.SI, Google Sheets et pièges.", "uploadDate": "2026-12-14", "contentUrl": "https://tableurmalin.fr/videos/reperer-les-doublons.mp4", "thumbnailUrl": "https://tableurmalin.fr/videos/reperer-les-doublons.jpg"}</script>
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="barre">
+  <a class="marque" href="../../index.html"><span class="marque-cellule" aria-hidden="true"></span>Tableur Malin</a>
+  <nav aria-label="Navigation principale">
+    <a href="../../astuces/index.html">Astuces</a>
+    <a href="../../pack-modeles/index.html">Pack de modèles</a>
+  </nav>
+</header>
+<main id="contenu">
+<nav class="fil" aria-label="Fil d'Ariane"><a href="../../index.html">Accueil</a> / <a href="../index.html">Astuces</a></nav>
+<article class="fiche">
+<h1>Repérer les doublons en couleur dans Excel avec la mise en forme conditionnelle</h1>
+<p class="fiche-meta">Fonctionne dans Excel, Google Sheets. Niveau débutant.</p>
+<p class="bref">Sélectionnez la colonne à contrôler, puis, dans l&#x27;onglet Accueil, cliquez sur Mise en forme conditionnelle, Règles de mise en surbrillance des cellules, Valeurs en double. Gardez « en double » et le format proposé, puis validez par OK. Toutes les valeurs présentes plus d&#x27;une fois se colorent, et un nouveau doublon saisi plus tard est repéré aussitôt. Rien n&#x27;est supprimé.</p>
+<figure class="fiche-video"><video controls playsinline preload="metadata" poster="../../videos/reperer-les-doublons.jpg" width="1080" height="1920"><source src="../../videos/reperer-les-doublons.mp4" type="video/mp4">Votre navigateur ne lit pas la vidéo. <a href="../../videos/reperer-les-doublons.mp4">Ouvrir la vidéo</a>.</video><figcaption>L'astuce en vidéo.</figcaption></figure>
+<h2>Les étapes dans Excel</h2><ol class="etapes"><li>Sélectionnez les cellules à contrôler, par exemple la colonne des noms (sans son titre).</li><li>Dans l'onglet Accueil, cliquez sur Mise en forme conditionnelle.</li><li>Pointez sur Règles de mise en surbrillance des cellules, puis cliquez sur Valeurs en double.</li><li>Dans la boîte qui s'ouvre, laissez « en double » dans la première liste.</li><li>Gardez le format proposé, « Remplissage rouge clair avec texte rouge foncé », ou choisissez-en un autre, puis cliquez sur OK.</li></ol>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=NB.SI($A$2:$A$100;A2)&gt;1</code><button type="button" class="copier" data-copie="=NB.SI($A$2:$A$100;A2)&gt;1">Copier</button></div><figcaption>Règle par formule : vraie quand la valeur de A2 figure plus d&#x27;une fois dans A2:A100.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=NB.SI($A$2:$A$100;A2)</code><button type="button" class="copier" data-copie="=NB.SI($A$2:$A$100;A2)">Copier</button></div><figcaption>Dans une colonne voisine : le nombre de fois où chaque valeur apparaît.</figcaption></figure>
+<h2>À savoir</h2><p>Une adresse saisie deux fois dans un fichier clients, une facture enregistrée en double, un numéro de commande répété : dans une longue liste, ces doublons ne se voient pas à l'œil nu. La mise en forme conditionnelle les colore tous d'un coup, et continue de surveiller la colonne ensuite.</p><p><strong>Repérer n'est pas supprimer.</strong> Cette règle ne touche pas aux données : elle montre les doublons, à vous de décider quoi en faire. C'est souvent plus prudent que de les effacer directement, car deux clients peuvent très bien porter le même nom. Pour retirer les lignes répétées une fois le contrôle fait, voyez <a href="/astuces/supprimer-les-doublons/">Supprimer les doublons</a>.</p><p><strong>Toutes les occurrences sont colorées.</strong> Si « Martin » figure deux fois, les deux cellules passent en rouge, pas seulement la seconde. La règle ne distingue pas les majuscules des minuscules : « martin » et « MARTIN » sont vus comme la même valeur.</p><p><strong>Les valeurs uniques.</strong> Dans la boîte Valeurs en double, la première liste propose aussi « uniques » : ce sont alors les valeurs présentes une seule fois qui se colorent. Pratique pour repérer, par exemple, les références qui n'apparaissent que dans une liste sur deux collées l'une sous l'autre.</p><p><strong>Plusieurs colonnes.</strong> La règle examine toutes les cellules sélectionnées ensemble. Si vous sélectionnez deux colonnes, une valeur présente une fois dans chacune est considérée comme un doublon. Pour contrôler chaque colonne séparément, créez une règle par colonne.</p><p><strong>Avec une formule.</strong> L'aide de Microsoft cite une autre façon de faire, à partir de <a href="/astuces/compter-cellules-nb-si/">NB.SI</a> : dans Mise en forme conditionnelle, Nouvelle règle, choisissez le type de règle « Utiliser une formule… » et tapez =NB.SI($A$2:$A$100;A2)&gt;1 pour la plage A2:A100. La formule compte combien de fois la valeur de la ligne apparaît ; au-dessus de 1, la cellule est colorée. Les signes $ fixent la plage, comme expliqué dans <a href="/astuces/bloquer-cellule-formule-dollar-f4/">Bloquer une cellule avec $</a>.</p><p><strong>Retirer la règle.</strong> Dans le menu Mise en forme conditionnelle, Gérer les règles affiche les règles de la feuille pour les modifier ou les supprimer, et Effacer les règles les retire des cellules sélectionnées ou de toute la feuille. La même famille de règles sert à <a href="/astuces/valeurs-negatives-en-rouge/">colorer les montants négatifs</a>.</p>
+<h2>Dans Google Sheets</h2><p>Google Sheets n'a pas de commande « Valeurs en double » : il faut passer par une formule. D'après l'aide de Google, sélectionnez la plage (par exemple A2:A100), ouvrez le menu Format, Mise en forme conditionnelle, puis, sous « Mettre en forme les cellules si », choisissez « La formule personnalisée est ». Tapez =NB.SI($A$2:$A$100;A2)&gt;1, choisissez la couleur sous « Style de mise en forme » et cliquez sur OK. La cellule citée à la fin de la formule (ici A2) doit être la première de la plage sélectionnée.</p>
+<h2>Les pièges à éviter</h2><ul><li>La règle compare le contenu exact des cellules : « Martin » et « Martin » suivi d&#x27;un espace ne sont pas vus comme des doublons. En cas de doute, nettoyez d&#x27;abord la colonne avec SUPPRESPACE.</li><li>Ne sélectionnez pas le titre de la colonne ni la feuille entière : limitez la règle aux données à contrôler.</li><li>Un doublon n&#x27;est pas forcément une erreur : deux personnes peuvent porter le même nom. Vérifiez une autre colonne (courriel, numéro de client) avant de supprimer quoi que ce soit.</li><li>D&#x27;après Microsoft, cette règle ne peut pas être appliquée aux champs de la zone Valeurs d&#x27;un tableau croisé dynamique.</li><li>Appliquer deux fois la commande crée deux règles. En cas de couleurs inattendues, ouvrez Gérer les règles et supprimez celles en trop.</li></ul>
+</article>
+<section><h2>D'autres astuces</h2><ol class="feuille" start="1">
+<li><span class="num" aria-hidden="true">1</span><a class="lien-astuce" href="../../astuces/nb-jours-ouvres/index.html">Compter les jours ouvrés entre deux dates dans Excel : la fonction NB.JOURS.OUVRES</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+<li><span class="num" aria-hidden="true">2</span><a class="lien-astuce" href="../../astuces/barres-de-donnees/index.html">Afficher des barres de données dans les cellules Excel (mise en forme conditionnelle)</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+<li><span class="num" aria-hidden="true">3</span><a class="lien-astuce" href="../../astuces/fin-mois-mois-decaler/index.html">FIN.MOIS et MOIS.DECALER dans Excel : dernier jour du mois et date décalée de plusieurs mois</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+</ol></section>
+<aside class="bande-pack">
+  <h2>Des tableaux déjà prêts, plutôt que de partir d'une feuille vide</h2>
+  <p>Le pack de modèles réunit vingt tableaux prêts à remplir (budget, factures, planning, stock, prêt, épargne), avec les formules
+  déjà en place. Il fonctionne dans Excel et dans Google Sheets.</p>
+  <a class="bouton" href="../../pack-modeles/index.html">Voir le contenu du pack</a>
+</aside>
+</main>
+<footer class="pied">
+  <p>Tableur Malin publie une astuce Excel ou Google Sheets par jour, en français.</p>
+  <p><a href="../../astuces/index.html">Toutes les astuces</a> <a href="../../pack-modeles/index.html">Pack de modèles</a>
+  <a href="../../mentions-legales/index.html">Mentions légales</a></p>
+  <p class="discret">Site indépendant, sans lien avec Microsoft ni Google. Excel et Google Sheets sont des marques
+  de leurs propriétaires respectifs.</p>
+</footer>
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>

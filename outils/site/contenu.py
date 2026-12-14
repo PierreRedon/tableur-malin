@@ -39,6 +39,151 @@ PACK_MODELES = [
 
 ASTUCES = [
     {
+        "slug": "reperer-les-doublons",
+        "titre": "Repérer les doublons en couleur dans Excel avec la mise en forme conditionnelle",
+        "court": "Repérer les doublons en couleur",
+        "description": "Sélectionnez la colonne, puis Accueil, Mise en forme conditionnelle, Règles de mise en "
+                       "surbrillance des cellules, Valeurs en double et OK : chaque valeur présente plusieurs fois "
+                       "se colore, sans rien supprimer. Étapes, formule NB.SI, Google Sheets et pièges.",
+        "bref": "Sélectionnez la colonne à contrôler, puis, dans l'onglet Accueil, cliquez sur Mise en forme "
+                "conditionnelle, Règles de mise en surbrillance des cellules, Valeurs en double. Gardez « en double » "
+                "et le format proposé, puis validez par OK. Toutes les valeurs présentes plus d'une fois se "
+                "colorent, et un nouveau doublon saisi plus tard est repéré aussitôt. Rien n'est supprimé.",
+        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2026-12-14",
+        "video": "reperer-les-doublons", "etapes_excel": True,
+        "etapes": [
+            "Sélectionnez les cellules à contrôler, par exemple la colonne des noms (sans son titre).",
+            "Dans l'onglet Accueil, cliquez sur Mise en forme conditionnelle.",
+            "Pointez sur Règles de mise en surbrillance des cellules, puis cliquez sur Valeurs en double.",
+            "Dans la boîte qui s'ouvre, laissez « en double » dans la première liste.",
+            "Gardez le format proposé, « Remplissage rouge clair avec texte rouge foncé », ou choisissez-en un autre, puis cliquez sur OK.",
+        ],
+        "formules": [
+            ("=NB.SI($A$2:$A$100;A2)>1", "Règle par formule : vraie quand la valeur de A2 figure plus d'une fois dans A2:A100."),
+            ("=NB.SI($A$2:$A$100;A2)", "Dans une colonne voisine : le nombre de fois où chaque valeur apparaît."),
+        ],
+        "texte": "<p>Une adresse saisie deux fois dans un fichier clients, une facture enregistrée en double, un "
+                 "numéro de commande répété : dans une longue liste, ces doublons ne se voient pas à l'œil nu. La "
+                 "mise en forme conditionnelle les colore tous d'un coup, et continue de surveiller la colonne "
+                 "ensuite.</p>"
+                 "<p><strong>Repérer n'est pas supprimer.</strong> Cette règle ne touche pas aux données : elle "
+                 "montre les doublons, à vous de décider quoi en faire. C'est souvent plus prudent que de les "
+                 "effacer directement, car deux clients peuvent très bien porter le même nom. Pour retirer les "
+                 "lignes répétées une fois le contrôle fait, voyez "
+                 "<a href=\"/astuces/supprimer-les-doublons/\">Supprimer les doublons</a>.</p>"
+                 "<p><strong>Toutes les occurrences sont colorées.</strong> Si « Martin » figure deux fois, les "
+                 "deux cellules passent en rouge, pas seulement la seconde. La règle ne distingue pas les "
+                 "majuscules des minuscules : « martin » et « MARTIN » sont vus comme la même valeur.</p>"
+                 "<p><strong>Les valeurs uniques.</strong> Dans la boîte Valeurs en double, la première liste "
+                 "propose aussi « uniques » : ce sont alors les valeurs présentes une seule fois qui se colorent. "
+                 "Pratique pour repérer, par exemple, les références qui n'apparaissent que dans une liste sur "
+                 "deux collées l'une sous l'autre.</p>"
+                 "<p><strong>Plusieurs colonnes.</strong> La règle examine toutes les cellules sélectionnées "
+                 "ensemble. Si vous sélectionnez deux colonnes, une valeur présente une fois dans chacune est "
+                 "considérée comme un doublon. Pour contrôler chaque colonne séparément, créez une règle par "
+                 "colonne.</p>"
+                 "<p><strong>Avec une formule.</strong> L'aide de Microsoft cite une autre façon de faire, à "
+                 "partir de <a href=\"/astuces/compter-cellules-nb-si/\">NB.SI</a> : dans Mise en forme "
+                 "conditionnelle, Nouvelle règle, choisissez le type de règle « Utiliser une formule… » et tapez "
+                 "=NB.SI($A$2:$A$100;A2)&gt;1 pour la plage A2:A100. La formule compte combien de fois la valeur "
+                 "de la ligne apparaît ; au-dessus de 1, la cellule est colorée. Les signes $ fixent la plage, "
+                 "comme expliqué dans <a href=\"/astuces/bloquer-cellule-formule-dollar-f4/\">Bloquer une cellule "
+                 "avec $</a>.</p>"
+                 "<p><strong>Retirer la règle.</strong> Dans le menu Mise en forme conditionnelle, Gérer les "
+                 "règles affiche les règles de la feuille pour les modifier ou les supprimer, et Effacer les "
+                 "règles les retire des cellules sélectionnées ou de toute la feuille. La même famille de "
+                 "règles sert à <a href=\"/astuces/valeurs-negatives-en-rouge/\">colorer les montants "
+                 "négatifs</a>.</p>",
+        "sheets": "<p>Google Sheets n'a pas de commande « Valeurs en double » : il faut passer par une formule. "
+                  "D'après l'aide de Google, sélectionnez la plage (par exemple A2:A100), ouvrez le menu Format, "
+                  "Mise en forme conditionnelle, puis, sous « Mettre en forme les cellules si », choisissez « La "
+                  "formule personnalisée est ». Tapez =NB.SI($A$2:$A$100;A2)&gt;1, choisissez la couleur sous "
+                  "« Style de mise en forme » et cliquez sur OK. La cellule citée à la fin de la formule (ici A2) "
+                  "doit être la première de la plage sélectionnée.</p>",
+        "pieges": [
+            "La règle compare le contenu exact des cellules : « Martin » et « Martin » suivi d'un espace ne sont pas vus comme des doublons. En cas de doute, nettoyez d'abord la colonne avec SUPPRESPACE.",
+            "Ne sélectionnez pas le titre de la colonne ni la feuille entière : limitez la règle aux données à contrôler.",
+            "Un doublon n'est pas forcément une erreur : deux personnes peuvent porter le même nom. Vérifiez une autre colonne (courriel, numéro de client) avant de supprimer quoi que ce soit.",
+            "D'après Microsoft, cette règle ne peut pas être appliquée aux champs de la zone Valeurs d'un tableau croisé dynamique.",
+            "Appliquer deux fois la commande crée deux règles. En cas de couleurs inattendues, ouvrez Gérer les règles et supprimez celles en trop.",
+        ],
+    },
+    {
+        "slug": "nb-jours-ouvres",
+        "titre": "Compter les jours ouvrés entre deux dates dans Excel : la fonction NB.JOURS.OUVRES",
+        "court": "Compter les jours ouvrés entre deux dates",
+        "description": "=NB.JOURS.OUVRES(A2;B2) compte les jours du lundi au vendredi entre deux dates, bornes "
+                       "comprises. Ajoutez une plage de jours fériés en troisième argument pour les retirer. "
+                       "Syntaxe, exemples, NB.JOURS.OUVRES.INTL, Google Sheets et pièges.",
+        "bref": "Avec la date de début en A2 et la date de fin en B2, tapez =NB.JOURS.OUVRES(A2;B2) : Excel compte "
+                "les jours du lundi au vendredi, les deux dates comprises. Pour retirer les jours fériés, listez-les "
+                "dans une plage et ajoutez-la : =NB.JOURS.OUVRES(A2;B2;E2:E12). Du 01/12/2026 au 31/12/2026, on "
+                "obtient 23 jours, et 22 si le 25 décembre figure dans la liste.",
+        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2026-12-14",
+        "etapes": [
+            "Saisissez la date de début en A2 (par exemple 01/12/2026) et la date de fin en B2 (31/12/2026).",
+            "Dans une cellule vide, tapez =NB.JOURS.OUVRES(A2;B2) puis validez avec <kbd>Entrée</kbd> : la cellule affiche 23.",
+            "Pour tenir compte des jours fériés, saisissez-les dans une colonne à part, un par cellule, par exemple 25/12/2026 en E2.",
+            "Ajoutez cette plage en troisième argument : =NB.JOURS.OUVRES(A2;B2;E2:E12). Le résultat passe à 22.",
+            "Si le résultat s'affiche comme une date, remettez la cellule au format Standard.",
+        ],
+        "formules": [
+            ("=NB.JOURS.OUVRES(A2;B2)", "Jours du lundi au vendredi entre A2 et B2, les deux dates comprises."),
+            ("=NB.JOURS.OUVRES(A2;B2;E2:E12)", "Le même calcul, sans les jours fériés listés en E2:E12."),
+            ("=NB.JOURS.OUVRES(A2;B2;$E$2:$E$12)", "La même formule, prête à être recopiée vers le bas : la plage des jours fériés ne bouge pas."),
+            ("=NB.JOURS.OUVRES(AUJOURDHUI();B2)", "Jours ouvrés restants d'ici l'échéance écrite en B2, aujourd'hui compris."),
+            ("=NB.JOURS.OUVRES.INTL(A2;B2;11)", "Seul le dimanche est chômé : compte les jours du lundi au samedi."),
+            ("=NB.JOURS.OUVRES.INTL(A2;B2;\"0000011\")", "Week-end décrit par sept caractères, du lundi au dimanche : 1 pour un jour chômé, 0 pour un jour travaillé."),
+        ],
+        "texte": "<p>Combien de jours de travail d'ici la fin du mois ? Combien de jours un chantier a-t-il "
+                 "réellement duré ? Une simple soustraction entre deux dates compte tous les jours, samedis et "
+                 "dimanches compris. NB.JOURS.OUVRES ne garde que les jours travaillés.</p>"
+                 "<p><strong>La syntaxe.</strong> D'après Microsoft : "
+                 "NB.JOURS.OUVRES(date_début;date_fin;[jours_fériés]). Les deux dates sont obligatoires. Le "
+                 "troisième argument est facultatif : c'est une plage de cellules (ou une liste) contenant les "
+                 "dates à exclure. La fonction renvoie le nombre de jours ouvrés entiers compris entre les deux "
+                 "dates, sans les week-ends ni les jours fériés indiqués.</p>"
+                 "<p><strong>Les deux bornes sont comptées.</strong> Du lundi 14/12/2026 au vendredi 18/12/2026, "
+                 "la fonction renvoie 5, alors que la soustraction B2-A2 donne 4. Pensez-y si vous comparez avec "
+                 "<a href=\"/astuces/nombre-de-jours-entre-deux-dates/\">le nombre de jours entre deux "
+                 "dates</a>.</p>"
+                 "<p><strong>L'exemple de Microsoft.</strong> Pour un projet du 01/10/2012 au 01/03/2013, "
+                 "=NB.JOURS.OUVRES(A2;A3) renvoie 110. Avec un jour férié en A4, =NB.JOURS.OUVRES(A2;A3;A4) "
+                 "renvoie 109, et avec trois jours fériés en A4:A6, 107.</p>"
+                 "<p><strong>Les jours fériés ne sont pas connus d'Excel.</strong> Aucun calendrier n'est intégré : "
+                 "c'est à vous de saisir la liste des dates à exclure (jours fériés, fermeture annuelle, ponts) et "
+                 "de la tenir à jour chaque année. Un jour férié qui tombe un samedi ou un dimanche ne change "
+                 "rien au résultat, puisqu'il n'était déjà pas compté.</p>"
+                 "<p><strong>Un autre week-end, ou le samedi travaillé.</strong> NB.JOURS.OUVRES considère "
+                 "toujours le samedi et le dimanche comme chômés. Sa variante "
+                 "NB.JOURS.OUVRES.INTL(date_début;date_fin;[week-end];[jours_fériés]) permet de choisir : le "
+                 "numéro 1 (ou rien) correspond à samedi et dimanche, 2 à dimanche et lundi, et ainsi de suite "
+                 "jusqu'à 7 pour vendredi et samedi ; les numéros 11 à 17 désignent un seul jour chômé, de 11 "
+                 "pour le dimanche à 17 pour le samedi. Pour compter du lundi au samedi, ce que l'on appelle "
+                 "couramment les jours ouvrables, écrivez donc =NB.JOURS.OUVRES.INTL(A2;B2;11) : pour décembre "
+                 "2026, on obtient 27.</p>"
+                 "<p><strong>Le week-end sur mesure.</strong> À la place du numéro, vous pouvez écrire sept "
+                 "caractères entre guillemets, un par jour en commençant par le lundi : 1 pour un jour chômé, 0 "
+                 "pour un jour travaillé. \"0000011\" correspond au samedi et au dimanche, \"0010011\" ajoute le "
+                 "mercredi.</p>"
+                 "<p><strong>À ne pas confondre.</strong> NB.JOURS.OUVRES compte des jours entre deux dates. Pour "
+                 "faire l'inverse, c'est-à-dire trouver la date qui tombe un certain nombre de jours ouvrés après "
+                 "une date de départ, la fonction s'appelle SERIE.JOUR.OUVRE. Pour une échéance en mois, voyez "
+                 "<a href=\"/astuces/fin-mois-mois-decaler/\">FIN.MOIS et MOIS.DECALER</a>.</p>",
+        "sheets": "<p>Google Sheets en français propose la même fonction, avec la même écriture : "
+                  "NB.JOURS.OUVRES(date_début; date_fin; [jours_fériés]), ainsi que NB.JOURS.OUVRES.INTL pour "
+                  "choisir les jours de week-end. L'aide de Google précise que les dates doivent être de vraies "
+                  "dates : écrire =NB.JOURS.OUVRES(10/10/2000;10/10/2001) ne fonctionne pas, car 10/10/2000 y est "
+                  "lu comme une division. Passez par des cellules ou par la fonction DATE.</p>",
+        "pieges": [
+            "Les deux dates sont comptées : du lundi au vendredi d'une même semaine, le résultat est 5 et non 4. Retirez 1 si vous voulez un écart.",
+            "Excel ne connaît aucun jour férié. Sans troisième argument, le 25 décembre ou le 1er mai sont comptés comme des jours travaillés s'ils tombent en semaine.",
+            "Une date saisie comme du texte (alignée à gauche) provoque l'erreur #VALEUR!. Ressaisissez-la ou convertissez-la en vraie date.",
+            "Si la date de début est postérieure à la date de fin, le résultat est négatif. Vérifiez l'ordre des deux cellules.",
+            "En recopiant la formule vers le bas, la plage des jours fériés se décale. Fixez-la avec des signes $ : $E$2:$E$12.",
+        ],
+    },
+    {
         "slug": "barres-de-donnees",
         "titre": "Afficher des barres de données dans les cellules Excel (mise en forme conditionnelle)",
         "court": "Une barre dans chaque cellule pour comparer des nombres",
