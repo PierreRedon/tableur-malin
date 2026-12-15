@@ -47,7 +47,7 @@ Mode d'emploi pour la routine du jour :
 - [x] Colorer automatiquement les valeurs en retard ou négatives (mise en forme conditionnelle) (pack) — valeurs-negatives-en-rouge
 - [x] Barres de données dans les cellules (mise en forme conditionnelle) — barres-de-donnees
 - [x] Repérer les doublons en couleur (mise en forme conditionnelle) — reperer-les-doublons
-- [ ] Cases à cocher dans les cellules (Insertion, Case à cocher) (pack)
+- [x] Cases à cocher dans les cellules (Insertion, Case à cocher) (pack) — cases-a-cocher
 - [ ] Mini-graphique dans une cellule (Sparkline)
 - [ ] Trier une liste du plus grand au plus petit en deux clics
 - [ ] Figer la première ligne (version vidéo de la page figer-premiere-ligne)
@@ -113,7 +113,7 @@ Mode d'emploi pour la routine du jour :
 - [x] JOURSEM, MOIS, ANNEE : extraire le jour, le mois, l'année — joursem-mois-annee
 - [x] FIN.MOIS et MOIS.DECALER : échéances et dates de fin de mois — fin-mois-mois-decaler
 - [x] NB.JOURS.OUVRES : compter les jours travaillés — nb-jours-ouvres
-- [ ] SERIE.JOUR.OUVRE : date d'échéance en jours ouvrés
+- [x] SERIE.JOUR.OUVRE : date d'échéance en jours ouvrés — serie-jour-ouvre
 - [ ] MAX, MIN, GRANDE.VALEUR, PETITE.VALEUR
 - [ ] RANG : classer des résultats
 - [ ] MEDIANE et différence avec la moyenne

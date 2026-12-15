@@ -39,6 +39,149 @@ PACK_MODELES = [
 
 ASTUCES = [
     {
+        "slug": "cases-a-cocher",
+        "titre": "Insérer des cases à cocher dans les cellules Excel (et les compter)",
+        "court": "Des cases à cocher dans les cellules",
+        "description": "Sélectionnez les cellules puis, dans l'onglet Insertion, cliquez sur Case à cocher : chaque "
+                       "cellule reçoit une case que l'on coche d'un clic ou avec la barre d'espace. Une case cochée "
+                       "vaut VRAI, ce qui permet de les compter. Étapes, formules, Google Sheets et pièges.",
+        "bref": "Sélectionnez les cellules qui doivent recevoir une case puis, dans l'onglet Insertion, cliquez sur "
+                "Case à cocher. Cochez d'un clic, ou sélectionnez la cellule et appuyez sur la barre d'espace. Une "
+                "case cochée vaut VRAI, une case vide vaut FAUX : =NB.SI(B2:B6;VRAI) compte donc les tâches faites. "
+                "Cette commande existe dans Excel pour Microsoft 365 et dans Google Sheets.",
+        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2026-12-15",
+        "video": "cases-a-cocher", "etapes_excel": True,
+        "etapes": [
+            "Sélectionnez les cellules qui doivent recevoir une case, par exemple B2:B6 en face de votre liste de tâches.",
+            "Dans l'onglet Insertion, cliquez sur Case à cocher : une case vide apparaît dans chaque cellule.",
+            "Cliquez sur une case pour la cocher, cliquez de nouveau pour la décocher.",
+            "Au clavier : sélectionnez une ou plusieurs cellules à case et appuyez sur la <kbd>barre d'espace</kbd>.",
+            "Pour compter les cases cochées, tapez dans une autre cellule =NB.SI(B2:B6;VRAI) puis validez avec <kbd>Entrée</kbd>.",
+        ],
+        "formules": [
+            ("=NB.SI(B2:B6;VRAI)", "Nombre de cases cochées dans B2:B6."),
+            ("=NB.SI(B2:B6;FAUX)", "Nombre de cases restées vides."),
+            ("=NB.SI(B2:B6;VRAI)/NBVAL(A2:A6)", "Part des tâches faites, à afficher au format pourcentage."),
+            ("=SI(B2;\"Fait\";\"À faire\")", "Un texte qui change selon que la case de B2 est cochée ou non."),
+        ],
+        "texte": "<p>Une liste de tâches, une liste d'invités, un suivi de relances : dès qu'il s'agit de répondre par "
+                 "oui ou par non, une case à cocher est plus rapide à remplir et plus lisible qu'un « x » ou un "
+                 "« oui » tapé à la main. Depuis quelques années, Excel sait placer ces cases directement dans les "
+                 "cellules.</p>"
+                 "<p><strong>Une case cochée vaut VRAI.</strong> D'après l'aide de Microsoft, une cellule dont la case "
+                 "est cochée contient la valeur VRAI, et une cellule dont la case est vide contient FAUX. C'est ce "
+                 "que montre la barre de formule quand vous sélectionnez la cellule. Tout l'intérêt est là : une "
+                 "formule peut lire la case.</p>"
+                 "<p><strong>Compter les cases cochées.</strong> Avec les cases en B2:B6, =NB.SI(B2:B6;VRAI) donne le "
+                 "nombre de tâches faites, et le résultat se met à jour à chaque clic. La fonction est expliquée "
+                 "dans <a href=\"/astuces/compter-cellules-nb-si/\">Compter des cellules avec NB.SI</a>. Divisez par "
+                 "le nombre de tâches pour obtenir un avancement en pourcentage.</p>"
+                 "<p><strong>Faire réagir une autre cellule.</strong> Microsoft donne l'exemple d'une formule "
+                 "<a href=\"/astuces/fonction-si/\">SI</a> qui affiche un message différent selon l'état de la case : "
+                 "=SI(B2;\"Fait\";\"À faire\"). Comme B2 vaut déjà VRAI ou FAUX, inutile d'écrire B2=VRAI.</p>"
+                 "<p><strong>Cocher plusieurs cases d'un coup.</strong> Sélectionnez plusieurs cellules à case et "
+                 "appuyez sur la barre d'espace : toutes changent d'état en même temps. Les cases se recopient aussi "
+                 "comme n'importe quelle cellule, par copier-coller ou avec la poignée de recopie.</p>"
+                 "<p><strong>Supprimer les cases.</strong> Sélectionnez les cellules et appuyez sur <kbd>Suppr</kbd>. "
+                 "D'après Microsoft, si toutes les cases sont vides, elles disparaissent ; si certaines sont cochées, "
+                 "le premier appui les décoche et il faut appuyer une seconde fois pour les retirer. Pour enlever "
+                 "l'apparence de case tout en gardant les valeurs VRAI et FAUX, passez par Accueil, Effacer, Effacer "
+                 "les formats.</p>"
+                 "<p><strong>Quelles versions ?</strong> La page d'aide de Microsoft concerne Excel pour Microsoft "
+                 "365, sur Windows et sur Mac. Si le bouton Case à cocher ne figure pas dans votre onglet Insertion, "
+                 "votre version ne propose sans doute pas cette commande : Google Sheets, gratuit, offre la même "
+                 "chose (voir plus bas).</p>",
+        "sheets": "<p>Dans Google Sheets, le geste est le même : d'après l'aide de Google, sélectionnez les cellules, "
+                  "puis ouvrez le menu Insertion et cliquez sur Case à cocher. Pour retirer les cases, "
+                  "sélectionnez-les et appuyez sur <kbd>Suppr</kbd>. Google précise que les cases peuvent être "
+                  "utilisées avec les graphiques, les filtres, les tableaux croisés dynamiques et les formules : "
+                  "=NB.SI(B2:B6;VRAI) y compte les cases cochées de la même façon.</p>",
+        "pieges": [
+            "La commande n'existe pas dans toutes les versions d'Excel. Si un collègue ouvre le fichier avec une version plus ancienne, il risque de voir VRAI et FAUX à la place des cases : prévenez-le ou vérifiez avant de partager.",
+            "Ne confondez pas avec l'ancienne case à cocher de l'onglet Développeur (contrôle de formulaire) : celle-là flotte au-dessus de la feuille et doit être liée à une cellule à la main.",
+            "Insérer des cases dans des cellules qui contiennent déjà du texte ou des nombres peut donner un résultat inattendu. Partez de préférence de cellules vides.",
+            "Appuyer une fois sur Suppr ne retire pas des cases cochées : elles sont d'abord décochées. Appuyez une seconde fois pour les supprimer.",
+            "Un clic sur la case la coche aussitôt. Pour seulement sélectionner la cellule, cliquez à côté de la case ou déplacez-vous avec les flèches du clavier.",
+        ],
+    },
+    {
+        "slug": "serie-jour-ouvre",
+        "titre": "Calculer une date d'échéance en jours ouvrés dans Excel : la fonction SERIE.JOUR.OUVRE",
+        "court": "Trouver une date d'échéance en jours ouvrés",
+        "description": "=SERIE.JOUR.OUVRE(A2;10) donne la date qui tombe 10 jours ouvrés après celle de A2, en sautant "
+                       "les samedis et dimanches. Ajoutez une plage de jours fériés en troisième argument. Syntaxe, "
+                       "exemples, SERIE.JOUR.OUVRE.INTL, Google Sheets et pièges.",
+        "bref": "Avec la date de départ en A2, tapez =SERIE.JOUR.OUVRE(A2;10) : Excel renvoie la date située 10 jours "
+                "ouvrés plus tard, sans compter les samedis ni les dimanches. À partir du mardi 15/12/2026, on obtient "
+                "le mardi 29/12/2026. Pour sauter aussi les jours fériés, listez-les dans une plage et ajoutez-la : "
+                "=SERIE.JOUR.OUVRE(A2;10;E2:E12) donne le 30/12/2026 si le 25 décembre figure dans la liste.",
+        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2026-12-15",
+        "etapes": [
+            "Saisissez la date de départ en A2, par exemple 15/12/2026.",
+            "Dans une cellule vide, tapez =SERIE.JOUR.OUVRE(A2;10) puis validez avec <kbd>Entrée</kbd>.",
+            "Si la cellule affiche un nombre comme 46385 au lieu d'une date, appliquez-lui le format Date courte (onglet Accueil, ou <kbd>Ctrl</kbd> + <kbd>1</kbd>) : elle affiche 29/12/2026.",
+            "Pour tenir compte des jours fériés, saisissez-les dans une colonne à part, un par cellule, par exemple 25/12/2026 en E2 et 01/01/2027 en E3.",
+            "Ajoutez cette plage en troisième argument : =SERIE.JOUR.OUVRE(A2;10;E2:E12). Le résultat passe au 30/12/2026.",
+        ],
+        "formules": [
+            ("=SERIE.JOUR.OUVRE(A2;10)", "La date qui tombe 10 jours ouvrés (du lundi au vendredi) après celle de A2."),
+            ("=SERIE.JOUR.OUVRE(A2;10;E2:E12)", "Le même calcul, en sautant aussi les jours fériés listés en E2:E12."),
+            ("=SERIE.JOUR.OUVRE(A2;B2;$E$2:$E$12)", "Délai écrit en B2, formule prête à être recopiée vers le bas : la plage des jours fériés ne bouge pas."),
+            ("=SERIE.JOUR.OUVRE(A2;-5)", "Un nombre négatif remonte le temps : la date située 5 jours ouvrés avant A2."),
+            ("=SERIE.JOUR.OUVRE(AUJOURDHUI();30)", "L'échéance à 30 jours ouvrés à partir d'aujourd'hui."),
+            ("=SERIE.JOUR.OUVRE.INTL(A2;10;11)", "Seul le dimanche est chômé : 10 jours du lundi au samedi après A2."),
+        ],
+        "texte": "<p>« Livraison sous 10 jours ouvrés », « réponse sous 5 jours ouvrés » : pour transformer un délai de "
+                 "ce genre en date précise, ajouter 10 à la date de départ ne suffit pas, puisque les week-ends "
+                 "comptent alors pour des jours travaillés. SERIE.JOUR.OUVRE fait le calcul en les sautant.</p>"
+                 "<p><strong>La syntaxe.</strong> D'après Microsoft : "
+                 "SERIE.JOUR.OUVRE(date_début;jours;[jours_fériés]). La date de départ et le nombre de jours sont "
+                 "obligatoires. Un nombre positif donne une date future, un nombre négatif une date passée. Le "
+                 "troisième argument, facultatif, est une plage de cellules (ou une liste) contenant les dates à "
+                 "exclure du calendrier de travail.</p>"
+                 "<p><strong>La date de départ n'est pas comptée.</strong> Le décompte commence le jour ouvré "
+                 "suivant : =SERIE.JOUR.OUVRE(A2;1) avec le mardi 15/12/2026 en A2 renvoie le mercredi 16, et avec "
+                 "le vendredi 18/12/2026, le lundi 21. C'est l'inverse de "
+                 "<a href=\"/astuces/nb-jours-ouvres/\">NB.JOURS.OUVRES</a>, qui compte les deux bornes.</p>"
+                 "<p><strong>Un nombre au lieu d'une date ?</strong> Excel enregistre les dates sous forme de "
+                 "numéros : la fonction renvoie ce numéro, et c'est le format de la cellule qui l'affiche comme une "
+                 "date. Si vous voyez 46385, appliquez un format de date depuis l'onglet Accueil ou avec "
+                 "<a href=\"/astuces/format-de-cellule-ctrl-1/\">Ctrl + 1</a>.</p>"
+                 "<p><strong>L'exemple de Microsoft.</strong> Avec le 01/10/2008 comme date de départ et 151 jours "
+                 "ouvrés, =SERIE.JOUR.OUVRE(A2;A3) renvoie le 30/04/2009. En excluant trois jours fériés listés en "
+                 "A4:A6, =SERIE.JOUR.OUVRE(A2;A3;A4:A6) renvoie le 05/05/2009.</p>"
+                 "<p><strong>Les jours fériés ne sont pas connus d'Excel.</strong> Aucun calendrier n'est intégré : "
+                 "c'est à vous de saisir la liste des dates à exclure (jours fériés, fermeture annuelle, ponts) et "
+                 "de la tenir à jour chaque année. Pensez à y mettre les jours fériés de l'année suivante quand le "
+                 "délai enjambe le 1er janvier.</p>"
+                 "<p><strong>Le samedi travaillé, ou un autre week-end.</strong> SERIE.JOUR.OUVRE considère toujours "
+                 "le samedi et le dimanche comme chômés. Sa variante "
+                 "SERIE.JOUR.OUVRE.INTL(date_départ;nb_jours;[week-end];[jours_fériés]) permet de choisir : le "
+                 "numéro 1 (ou rien) correspond à samedi et dimanche, 2 à dimanche et lundi, et ainsi de suite "
+                 "jusqu'à 7 pour vendredi et samedi ; les numéros 11 à 17 désignent un seul jour chômé, de 11 pour "
+                 "le dimanche à 17 pour le samedi. Avec =SERIE.JOUR.OUVRE.INTL(A2;10;11), dix jours du lundi au "
+                 "samedi après le 15/12/2026 mènent au samedi 26/12/2026. Comme pour NB.JOURS.OUVRES.INTL, le "
+                 "week-end peut aussi s'écrire en sept caractères entre guillemets, du lundi au dimanche : 1 pour "
+                 "un jour chômé, 0 pour un jour travaillé.</p>"
+                 "<p><strong>Et pour un délai en mois ?</strong> Pour une échéance « à un mois » ou « fin de mois », "
+                 "voyez <a href=\"/astuces/fin-mois-mois-decaler/\">FIN.MOIS et MOIS.DECALER</a>.</p>",
+        "sheets": "<p>Google Sheets propose la même fonction, avec les mêmes arguments : la date de départ, le nombre "
+                  "de jours ouvrés, puis, si besoin, la plage des jours fériés. Dans une feuille réglée en français, "
+                  "elle s'écrit SERIE.JOUR.OUVRE comme dans Excel ; l'aide de Google la présente sous son nom "
+                  "anglais, WORKDAY, que Sheets accepte aussi. La variante SERIE.JOUR.OUVRE.INTL (WORKDAY.INTL) "
+                  "permet de choisir les jours de week-end. Google rappelle qu'une date tapée directement dans la "
+                  "formule, comme 10/10/2000, est lue comme une division : passez par une cellule ou par la "
+                  "fonction DATE.</p>",
+        "pieges": [
+            "Le résultat s'affiche parfois comme un nombre (46385) : ce n'est pas une erreur, appliquez un format de date à la cellule.",
+            "La date de départ ne compte pas : 1 jour ouvré après un vendredi donne le lundi suivant, pas le vendredi lui-même.",
+            "Excel ne connaît aucun jour férié. Sans troisième argument, le 25 décembre ou le 1er mai sont traités comme des jours travaillés s'ils tombent en semaine.",
+            "D'après Microsoft, une date qui n'est pas valide (saisie comme du texte, par exemple) provoque l'erreur #VALEUR!, et un nombre de jours à virgule est tronqué à sa partie entière.",
+            "En recopiant la formule vers le bas, la plage des jours fériés se décale. Fixez-la avec des signes $ : $E$2:$E$12.",
+            "Les jours « ouvrables » des textes juridiques incluent en général le samedi : utilisez alors SERIE.JOUR.OUVRE.INTL avec le numéro 11, et vérifiez la règle qui s'applique à votre cas.",
+        ],
+    },
+    {
         "slug": "reperer-les-doublons",
         "titre": "Repérer les doublons en couleur dans Excel avec la mise en forme conditionnelle",
         "court": "Repérer les doublons en couleur",
@@ -168,7 +311,7 @@ ASTUCES = [
                  "mercredi.</p>"
                  "<p><strong>À ne pas confondre.</strong> NB.JOURS.OUVRES compte des jours entre deux dates. Pour "
                  "faire l'inverse, c'est-à-dire trouver la date qui tombe un certain nombre de jours ouvrés après "
-                 "une date de départ, la fonction s'appelle SERIE.JOUR.OUVRE. Pour une échéance en mois, voyez "
+                 "une date de départ, la fonction s'appelle <a href=\"/astuces/serie-jour-ouvre/\">SERIE.JOUR.OUVRE</a>. Pour une échéance en mois, voyez "
                  "<a href=\"/astuces/fin-mois-mois-decaler/\">FIN.MOIS et MOIS.DECALER</a>.</p>",
         "sheets": "<p>Google Sheets en français propose la même fonction, avec la même écriture : "
                   "NB.JOURS.OUVRES(date_début; date_fin; [jours_fériés]), ainsi que NB.JOURS.OUVRES.INTL pour "
