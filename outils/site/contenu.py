@@ -39,6 +39,155 @@ PACK_MODELES = [
 
 ASTUCES = [
     {
+        "slug": "graphique-sparkline",
+        "titre": "Mini-graphique dans une cellule Excel : les graphiques sparkline",
+        "court": "Un mini-graphique dans une cellule",
+        "description": "Cliquez dans une cellule vide au bout de la ligne puis, dans l'onglet Insertion, choisissez "
+                       "Courbe parmi les graphiques sparkline et indiquez la plage des nombres : une petite courbe "
+                       "se dessine dans la cellule. Étapes, réglages, fonction SPARKLINE de Google Sheets et pièges.",
+        "bref": "Cliquez dans une cellule vide au bout de votre ligne de nombres puis, dans l'onglet Insertion, "
+                "choisissez Courbe parmi les graphiques sparkline. Indiquez la plage de données, par exemple B2:E2, et "
+                "validez par OK : une petite courbe apparaît dans la cellule. Tirez ensuite la poignée de recopie vers "
+                "le bas pour obtenir une courbe par ligne. Dans Google Sheets, tapez =SPARKLINE(B2:E2).",
+        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2026-12-16",
+        "video": "graphique-sparkline", "etapes_excel": True,
+        "etapes": [
+            "Cliquez dans une cellule vide au bout de la ligne de nombres, par exemple F2 si vos ventes mensuelles sont en B2:E2.",
+            "Dans l'onglet Insertion, repérez les graphiques sparkline et cliquez sur Courbe.",
+            "Dans la boîte de dialogue Créer des graphiques sparkline, indiquez la plage de données : tapez B2:E2 ou sélectionnez ces cellules à la souris.",
+            "Cliquez sur OK : une petite courbe se dessine dans la cellule F2.",
+            "Faites glisser la poignée de recopie de F2 (le petit carré en bas à droite de la cellule) vers le bas : chaque ligne reçoit sa propre courbe.",
+        ],
+        "formules": [
+            ("=SPARKLINE(B2:E2)", "Google Sheets uniquement : une courbe des valeurs de B2 à E2, dessinée dans la cellule."),
+        ],
+        "texte": "<p>Un tableau de ventes mois par mois dit tout, mais il faut lire chaque nombre pour savoir si un "
+                 "produit monte ou descend. Un graphique sparkline résume la ligne en un trait : c'est un graphique "
+                 "miniature qui tient dans une seule cellule, juste à côté des nombres qu'il représente.</p>"
+                 "<p><strong>Trois types.</strong> D'après l'aide de Microsoft, Excel en propose trois : Courbe, "
+                 "Histogramme et Positif/Négatif. La courbe montre une évolution, l'histogramme compare les valeurs "
+                 "entre elles avec de petites barres verticales, et Positif/Négatif indique seulement si chaque "
+                 "valeur est au-dessus ou au-dessous de zéro, ce qui convient bien à un résultat mensuel ou à un "
+                 "écart par rapport au budget. Selon la version d'Excel, le premier bouton peut s'appeler Courbe ou "
+                 "Courbes.</p>"
+                 "<p><strong>Un sparkline par ligne.</strong> Une fois le premier créé, la "
+                 "<a href=\"/astuces/recopier-formule-double-clic/\">poignée de recopie</a> le reproduit sur les "
+                 "lignes suivantes, chacun lisant les nombres de sa propre ligne. Autre possibilité : sélectionner "
+                 "dès le départ toutes les cellules de destination (F2:F5) et indiquer toute la plage de données "
+                 "(B2:E5) dans la boîte de dialogue.</p>"
+                 "<p><strong>Le mettre en forme.</strong> Quand une cellule à sparkline est sélectionnée, un onglet "
+                 "Sparkline apparaît dans le ruban. On y change le type, le style et la couleur, et l'on peut y "
+                 "faire ressortir certains points, par exemple le plus haut et le plus bas. Pour une courbe plus "
+                 "lisible, élargissez la colonne ou augmentez la hauteur de la ligne : le dessin s'adapte à la "
+                 "taille de la cellule.</p>"
+                 "<p><strong>Le sparkline n'est pas le contenu de la cellule.</strong> Il est dessiné en fond : la "
+                 "barre de formule reste vide, et rien n'empêche de taper un texte ou un nombre dans la même "
+                 "cellule. C'est aussi pour cela que la touche <kbd>Suppr</kbd> ne l'enlève pas : pour le retirer, "
+                 "passez par l'onglet Sparkline, bouton Effacer.</p>"
+                 "<p><strong>Les cellules vides.</strong> S'il manque une valeur dans la ligne, la courbe est "
+                 "interrompue. Sous l'onglet Sparkline, Modifier les données puis Cellules masquées et vides permet "
+                 "de choisir : laisser un espace, compter la cellule vide comme un zéro ou relier les points voisins "
+                 "par un trait.</p>"
+                 "<p><strong>Quelles versions ?</strong> La page d'aide de Microsoft concerne Excel pour Microsoft "
+                 "365, Excel 2024, 2021, 2019 et 2016. Pour un vrai graphique, avec axes et légende, voyez "
+                 "<a href=\"/astuces/graphique-en-une-touche-alt-f1/\">Créer un graphique en une touche</a> ; pour "
+                 "une simple barre proportionnelle dans la cellule même du nombre, voyez les "
+                 "<a href=\"/astuces/barres-de-donnees/\">barres de données</a>.</p>",
+        "sheets": "<p>Google Sheets n'a pas de bouton pour cela, mais une fonction : tapez =SPARKLINE(B2:E2) dans la "
+                  "cellule F2 et recopiez la formule vers le bas. Sans autre précision, la fonction trace une courbe. "
+                  "D'après l'aide de Google, un second argument facultatif, écrit entre accolades, règle les options : "
+                  "le type de graphique (« charttype ») peut valoir \"line\" pour une courbe, \"column\" pour un "
+                  "histogramme, \"bar\" pour une barre horizontale ou \"winloss\" pour un positif/négatif, et "
+                  "« color » fixe la couleur. Les exemples de Google, écrits pour les États-Unis, séparent le nom et la "
+                  "valeur d'une option par une virgule ; dans une feuille réglée sur la France, cette virgule se "
+                  "remplace en principe par une barre oblique inverse, ce qui donne par exemple "
+                  "=SPARKLINE(B2:E2;{\"charttype\"\\\"column\"}). Si la formule est refusée, vérifiez ce séparateur "
+                  "en premier.</p>",
+        "pieges": [
+            "Chaque sparkline a par défaut sa propre échelle : une courbe qui grimpe de 100 à 110 peut sembler aussi spectaculaire qu'une autre qui passe de 100 à 1 000. Il montre l'allure, pas l'ampleur ; les options d'axe de l'onglet Sparkline permettent de régler l'échelle.",
+            "La touche Suppr ne supprime pas un sparkline. Utilisez le bouton Effacer de l'onglet Sparkline.",
+            "Dans une cellule étroite et basse, la courbe est presque plate et illisible. Élargissez la colonne ou augmentez la hauteur de la ligne.",
+            "Une cellule vide dans les données coupe la courbe en deux. Réglez l'affichage dans Cellules masquées et vides, ou complétez la valeur manquante.",
+            "Le sparkline lit les nombres dans l'ordre des cellules, de gauche à droite. Si vos mois ne sont pas rangés dans l'ordre, la tendance affichée n'a pas de sens.",
+        ],
+    },
+    {
+        "slug": "max-min-grande-valeur-petite-valeur",
+        "titre": "Trouver la plus grande et la plus petite valeur dans Excel : MAX, MIN, GRANDE.VALEUR et PETITE.VALEUR",
+        "court": "Trouver la plus grande et la plus petite valeur",
+        "description": "=MAX(A2:A6) donne la plus grande valeur d'une plage et =MIN(A2:A6) la plus petite. Pour la "
+                       "deuxième ou la troisième, utilisez =GRANDE.VALEUR(A2:A6;2) ou =PETITE.VALEUR(A2:A6;2). "
+                       "Syntaxe, exemples, Google Sheets et pièges.",
+        "bref": "Tapez =MAX(A2:A6) pour obtenir la plus grande valeur de la plage, et =MIN(A2:A6) pour la plus petite. "
+                "Pour la deuxième plus grande, utilisez =GRANDE.VALEUR(A2:A6;2) ; pour la deuxième plus petite, "
+                "=PETITE.VALEUR(A2:A6;2). Avec les nombres 10, 7, 9, 27 et 2, ces quatre formules renvoient 27, 2, 10 "
+                "et 7.",
+        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2026-12-16",
+        "etapes": [
+            "Saisissez vos nombres dans une colonne, par exemple 10, 7, 9, 27 et 2 de A2 à A6.",
+            "Dans une cellule vide, tapez =MAX(A2:A6) puis validez avec <kbd>Entrée</kbd> : Excel affiche 27.",
+            "Dans une autre cellule, tapez =MIN(A2:A6) : Excel affiche 2.",
+            "Pour la deuxième plus grande valeur, tapez =GRANDE.VALEUR(A2:A6;2) : Excel affiche 10.",
+            "Pour la deuxième plus petite, tapez =PETITE.VALEUR(A2:A6;2) : Excel affiche 7.",
+        ],
+        "formules": [
+            ("=MAX(A2:A6)", "La plus grande valeur de la plage A2:A6."),
+            ("=MIN(A2:A6)", "La plus petite valeur de la plage."),
+            ("=GRANDE.VALEUR(A2:A6;2)", "La deuxième plus grande valeur. Remplacez 2 par 3 pour la troisième, et ainsi de suite."),
+            ("=PETITE.VALEUR(A2:A6;2)", "La deuxième plus petite valeur."),
+            ("=MAX(A2:A6)-MIN(A2:A6)", "L'écart entre la plus grande et la plus petite valeur."),
+            ("=MAX(A2:A6;30)", "La plus grande valeur entre celles de la plage et le nombre 30 : pratique pour imposer un minimum."),
+            ("=GRANDE.VALEUR(A2:A6;1)+GRANDE.VALEUR(A2:A6;2)+GRANDE.VALEUR(A2:A6;3)", "Le total des trois meilleures valeurs."),
+        ],
+        "texte": "<p>Quelle est la meilleure vente du mois ? La note la plus basse ? Le deuxième meilleur temps ? "
+                 "Quatre fonctions répondent à ces questions sans trier le tableau, et leur résultat se met à jour "
+                 "dès qu'un nombre change.</p>"
+                 "<p><strong>MAX et MIN.</strong> La syntaxe est MAX(nombre1;[nombre2];...) : on donne une plage, "
+                 "plusieurs plages ou des nombres séparés par des points-virgules. MIN s'écrit de la même façon. "
+                 "L'exemple de Microsoft : avec 10, 7, 9, 27 et 2 en A2:A6, =MAX(A2:A6) renvoie 27, et "
+                 "=MAX(A2:A6;30) renvoie 30, puisque 30 dépasse toutes les valeurs de la plage.</p>"
+                 "<p><strong>Ce qui est ignoré.</strong> D'après Microsoft, dans une plage, MAX ne retient que les "
+                 "nombres : les cellules vides, le texte et les valeurs VRAI ou FAUX sont ignorés. Si la plage ne "
+                 "contient aucun nombre, le résultat est 0. En revanche, une cellule en erreur (#N/A, #DIV/0!) dans "
+                 "la plage fait échouer la formule : corrigez-la, ou voyez "
+                 "<a href=\"/astuces/sierreur/\">SIERREUR</a>.</p>"
+                 "<p><strong>GRANDE.VALEUR et PETITE.VALEUR.</strong> La syntaxe est GRANDE.VALEUR(matrice;k) : la "
+                 "plage, puis le rang voulu en partant de la plus grande valeur. Avec k égal à 1, on retrouve le "
+                 "maximum ; avec 2, la deuxième plus grande valeur. PETITE.VALEUR fait la même chose en partant de "
+                 "la plus petite. Si k vaut zéro, est négatif ou dépasse le nombre de valeurs, Excel renvoie "
+                 "l'erreur #NOMBRE!.</p>"
+                 "<p><strong>Les ex æquo comptent chacun pour un rang.</strong> L'exemple de Microsoft le montre : "
+                 "parmi les valeurs 3, 5, 3, 5, 4, 4, 2, 4, 6 et 7, la troisième plus grande est 5, car le 7 et le "
+                 "6 occupent les deux premiers rangs et l'un des deux 5 le troisième. La quatrième plus grande est "
+                 "donc encore 5.</p>"
+                 "<p><strong>Et avec des dates ?</strong> Excel enregistre les dates sous forme de numéros : "
+                 "=MAX(A2:A6) sur une colonne de dates renvoie donc la plus récente, et =MIN la plus ancienne. Si "
+                 "le résultat s'affiche comme un nombre, appliquez un format de date avec "
+                 "<a href=\"/astuces/format-de-cellule-ctrl-1/\">Ctrl + 1</a>.</p>"
+                 "<p><strong>Plafonner ou garantir un minimum.</strong> MAX et MIN acceptent aussi des nombres "
+                 "isolés : =MAX(B2;0) remplace un résultat négatif par 0, et =MIN(B2;100) empêche de dépasser "
+                 "100.</p>"
+                 "<p><strong>Le maximum selon un critère.</strong> Les versions récentes d'Excel proposent "
+                 "MAX.SI.ENS et MIN.SI.ENS, qui fonctionnent comme "
+                 "<a href=\"/astuces/somme-si-ens/\">SOMME.SI.ENS</a> : =MAX.SI.ENS(C2:C20;A2:A20;\"Lyon\") donne la "
+                 "plus grande valeur de la colonne C parmi les lignes où la colonne A contient Lyon.</p>"
+                 "<p><strong>Retrouver à qui appartient le maximum.</strong> MAX donne la valeur, pas le nom en "
+                 "face. Combinez-la avec <a href=\"/astuces/index-equiv/\">INDEX et EQUIV</a> : "
+                 "=INDEX(A2:A6;EQUIV(MAX(B2:B6);B2:B6;0)) renvoie le nom de la colonne A situé sur la ligne du "
+                 "plus grand nombre de la colonne B.</p>",
+        "sheets": "<p>Google Sheets propose les quatre fonctions sous les mêmes noms : MAX, MIN, GRANDE.VALEUR et "
+                  "PETITE.VALEUR, avec le point-virgule comme séparateur dans une feuille réglée sur la France. "
+                  "L'aide de Google précise que MAX ignore les cellules qui ne contiennent pas de nombre, et qu'un "
+                  "texte tapé directement dans la formule provoque une erreur.</p>",
+        "pieges": [
+            "Un nombre stocké comme du texte (aligné à gauche, parfois signalé par un petit triangle vert) est ignoré par MAX et MIN : le résultat paraît faux alors que la formule est juste. Convertissez d'abord ces cellules en nombres.",
+            "Si la plage ne contient aucun nombre, MAX et MIN renvoient 0, et non une erreur : un 0 inattendu doit faire vérifier la plage.",
+            "Une seule cellule en erreur dans la plage fait échouer MAX, MIN, GRANDE.VALEUR et PETITE.VALEUR.",
+            "GRANDE.VALEUR et PETITE.VALEUR renvoient #NOMBRE! si le rang demandé dépasse le nombre de valeurs : demander la 6e plus grande valeur d'une liste de 5 nombres n'a pas de réponse.",
+            "Les ex æquo ne sont pas regroupés : avec deux fois 27 en tête, la « deuxième plus grande valeur » est encore 27.",
+        ],
+    },
+    {
         "slug": "cases-a-cocher",
         "titre": "Insérer des cases à cocher dans les cellules Excel (et les compter)",
         "court": "Des cases à cocher dans les cellules",

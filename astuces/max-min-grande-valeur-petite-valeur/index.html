@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trouver la plus grande et la plus petite valeur dans Excel : MAX, MIN, GRANDE.VALEUR et PETITE.VALEUR | Tableur Malin</title>
+<meta name="description" content="=MAX(A2:A6) donne la plus grande valeur d&#x27;une plage et =MIN(A2:A6) la plus petite. Pour la deuxième ou la troisième, utilisez =GRANDE.VALEUR(A2:A6;2) ou =PETITE.VALEUR(A2:A6;2). Syntaxe, exemples, Google Sheets et pièges.">
+<link rel="canonical" href="https://tableurmalin.fr/astuces/max-min-grande-valeur-petite-valeur/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Tableur Malin">
+<meta property="og:title" content="Trouver la plus grande et la plus petite valeur dans Excel : MAX, MIN, GRANDE.VALEUR et PETITE.VALEUR | Tableur Malin">
+<meta property="og:description" content="=MAX(A2:A6) donne la plus grande valeur d&#x27;une plage et =MIN(A2:A6) la plus petite. Pour la deuxième ou la troisième, utilisez =GRANDE.VALEUR(A2:A6;2) ou =PETITE.VALEUR(A2:A6;2). Syntaxe, exemples, Google Sheets et pièges.">
+<meta property="og:url" content="https://tableurmalin.fr/astuces/max-min-grande-valeur-petite-valeur/">
+<meta property="og:locale" content="fr_FR">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Trouver la plus grande et la plus petite valeur dans Excel : MAX, MIN, GRANDE.VALEUR et PETITE.VALEUR", "description": "=MAX(A2:A6) donne la plus grande valeur d'une plage et =MIN(A2:A6) la plus petite. Pour la deuxième ou la troisième, utilisez =GRANDE.VALEUR(A2:A6;2) ou =PETITE.VALEUR(A2:A6;2). Syntaxe, exemples, Google Sheets et pièges.", "inLanguage": "fr", "datePublished": "2026-12-16", "dateModified": "2026-12-16", "mainEntityOfPage": "https://tableurmalin.fr/astuces/max-min-grande-valeur-petite-valeur/", "author": {"@type": "Organization", "name": "Tableur Malin", "url": "https://tableurmalin.fr/"}, "publisher": {"@type": "Organization", "name": "Tableur Malin"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "Trouver la plus grande et la plus petite valeur dans Excel : MAX, MIN, GRANDE.VALEUR et PETITE.VALEUR", "inLanguage": "fr", "step": [{"@type": "HowToStep", "position": 1, "text": "Saisissez vos nombres dans une colonne, par exemple 10, 7, 9, 27 et 2 de A2 à A6."}, {"@type": "HowToStep", "position": 2, "text": "Dans une cellule vide, tapez =MAX(A2:A6) puis validez avec Entrée : Excel affiche 27."}, {"@type": "HowToStep", "position": 3, "text": "Dans une autre cellule, tapez =MIN(A2:A6) : Excel affiche 2."}, {"@type": "HowToStep", "position": 4, "text": "Pour la deuxième plus grande valeur, tapez =GRANDE.VALEUR(A2:A6;2) : Excel affiche 10."}, {"@type": "HowToStep", "position": 5, "text": "Pour la deuxième plus petite, tapez =PETITE.VALEUR(A2:A6;2) : Excel affiche 7."}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://tableurmalin.fr/"}, {"@type": "ListItem", "position": 2, "name": "Astuces", "item": "https://tableurmalin.fr/astuces/"}, {"@type": "ListItem", "position": 3, "name": "Trouver la plus grande et la plus petite valeur", "item": "https://tableurmalin.fr/astuces/max-min-grande-valeur-petite-valeur/"}]}</script>
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="barre">
+  <a class="marque" href="../../index.html"><span class="marque-cellule" aria-hidden="true"></span>Tableur Malin</a>
+  <nav aria-label="Navigation principale">
+    <a href="../../astuces/index.html">Astuces</a>
+    <a href="../../pack-modeles/index.html">Pack de modèles</a>
+  </nav>
+</header>
+<main id="contenu">
+<nav class="fil" aria-label="Fil d'Ariane"><a href="../../index.html">Accueil</a> / <a href="../index.html">Astuces</a></nav>
+<article class="fiche">
+<h1>Trouver la plus grande et la plus petite valeur dans Excel : MAX, MIN, GRANDE.VALEUR et PETITE.VALEUR</h1>
+<p class="fiche-meta">Fonctionne dans Excel, Google Sheets. Niveau débutant.</p>
+<p class="bref">Tapez =MAX(A2:A6) pour obtenir la plus grande valeur de la plage, et =MIN(A2:A6) pour la plus petite. Pour la deuxième plus grande, utilisez =GRANDE.VALEUR(A2:A6;2) ; pour la deuxième plus petite, =PETITE.VALEUR(A2:A6;2). Avec les nombres 10, 7, 9, 27 et 2, ces quatre formules renvoient 27, 2, 10 et 7.</p>
+<h2>Les étapes</h2><ol class="etapes"><li>Saisissez vos nombres dans une colonne, par exemple 10, 7, 9, 27 et 2 de A2 à A6.</li><li>Dans une cellule vide, tapez =MAX(A2:A6) puis validez avec <kbd>Entrée</kbd> : Excel affiche 27.</li><li>Dans une autre cellule, tapez =MIN(A2:A6) : Excel affiche 2.</li><li>Pour la deuxième plus grande valeur, tapez =GRANDE.VALEUR(A2:A6;2) : Excel affiche 10.</li><li>Pour la deuxième plus petite, tapez =PETITE.VALEUR(A2:A6;2) : Excel affiche 7.</li></ol>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=MAX(A2:A6)</code><button type="button" class="copier" data-copie="=MAX(A2:A6)">Copier</button></div><figcaption>La plus grande valeur de la plage A2:A6.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=MIN(A2:A6)</code><button type="button" class="copier" data-copie="=MIN(A2:A6)">Copier</button></div><figcaption>La plus petite valeur de la plage.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=GRANDE.VALEUR(A2:A6;2)</code><button type="button" class="copier" data-copie="=GRANDE.VALEUR(A2:A6;2)">Copier</button></div><figcaption>La deuxième plus grande valeur. Remplacez 2 par 3 pour la troisième, et ainsi de suite.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=PETITE.VALEUR(A2:A6;2)</code><button type="button" class="copier" data-copie="=PETITE.VALEUR(A2:A6;2)">Copier</button></div><figcaption>La deuxième plus petite valeur.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=MAX(A2:A6)-MIN(A2:A6)</code><button type="button" class="copier" data-copie="=MAX(A2:A6)-MIN(A2:A6)">Copier</button></div><figcaption>L&#x27;écart entre la plus grande et la plus petite valeur.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=MAX(A2:A6;30)</code><button type="button" class="copier" data-copie="=MAX(A2:A6;30)">Copier</button></div><figcaption>La plus grande valeur entre celles de la plage et le nombre 30 : pratique pour imposer un minimum.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=GRANDE.VALEUR(A2:A6;1)+GRANDE.VALEUR(A2:A6;2)+GRANDE.VALEUR(A2:A6;3)</code><button type="button" class="copier" data-copie="=GRANDE.VALEUR(A2:A6;1)+GRANDE.VALEUR(A2:A6;2)+GRANDE.VALEUR(A2:A6;3)">Copier</button></div><figcaption>Le total des trois meilleures valeurs.</figcaption></figure>
+<h2>À savoir</h2><p>Quelle est la meilleure vente du mois ? La note la plus basse ? Le deuxième meilleur temps ? Quatre fonctions répondent à ces questions sans trier le tableau, et leur résultat se met à jour dès qu'un nombre change.</p><p><strong>MAX et MIN.</strong> La syntaxe est MAX(nombre1;[nombre2];...) : on donne une plage, plusieurs plages ou des nombres séparés par des points-virgules. MIN s'écrit de la même façon. L'exemple de Microsoft : avec 10, 7, 9, 27 et 2 en A2:A6, =MAX(A2:A6) renvoie 27, et =MAX(A2:A6;30) renvoie 30, puisque 30 dépasse toutes les valeurs de la plage.</p><p><strong>Ce qui est ignoré.</strong> D'après Microsoft, dans une plage, MAX ne retient que les nombres : les cellules vides, le texte et les valeurs VRAI ou FAUX sont ignorés. Si la plage ne contient aucun nombre, le résultat est 0. En revanche, une cellule en erreur (#N/A, #DIV/0!) dans la plage fait échouer la formule : corrigez-la, ou voyez <a href="/astuces/sierreur/">SIERREUR</a>.</p><p><strong>GRANDE.VALEUR et PETITE.VALEUR.</strong> La syntaxe est GRANDE.VALEUR(matrice;k) : la plage, puis le rang voulu en partant de la plus grande valeur. Avec k égal à 1, on retrouve le maximum ; avec 2, la deuxième plus grande valeur. PETITE.VALEUR fait la même chose en partant de la plus petite. Si k vaut zéro, est négatif ou dépasse le nombre de valeurs, Excel renvoie l'erreur #NOMBRE!.</p><p><strong>Les ex æquo comptent chacun pour un rang.</strong> L'exemple de Microsoft le montre : parmi les valeurs 3, 5, 3, 5, 4, 4, 2, 4, 6 et 7, la troisième plus grande est 5, car le 7 et le 6 occupent les deux premiers rangs et l'un des deux 5 le troisième. La quatrième plus grande est donc encore 5.</p><p><strong>Et avec des dates ?</strong> Excel enregistre les dates sous forme de numéros : =MAX(A2:A6) sur une colonne de dates renvoie donc la plus récente, et =MIN la plus ancienne. Si le résultat s'affiche comme un nombre, appliquez un format de date avec <a href="/astuces/format-de-cellule-ctrl-1/">Ctrl + 1</a>.</p><p><strong>Plafonner ou garantir un minimum.</strong> MAX et MIN acceptent aussi des nombres isolés : =MAX(B2;0) remplace un résultat négatif par 0, et =MIN(B2;100) empêche de dépasser 100.</p><p><strong>Le maximum selon un critère.</strong> Les versions récentes d'Excel proposent MAX.SI.ENS et MIN.SI.ENS, qui fonctionnent comme <a href="/astuces/somme-si-ens/">SOMME.SI.ENS</a> : =MAX.SI.ENS(C2:C20;A2:A20;"Lyon") donne la plus grande valeur de la colonne C parmi les lignes où la colonne A contient Lyon.</p><p><strong>Retrouver à qui appartient le maximum.</strong> MAX donne la valeur, pas le nom en face. Combinez-la avec <a href="/astuces/index-equiv/">INDEX et EQUIV</a> : =INDEX(A2:A6;EQUIV(MAX(B2:B6);B2:B6;0)) renvoie le nom de la colonne A situé sur la ligne du plus grand nombre de la colonne B.</p>
+<h2>Dans Google Sheets</h2><p>Google Sheets propose les quatre fonctions sous les mêmes noms : MAX, MIN, GRANDE.VALEUR et PETITE.VALEUR, avec le point-virgule comme séparateur dans une feuille réglée sur la France. L'aide de Google précise que MAX ignore les cellules qui ne contiennent pas de nombre, et qu'un texte tapé directement dans la formule provoque une erreur.</p>
+<h2>Les pièges à éviter</h2><ul><li>Un nombre stocké comme du texte (aligné à gauche, parfois signalé par un petit triangle vert) est ignoré par MAX et MIN : le résultat paraît faux alors que la formule est juste. Convertissez d&#x27;abord ces cellules en nombres.</li><li>Si la plage ne contient aucun nombre, MAX et MIN renvoient 0, et non une erreur : un 0 inattendu doit faire vérifier la plage.</li><li>Une seule cellule en erreur dans la plage fait échouer MAX, MIN, GRANDE.VALEUR et PETITE.VALEUR.</li><li>GRANDE.VALEUR et PETITE.VALEUR renvoient #NOMBRE! si le rang demandé dépasse le nombre de valeurs : demander la 6e plus grande valeur d&#x27;une liste de 5 nombres n&#x27;a pas de réponse.</li><li>Les ex æquo ne sont pas regroupés : avec deux fois 27 en tête, la « deuxième plus grande valeur » est encore 27.</li></ul>
+</article>
+<section><h2>D'autres astuces</h2><ol class="feuille" start="1">
+<li><span class="num" aria-hidden="true">1</span><a class="lien-astuce" href="../../astuces/graphique-sparkline/index.html">Mini-graphique dans une cellule Excel : les graphiques sparkline</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+<li><span class="num" aria-hidden="true">2</span><a class="lien-astuce" href="../../astuces/cases-a-cocher/index.html">Insérer des cases à cocher dans les cellules Excel (et les compter)</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+<li><span class="num" aria-hidden="true">3</span><a class="lien-astuce" href="../../astuces/serie-jour-ouvre/index.html">Calculer une date d&#x27;échéance en jours ouvrés dans Excel : la fonction SERIE.JOUR.OUVRE</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+</ol></section>
+<aside class="bande-pack">
+  <h2>Des tableaux déjà prêts, plutôt que de partir d'une feuille vide</h2>
+  <p>Le pack de modèles réunit vingt tableaux prêts à remplir (budget, factures, planning, stock, prêt, épargne), avec les formules
+  déjà en place. Il fonctionne dans Excel et dans Google Sheets.</p>
+  <a class="bouton" href="../../pack-modeles/index.html">Voir le contenu du pack</a>
+</aside>
+</main>
+<footer class="pied">
+  <p>Tableur Malin publie une astuce Excel ou Google Sheets par jour, en français.</p>
+  <p><a href="../../astuces/index.html">Toutes les astuces</a> <a href="../../pack-modeles/index.html">Pack de modèles</a>
+  <a href="../../mentions-legales/index.html">Mentions légales</a></p>
+  <p class="discret">Site indépendant, sans lien avec Microsoft ni Google. Excel et Google Sheets sont des marques
+  de leurs propriétaires respectifs.</p>
+</footer>
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>
