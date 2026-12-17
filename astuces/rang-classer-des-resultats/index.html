@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Classer des résultats dans Excel avec la fonction RANG (1er, 2e, 3e...) | Tableur Malin</title>
+<meta name="description" content="=RANG(B2;$B$2:$B$6) donne le classement de la valeur de B2 parmi celles de B2:B6 : 1 pour la plus grande. Ajoutez ;1 pour classer de la plus petite à la plus grande. Syntaxe, ex æquo, EQUATION.RANG, MOYENNE.RANG, Google Sheets et pièges.">
+<link rel="canonical" href="https://tableurmalin.fr/astuces/rang-classer-des-resultats/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Tableur Malin">
+<meta property="og:title" content="Classer des résultats dans Excel avec la fonction RANG (1er, 2e, 3e...) | Tableur Malin">
+<meta property="og:description" content="=RANG(B2;$B$2:$B$6) donne le classement de la valeur de B2 parmi celles de B2:B6 : 1 pour la plus grande. Ajoutez ;1 pour classer de la plus petite à la plus grande. Syntaxe, ex æquo, EQUATION.RANG, MOYENNE.RANG, Google Sheets et pièges.">
+<meta property="og:url" content="https://tableurmalin.fr/astuces/rang-classer-des-resultats/">
+<meta property="og:locale" content="fr_FR">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Classer des résultats dans Excel avec la fonction RANG (1er, 2e, 3e...)", "description": "=RANG(B2;$B$2:$B$6) donne le classement de la valeur de B2 parmi celles de B2:B6 : 1 pour la plus grande. Ajoutez ;1 pour classer de la plus petite à la plus grande. Syntaxe, ex æquo, EQUATION.RANG, MOYENNE.RANG, Google Sheets et pièges.", "inLanguage": "fr", "datePublished": "2026-12-17", "dateModified": "2026-12-17", "mainEntityOfPage": "https://tableurmalin.fr/astuces/rang-classer-des-resultats/", "author": {"@type": "Organization", "name": "Tableur Malin", "url": "https://tableurmalin.fr/"}, "publisher": {"@type": "Organization", "name": "Tableur Malin"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "Classer des résultats dans Excel avec la fonction RANG (1er, 2e, 3e...)", "inLanguage": "fr", "step": [{"@type": "HowToStep", "position": 1, "text": "Saisissez les noms en A2:A6 et les résultats en B2:B6, par exemple Léa 12, Hugo 17, Emma 9, Paul 17 et Nina 14."}, {"@type": "HowToStep", "position": 2, "text": "En C2, tapez =RANG(B2;$B$2:$B$6) puis validez avec Entrée : Excel affiche 4, car 12 est la quatrième meilleure note."}, {"@type": "HowToStep", "position": 3, "text": "Recopiez la formule jusqu'en C6 avec la poignée de recopie : Hugo et Paul sont 1ers, Nina 3e, Léa 4e et Emma 5e."}, {"@type": "HowToStep", "position": 4, "text": "Pour classer dans l'autre sens, de la plus petite valeur à la plus grande, ajoutez ;1 à la fin : =RANG(B2;$B$2:$B$6;1)."}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://tableurmalin.fr/"}, {"@type": "ListItem", "position": 2, "name": "Astuces", "item": "https://tableurmalin.fr/astuces/"}, {"@type": "ListItem", "position": 3, "name": "Classer des résultats avec RANG", "item": "https://tableurmalin.fr/astuces/rang-classer-des-resultats/"}]}</script>
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="barre">
+  <a class="marque" href="../../index.html"><span class="marque-cellule" aria-hidden="true"></span>Tableur Malin</a>
+  <nav aria-label="Navigation principale">
+    <a href="../../astuces/index.html">Astuces</a>
+    <a href="../../pack-modeles/index.html">Pack de modèles</a>
+  </nav>
+</header>
+<main id="contenu">
+<nav class="fil" aria-label="Fil d'Ariane"><a href="../../index.html">Accueil</a> / <a href="../index.html">Astuces</a></nav>
+<article class="fiche">
+<h1>Classer des résultats dans Excel avec la fonction RANG (1er, 2e, 3e...)</h1>
+<p class="fiche-meta">Fonctionne dans Excel, Google Sheets. Niveau débutant.</p>
+<p class="bref">Tapez =RANG(B2;$B$2:$B$6) à côté de la première valeur, puis recopiez la formule vers le bas : chaque ligne affiche son classement, 1 pour la plus grande valeur. Pour qu&#x27;au contraire la plus petite valeur soit première (un temps de course, un prix), ajoutez un troisième argument : =RANG(B2;$B$2:$B$6;1). Les signes $ empêchent la plage de se décaler pendant la recopie.</p>
+<h2>Les étapes</h2><ol class="etapes"><li>Saisissez les noms en A2:A6 et les résultats en B2:B6, par exemple Léa 12, Hugo 17, Emma 9, Paul 17 et Nina 14.</li><li>En C2, tapez =RANG(B2;$B$2:$B$6) puis validez avec <kbd>Entrée</kbd> : Excel affiche 4, car 12 est la quatrième meilleure note.</li><li>Recopiez la formule jusqu'en C6 avec la poignée de recopie : Hugo et Paul sont 1ers, Nina 3e, Léa 4e et Emma 5e.</li><li>Pour classer dans l'autre sens, de la plus petite valeur à la plus grande, ajoutez ;1 à la fin : =RANG(B2;$B$2:$B$6;1).</li></ol>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=RANG(B2;$B$2:$B$6)</code><button type="button" class="copier" data-copie="=RANG(B2;$B$2:$B$6)">Copier</button></div><figcaption>Le classement de B2 parmi les valeurs de B2:B6, la plus grande étant première.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=RANG(B2;$B$2:$B$6;1)</code><button type="button" class="copier" data-copie="=RANG(B2;$B$2:$B$6;1)">Copier</button></div><figcaption>Le même classement dans l&#x27;ordre croissant : la plus petite valeur est première.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=EQUATION.RANG(B2;$B$2:$B$6)</code><button type="button" class="copier" data-copie="=EQUATION.RANG(B2;$B$2:$B$6)">Copier</button></div><figcaption>Le nom actuel de la même fonction dans Excel : même résultat que RANG.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=MOYENNE.RANG(B2;$B$2:$B$6)</code><button type="button" class="copier" data-copie="=MOYENNE.RANG(B2;$B$2:$B$6)">Copier</button></div><figcaption>En cas d&#x27;ex æquo, renvoie le rang moyen : deux premiers ex æquo reçoivent chacun 1,5.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=RANG(B2;$B$2:$B$6)+NB.SI($B$2:B2;B2)-1</code><button type="button" class="copier" data-copie="=RANG(B2;$B$2:$B$6)+NB.SI($B$2:B2;B2)-1">Copier</button></div><figcaption>Un classement sans ex æquo : à valeur égale, la ligne placée la plus haut passe devant.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=RANG(B2;$B$2:$B$6)&amp;&quot;e&quot;</code><button type="button" class="copier" data-copie="=RANG(B2;$B$2:$B$6)&amp;&quot;e&quot;">Copier</button></div><figcaption>Affiche 4e au lieu de 4. Le résultat devient un texte.</figcaption></figure>
+<h2>À savoir</h2><p>Un concours, des notes, les ventes d'une équipe : on veut souvent afficher à côté de chaque résultat sa place dans le classement, sans changer l'ordre des lignes. C'est le rôle de RANG, et le classement se met à jour dès qu'un résultat change.</p><p><strong>La syntaxe.</strong> RANG(nombre;référence;[ordre]) : le nombre à classer, la plage qui contient tous les nombres, puis l'ordre, facultatif. D'après Microsoft, si l'ordre vaut 0 ou s'il est omis, le classement se fait comme si la liste était triée par ordre décroissant : la plus grande valeur a le rang 1. Avec toute autre valeur, 1 par exemple, la liste est considérée en ordre croissant : la plus petite valeur a le rang 1. Les cellules de la plage qui ne contiennent pas de nombre sont ignorées.</p><p><strong>Pourquoi les signes $ ?</strong> La formule est recopiée vers le bas. Sans les $, la plage se décalerait d'une ligne à chaque fois (B3:B7, puis B4:B8) et le classement serait faux. Écrire $B$2:$B$6 fige la plage ; la touche <kbd>F4</kbd> ajoute les $ pour vous, comme expliqué dans <a href="/astuces/bloquer-cellule-formule-dollar-f4/">Bloquer une cellule dans une formule</a>.</p><p><strong>Les ex æquo.</strong> Deux valeurs égales reçoivent le même rang, et le rang suivant est sauté. Dans l'exemple, Hugo et Paul ont 17 tous les deux : ils sont classés 1ers, et Nina, avec 14, est 3e. Il n'y a pas de 2e. C'est la règle habituelle d'un classement sportif.</p><p><strong>RANG, EQUATION.RANG ou MOYENNE.RANG ?</strong> Microsoft a remplacé RANG par deux fonctions plus récentes et ne conserve l'ancien nom que pour la compatibilité avec les anciens classeurs : il fonctionne toujours. EQUATION.RANG donne exactement le même résultat que RANG. MOYENNE.RANG ne diffère que pour les ex æquo : elle renvoie la moyenne des rangs qu'ils occupent, soit 1,5 pour deux premiers ex æquo.</p><p><strong>Départager les ex æquo.</strong> Pour obtenir un classement de 1 à 5 sans doublon, ajoutez à RANG le nombre de fois où la valeur est déjà apparue plus haut dans la liste, grâce à <a href="/astuces/compter-cellules-nb-si/">NB.SI</a> : =RANG(B2;$B$2:$B$6)+NB.SI($B$2:B2;B2)-1. Dans l'exemple, Hugo reste 1er et Paul, placé plus bas dans la liste, devient 2e.</p><p><strong>Classer ou trier ?</strong> RANG indique la place de chacun sans déplacer les lignes. Pour mettre réellement le meilleur en haut de la liste, voyez <a href="/astuces/trier-du-plus-grand-au-plus-petit/">Trier du plus grand au plus petit</a>. Et pour connaître seulement la valeur du premier ou du deuxième, voyez <a href="/astuces/max-min-grande-valeur-petite-valeur/">MAX et GRANDE.VALEUR</a>.</p>
+<h2>Dans Google Sheets</h2><p>Google Sheets propose RANG avec la même syntaxe : RANG(valeur;données;[est_croissant]). D'après l'aide de Google, sans troisième argument la plus grande valeur reçoit le rang 1, et avec 1 c'est la plus petite. Si la valeur cherchée ne figure pas dans la plage, la fonction renvoie l'erreur #N/A. Dans une feuille réglée sur la France, le séparateur est le point-virgule. Les variantes EQUATION.RANG et MOYENNE.RANG existent en principe aussi dans Sheets ; si l'un de ces noms est refusé, utilisez RANG.</p>
+<h2>Les pièges à éviter</h2><ul><li>Sans les signes $ autour de la plage, la formule recopiée vers le bas classe chaque valeur dans une plage décalée : les rangs sont faux sans qu&#x27;aucune erreur ne s&#x27;affiche.</li><li>Par défaut, c&#x27;est la plus grande valeur qui est première. Pour des temps de course ou des prix, où le plus petit est le meilleur, ajoutez ;1 à la fin.</li><li>Après des ex æquo, un rang est sauté : deux premiers, puis un troisième. Ce n&#x27;est pas une erreur.</li><li>Si le nombre à classer ne figure pas dans la plage, RANG renvoie #N/A. Classez une cellule de la plage elle-même.</li><li>Un nombre stocké comme du texte est ignoré dans la plage, et provoque une erreur s&#x27;il est le nombre à classer. Convertissez d&#x27;abord ces cellules en nombres.</li></ul>
+</article>
+<section><h2>D'autres astuces</h2><ol class="feuille" start="1">
+<li><span class="num" aria-hidden="true">1</span><a class="lien-astuce" href="../../astuces/trier-du-plus-grand-au-plus-petit/index.html">Trier une liste du plus grand au plus petit dans Excel, en deux clics</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+<li><span class="num" aria-hidden="true">2</span><a class="lien-astuce" href="../../astuces/graphique-sparkline/index.html">Mini-graphique dans une cellule Excel : les graphiques sparkline</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+<li><span class="num" aria-hidden="true">3</span><a class="lien-astuce" href="../../astuces/max-min-grande-valeur-petite-valeur/index.html">Trouver la plus grande et la plus petite valeur dans Excel : MAX, MIN, GRANDE.VALEUR et PETITE.VALEUR</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+</ol></section>
+<aside class="bande-pack">
+  <h2>Des tableaux déjà prêts, plutôt que de partir d'une feuille vide</h2>
+  <p>Le pack de modèles réunit vingt tableaux prêts à remplir (budget, factures, planning, stock, prêt, épargne), avec les formules
+  déjà en place. Il fonctionne dans Excel et dans Google Sheets.</p>
+  <a class="bouton" href="../../pack-modeles/index.html">Voir le contenu du pack</a>
+</aside>
+</main>
+<footer class="pied">
+  <p>Tableur Malin publie une astuce Excel ou Google Sheets par jour, en français.</p>
+  <p><a href="../../astuces/index.html">Toutes les astuces</a> <a href="../../pack-modeles/index.html">Pack de modèles</a>
+  <a href="../../mentions-legales/index.html">Mentions légales</a></p>
+  <p class="discret">Site indépendant, sans lien avec Microsoft ni Google. Excel et Google Sheets sont des marques
+  de leurs propriétaires respectifs.</p>
+</footer>
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>

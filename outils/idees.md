@@ -49,7 +49,7 @@ Mode d'emploi pour la routine du jour :
 - [x] Repérer les doublons en couleur (mise en forme conditionnelle) — reperer-les-doublons
 - [x] Cases à cocher dans les cellules (Insertion, Case à cocher) (pack) — cases-a-cocher
 - [x] Mini-graphique dans une cellule (Sparkline) — graphique-sparkline
-- [ ] Trier une liste du plus grand au plus petit en deux clics
+- [x] Trier une liste du plus grand au plus petit en deux clics — trier-du-plus-grand-au-plus-petit
 - [ ] Figer la première ligne (version vidéo de la page figer-premiere-ligne)
 - [ ] Liste déroulante (version vidéo de la page liste-deroulante) (pack)
 - [ ] Supprimer les doublons (version vidéo de la page supprimer-les-doublons)
@@ -115,7 +115,7 @@ Mode d'emploi pour la routine du jour :
 - [x] NB.JOURS.OUVRES : compter les jours travaillés — nb-jours-ouvres
 - [x] SERIE.JOUR.OUVRE : date d'échéance en jours ouvrés — serie-jour-ouvre
 - [x] MAX, MIN, GRANDE.VALEUR, PETITE.VALEUR — max-min-grande-valeur-petite-valeur
-- [ ] RANG : classer des résultats
+- [x] RANG : classer des résultats — rang-classer-des-resultats
 - [ ] MEDIANE et différence avec la moyenne
 - [ ] Moyenne pondérée (SOMMEPROD)
 - [ ] SI.CONDITIONS et SI.MULTIPLE

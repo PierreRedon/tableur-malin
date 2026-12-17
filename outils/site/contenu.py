@@ -39,6 +39,153 @@ PACK_MODELES = [
 
 ASTUCES = [
     {
+        "slug": "trier-du-plus-grand-au-plus-petit",
+        "titre": "Trier une liste du plus grand au plus petit dans Excel, en deux clics",
+        "court": "Trier du plus grand au plus petit",
+        "description": "Cliquez dans une cellule de la colonne à trier puis, dans l'onglet Données, cliquez sur le "
+                       "bouton Trier du plus grand au plus petit (Z vers A) : tout le tableau se reclasse, chaque "
+                       "ligne restant entière. Étapes, tri inverse, Google Sheets et pièges.",
+        "bref": "Cliquez dans une seule cellule de la colonne à trier, par exemple un montant de la colonne Ventes. "
+                "Dans l'onglet Données, cliquez sur le bouton marqué Z puis A, appelé Trier du plus grand au plus "
+                "petit quand la colonne contient des nombres. Tout le tableau se reclasse et chaque ligne reste "
+                "entière : les noms suivent leurs montants. Le bouton voisin, A puis Z, trie du plus petit au plus "
+                "grand.",
+        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2026-12-17",
+        "video": "trier-du-plus-grand-au-plus-petit", "etapes_excel": True,
+        "etapes": [
+            "Cliquez dans une seule cellule de la colonne à trier, par exemple B3 si vos ventes sont dans la colonne B. Ne sélectionnez pas toute la colonne.",
+            "Ouvrez l'onglet Données et repérez le groupe Trier et filtrer.",
+            "Cliquez sur le bouton marqué Z puis A avec une flèche vers le bas : pour une colonne de nombres, son info-bulle indique Trier du plus grand au plus petit.",
+            "Le tableau se reclasse aussitôt : la plus grande valeur passe en haut, et chaque ligne se déplace en entier.",
+            "Pour l'ordre inverse, cliquez sur le bouton voisin, marqué A puis Z : Trier du plus petit au plus grand.",
+        ],
+        "formules": [],
+        "texte": "<p>Qui a fait la meilleure vente ? Quelle dépense pèse le plus lourd ? Plutôt que de parcourir la "
+                 "colonne des yeux, triez-la : deux clics suffisent, et il n'y a aucune formule à écrire.</p>"
+                 "<p><strong>Un même bouton, trois libellés.</strong> D'après l'aide de Microsoft, le bouton de tri "
+                 "s'adapte au contenu de la colonne. Sur du texte, il s'appelle Trier de A à Z ou Trier de Z à A ; "
+                 "sur des nombres, Trier du plus petit au plus grand ou Trier du plus grand au plus petit ; sur des "
+                 "dates, Trier du plus ancien au plus récent ou Trier du plus récent au plus ancien. Le dessin du "
+                 "bouton, lui, ne change pas : A au-dessus de Z pour l'ordre croissant, Z au-dessus de A pour "
+                 "l'ordre décroissant.</p>"
+                 "<p><strong>Pourquoi une seule cellule ?</strong> Quand une seule cellule est sélectionnée, Excel "
+                 "repère lui-même les limites du tableau et déplace les lignes entières : le nom, la date et le "
+                 "montant d'une même ligne restent ensemble. Si vous sélectionnez seulement une colonne au milieu "
+                 "d'un tableau, Excel affiche un avertissement et propose d'étendre la sélection ou de continuer "
+                 "avec la sélection en cours. Choisissez d'étendre la sélection : sinon, seule cette colonne serait "
+                 "triée et les montants ne seraient plus en face des bons noms.</p>"
+                 "<p><strong>La ligne de titres.</strong> En général, Excel reconnaît la ligne d'en-têtes et la "
+                 "laisse en haut. Si elle se retrouve triée avec le reste, annulez avec <kbd>Ctrl</kbd> + "
+                 "<kbd>Z</kbd>, puis passez par le bouton Trier de l'onglet Données : la fenêtre qui s'ouvre "
+                 "contient la case « Mes données ont des en-têtes », à cocher.</p>"
+                 "<p><strong>Le même bouton ailleurs.</strong> Ces commandes se trouvent aussi dans l'onglet "
+                 "Accueil, sous Trier et filtrer, à droite du ruban. Et si votre liste a des flèches de filtre "
+                 "(voir <a href=\"/astuces/filtrer-liste-ctrl-maj-l/\">filtrer une liste avec Ctrl + Maj + L</a>) "
+                 "ou si c'est un <a href=\"/astuces/liste-en-tableau-ctrl-t/\">tableau créé avec Ctrl + T</a>, la "
+                 "flèche placée dans le titre de chaque colonne propose les mêmes tris.</p>"
+                 "<p><strong>Trier sur plusieurs colonnes.</strong> Pour classer par ville, puis par montant à "
+                 "l'intérieur de chaque ville, utilisez le bouton Trier de l'onglet Données : la fenêtre permet "
+                 "d'ajouter plusieurs niveaux, avec pour chacun la colonne, le critère (les valeurs, ou une couleur) "
+                 "et l'ordre.</p>"
+                 "<p><strong>Un tri modifie vraiment la feuille.</strong> Les lignes changent de place pour de bon. "
+                 "<kbd>Ctrl</kbd> + <kbd>Z</kbd> annule le tri tant que le classeur est ouvert ; pour pouvoir "
+                 "retrouver l'ordre de départ plus tard, ajoutez avant de trier une colonne numérotée 1, 2, 3 avec "
+                 "la <a href=\"/astuces/suite-jours-poignee-recopie/\">poignée de recopie</a>. Si vous voulez "
+                 "seulement connaître la plus grande valeur sans rien déplacer, voyez "
+                 "<a href=\"/astuces/max-min-grande-valeur-petite-valeur/\">MAX et GRANDE.VALEUR</a> ; pour "
+                 "afficher le classement de chacun à côté de sa ligne, voyez "
+                 "<a href=\"/astuces/rang-classer-des-resultats/\">la fonction RANG</a>.</p>"
+                 "<p><strong>Quelles versions ?</strong> Les pages d'aide de Microsoft concernent Excel pour "
+                 "Microsoft 365, Excel pour le web, Excel 2024, 2021, 2019 et 2016.</p>",
+        "sheets": "<p>Dans Google Sheets, le tri se trouve aussi dans le menu Données. Sélectionnez votre tableau, "
+                  "ouvrez Données puis Trier la plage et ses options avancées : indiquez que les données ont une "
+                  "ligne d'en-tête, choisissez la colonne et l'ordre, de A à Z (croissant) ou de Z à A "
+                  "(décroissant). Pour un nombre, de Z à A signifie du plus grand au plus petit. Autre "
+                  "possibilité : créez un filtre (menu Données), puis cliquez sur le symbole apparu dans le titre "
+                  "de la colonne pour choisir le tri. Les libellés exacts peuvent varier légèrement d'une version à "
+                  "l'autre.</p>",
+        "pieges": [
+            "Ne triez pas une colonne isolée au milieu d'un tableau : les autres colonnes ne suivraient pas. Si Excel affiche un avertissement, choisissez d'étendre la sélection.",
+            "Une ligne ou une colonne entièrement vide coupe le tableau en deux : Excel ne trie alors que le bloc où se trouve la cellule active. Supprimez la ligne vide ou sélectionnez tout le tableau avant de trier.",
+            "Les nombres stockés comme du texte (alignés à gauche, parfois signalés par un petit triangle vert) ne sont pas classés avec les vrais nombres. Convertissez-les avant de trier.",
+            "D'après Microsoft, les lignes masquées ne sont pas déplacées par un tri. Affichez-les d'abord.",
+            "Si la ligne de titres part au milieu de la liste, annulez puis cochez « Mes données ont des en-têtes » dans la fenêtre Trier.",
+            "Le tri ne se refait pas tout seul : quand vous ajoutez une ligne ou qu'un montant change, cliquez de nouveau sur le bouton.",
+        ],
+    },
+    {
+        "slug": "rang-classer-des-resultats",
+        "titre": "Classer des résultats dans Excel avec la fonction RANG (1er, 2e, 3e...)",
+        "court": "Classer des résultats avec RANG",
+        "description": "=RANG(B2;$B$2:$B$6) donne le classement de la valeur de B2 parmi celles de B2:B6 : 1 pour la "
+                       "plus grande. Ajoutez ;1 pour classer de la plus petite à la plus grande. Syntaxe, ex æquo, "
+                       "EQUATION.RANG, MOYENNE.RANG, Google Sheets et pièges.",
+        "bref": "Tapez =RANG(B2;$B$2:$B$6) à côté de la première valeur, puis recopiez la formule vers le bas : "
+                "chaque ligne affiche son classement, 1 pour la plus grande valeur. Pour qu'au contraire la plus "
+                "petite valeur soit première (un temps de course, un prix), ajoutez un troisième argument : "
+                "=RANG(B2;$B$2:$B$6;1). Les signes $ empêchent la plage de se décaler pendant la recopie.",
+        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2026-12-17",
+        "etapes": [
+            "Saisissez les noms en A2:A6 et les résultats en B2:B6, par exemple Léa 12, Hugo 17, Emma 9, Paul 17 et Nina 14.",
+            "En C2, tapez =RANG(B2;$B$2:$B$6) puis validez avec <kbd>Entrée</kbd> : Excel affiche 4, car 12 est la quatrième meilleure note.",
+            "Recopiez la formule jusqu'en C6 avec la poignée de recopie : Hugo et Paul sont 1ers, Nina 3e, Léa 4e et Emma 5e.",
+            "Pour classer dans l'autre sens, de la plus petite valeur à la plus grande, ajoutez ;1 à la fin : =RANG(B2;$B$2:$B$6;1).",
+        ],
+        "formules": [
+            ("=RANG(B2;$B$2:$B$6)", "Le classement de B2 parmi les valeurs de B2:B6, la plus grande étant première."),
+            ("=RANG(B2;$B$2:$B$6;1)", "Le même classement dans l'ordre croissant : la plus petite valeur est première."),
+            ("=EQUATION.RANG(B2;$B$2:$B$6)", "Le nom actuel de la même fonction dans Excel : même résultat que RANG."),
+            ("=MOYENNE.RANG(B2;$B$2:$B$6)", "En cas d'ex æquo, renvoie le rang moyen : deux premiers ex æquo reçoivent chacun 1,5."),
+            ("=RANG(B2;$B$2:$B$6)+NB.SI($B$2:B2;B2)-1", "Un classement sans ex æquo : à valeur égale, la ligne placée la plus haut passe devant."),
+            ("=RANG(B2;$B$2:$B$6)&\"e\"", "Affiche 4e au lieu de 4. Le résultat devient un texte."),
+        ],
+        "texte": "<p>Un concours, des notes, les ventes d'une équipe : on veut souvent afficher à côté de chaque "
+                 "résultat sa place dans le classement, sans changer l'ordre des lignes. C'est le rôle de RANG, et "
+                 "le classement se met à jour dès qu'un résultat change.</p>"
+                 "<p><strong>La syntaxe.</strong> RANG(nombre;référence;[ordre]) : le nombre à classer, la plage "
+                 "qui contient tous les nombres, puis l'ordre, facultatif. D'après Microsoft, si l'ordre vaut 0 ou "
+                 "s'il est omis, le classement se fait comme si la liste était triée par ordre décroissant : la "
+                 "plus grande valeur a le rang 1. Avec toute autre valeur, 1 par exemple, la liste est considérée "
+                 "en ordre croissant : la plus petite valeur a le rang 1. Les cellules de la plage qui ne "
+                 "contiennent pas de nombre sont ignorées.</p>"
+                 "<p><strong>Pourquoi les signes $ ?</strong> La formule est recopiée vers le bas. Sans les $, la "
+                 "plage se décalerait d'une ligne à chaque fois (B3:B7, puis B4:B8) et le classement serait faux. "
+                 "Écrire $B$2:$B$6 fige la plage ; la touche <kbd>F4</kbd> ajoute les $ pour vous, comme expliqué "
+                 "dans <a href=\"/astuces/bloquer-cellule-formule-dollar-f4/\">Bloquer une cellule dans une "
+                 "formule</a>.</p>"
+                 "<p><strong>Les ex æquo.</strong> Deux valeurs égales reçoivent le même rang, et le rang suivant "
+                 "est sauté. Dans l'exemple, Hugo et Paul ont 17 tous les deux : ils sont classés 1ers, et Nina, "
+                 "avec 14, est 3e. Il n'y a pas de 2e. C'est la règle habituelle d'un classement sportif.</p>"
+                 "<p><strong>RANG, EQUATION.RANG ou MOYENNE.RANG ?</strong> Microsoft a remplacé RANG par deux "
+                 "fonctions plus récentes et ne conserve l'ancien nom que pour la compatibilité avec les anciens "
+                 "classeurs : il fonctionne toujours. EQUATION.RANG donne exactement le même résultat que RANG. "
+                 "MOYENNE.RANG ne diffère que pour les ex æquo : elle renvoie la moyenne des rangs qu'ils "
+                 "occupent, soit 1,5 pour deux premiers ex æquo.</p>"
+                 "<p><strong>Départager les ex æquo.</strong> Pour obtenir un classement de 1 à 5 sans doublon, "
+                 "ajoutez à RANG le nombre de fois où la valeur est déjà apparue plus haut dans la liste, grâce à "
+                 "<a href=\"/astuces/compter-cellules-nb-si/\">NB.SI</a> : "
+                 "=RANG(B2;$B$2:$B$6)+NB.SI($B$2:B2;B2)-1. Dans l'exemple, Hugo reste 1er et Paul, placé plus bas "
+                 "dans la liste, devient 2e.</p>"
+                 "<p><strong>Classer ou trier ?</strong> RANG indique la place de chacun sans déplacer les lignes. "
+                 "Pour mettre réellement le meilleur en haut de la liste, voyez "
+                 "<a href=\"/astuces/trier-du-plus-grand-au-plus-petit/\">Trier du plus grand au plus petit</a>. "
+                 "Et pour connaître seulement la valeur du premier ou du deuxième, voyez "
+                 "<a href=\"/astuces/max-min-grande-valeur-petite-valeur/\">MAX et GRANDE.VALEUR</a>.</p>",
+        "sheets": "<p>Google Sheets propose RANG avec la même syntaxe : RANG(valeur;données;[est_croissant]). "
+                  "D'après l'aide de Google, sans troisième argument la plus grande valeur reçoit le rang 1, et "
+                  "avec 1 c'est la plus petite. Si la valeur cherchée ne figure pas dans la plage, la fonction "
+                  "renvoie l'erreur #N/A. Dans une feuille réglée sur la France, le séparateur est le "
+                  "point-virgule. Les variantes EQUATION.RANG et MOYENNE.RANG existent en principe aussi dans "
+                  "Sheets ; si l'un de ces noms est refusé, utilisez RANG.</p>",
+        "pieges": [
+            "Sans les signes $ autour de la plage, la formule recopiée vers le bas classe chaque valeur dans une plage décalée : les rangs sont faux sans qu'aucune erreur ne s'affiche.",
+            "Par défaut, c'est la plus grande valeur qui est première. Pour des temps de course ou des prix, où le plus petit est le meilleur, ajoutez ;1 à la fin.",
+            "Après des ex æquo, un rang est sauté : deux premiers, puis un troisième. Ce n'est pas une erreur.",
+            "Si le nombre à classer ne figure pas dans la plage, RANG renvoie #N/A. Classez une cellule de la plage elle-même.",
+            "Un nombre stocké comme du texte est ignoré dans la plage, et provoque une erreur s'il est le nombre à classer. Convertissez d'abord ces cellules en nombres.",
+        ],
+    },
+    {
         "slug": "graphique-sparkline",
         "titre": "Mini-graphique dans une cellule Excel : les graphiques sparkline",
         "court": "Un mini-graphique dans une cellule",
