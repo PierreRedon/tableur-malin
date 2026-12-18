@@ -39,6 +39,126 @@ PACK_MODELES = [
 
 ASTUCES = [
     {
+        "slug": "figer-premiere-ligne",
+        "titre": "Figer la première ligne dans Excel : garder les titres visibles quand on fait défiler",
+        "court": "Figer la ligne de titres",
+        "description": "Dans l'onglet Affichage, cliquez sur Figer les volets, puis sur Figer la ligne supérieure : la "
+                       "ligne 1 reste à l'écran quand vous descendez dans le tableau. Première colonne, plusieurs "
+                       "lignes, Libérer les volets, Google Sheets et pièges.",
+        "bref": "Ouvrez l'onglet Affichage, cliquez sur Figer les volets, puis sur Figer la ligne supérieure. La "
+                "ligne 1 reste affichée en haut de la feuille pendant que le reste défile, et un trait plus foncé "
+                "apparaît juste en dessous. Pour revenir en arrière : Affichage, Figer les volets, Libérer les "
+                "volets. Dans Google Sheets : menu Affichage, Figer, 1 ligne.",
+        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2026-12-18",
+        "video": "figer-premiere-ligne", "etapes_excel": True,
+        "etapes": [
+            "Vérifiez que vos titres de colonnes sont bien sur la ligne 1 de la feuille.",
+            "Ouvrez l'onglet Affichage.",
+            "Cliquez sur Figer les volets : un petit menu s'ouvre.",
+            "Choisissez Figer la ligne supérieure. Un trait plus foncé apparaît sous la ligne 1.",
+            "Faites défiler la feuille vers le bas : la ligne 1 reste affichée, les autres lignes passent en dessous.",
+            "Pour annuler : Affichage, Figer les volets, Libérer les volets.",
+        ],
+        "formules": [],
+        "texte": "<p>Dans une liste de quelques dizaines de lignes, il suffit de descendre un peu pour ne plus voir "
+                 "les titres : est-ce la colonne du montant hors taxes ou celle du montant payé ? Plutôt que de "
+                 "remonter sans cesse, figez la ligne de titres : elle reste collée en haut de la fenêtre.</p>"
+                 "<p><strong>Trois commandes dans le même menu.</strong> Le bouton Figer les volets de l'onglet "
+                 "Affichage propose : Figer les volets, Figer la ligne supérieure et Figer la première colonne. "
+                 "Figer la ligne supérieure garde la ligne 1, Figer la première colonne garde la colonne A, utile "
+                 "quand le tableau est très large et que les noms sont à gauche.</p>"
+                 "<p><strong>Figer plusieurs lignes, ou une ligne et une colonne.</strong> Cliquez d'abord sur la "
+                 "cellule située juste sous les lignes et juste à droite des colonnes à garder, puis choisissez la "
+                 "première commande, Figer les volets. Par exemple, B2 conserve la ligne 1 et la colonne A ; A4 "
+                 "conserve les lignes 1 à 3 ; C3 conserve deux lignes et deux colonnes.</p>"
+                 "<p><strong>Revenir en arrière.</strong> Tant que des volets sont figés, le même menu propose "
+                 "Libérer les volets. Cliquez dessus : la feuille défile de nouveau en entier. C'est aussi "
+                 "par là qu'il faut passer avant de figer d'autres lignes ou d'autres colonnes.</p>"
+                 "<p><strong>Ce que cela ne change pas.</strong> Figer les volets ne modifie ni vos données ni "
+                 "l'impression : c'est seulement une façon d'afficher la feuille. Le réglage est propre à chaque "
+                 "onglet du classeur et il est conservé quand vous enregistrez.</p>"
+                 "<p><strong>Autre solution.</strong> Si votre liste est un "
+                 "<a href=\"/astuces/liste-en-tableau-ctrl-t/\">tableau créé avec Ctrl + T</a>, ses titres "
+                 "remplacent les lettres A, B, C en haut de la grille quand vous descendez, à condition qu'une "
+                 "cellule du tableau soit sélectionnée. Il n'y a alors rien à figer.</p>",
+        "sheets": "<p>Dans Google Sheets, ouvrez le menu Affichage, puis Figer, et choisissez 1 ligne (ou 1 colonne). "
+                  "Le même menu permet de figer deux lignes, ou toutes les lignes jusqu'à la cellule sélectionnée, "
+                  "et de tout libérer avec Aucune ligne. Vous pouvez aussi faire glisser le trait épais gris situé "
+                  "dans le coin en haut à gauche de la grille. Les libellés exacts peuvent varier légèrement d'une "
+                  "version à l'autre.</p>",
+        "pieges": [
+            "Figer la ligne supérieure fige la première ligne visible à l'écran. Si vous avez déjà fait défiler la feuille, remontez tout en haut avant de cliquer, sinon ce n'est pas la ligne 1 qui sera figée.",
+            "Si vos titres sont sur la ligne 3 (sous un grand titre, par exemple), cliquez en A4 puis choisissez Figer les volets, et non Figer la ligne supérieure.",
+            "Figer les volets ne change rien à l'impression. Pour répéter les titres sur chaque page imprimée dans Excel : onglet Mise en page, Imprimer les titres.",
+            "Le menu affiche Libérer les volets à la place de Figer les volets ? Des volets sont déjà figés dans cet onglet : libérez-les d'abord.",
+            "Le réglage ne vaut que pour l'onglet affiché : refaites-le dans les autres feuilles du classeur si besoin.",
+        ],
+    },
+    {
+        "slug": "mediane-difference-avec-moyenne",
+        "titre": "Calculer une médiane dans Excel avec MEDIANE (et la différence avec la moyenne)",
+        "court": "Médiane et moyenne : la différence",
+        "description": "=MEDIANE(B2:B6) renvoie la valeur du milieu : la moitié des nombres sont plus petits, l'autre "
+                       "moitié plus grands. Contrairement à la moyenne, elle n'est pas tirée vers le haut par une "
+                       "valeur exceptionnelle. Syntaxe, exemple, Google Sheets et pièges.",
+        "bref": "Tapez =MEDIANE(B2:B6) : Excel renvoie la valeur située au milieu des nombres de la plage, une fois "
+                "rangés du plus petit au plus grand. La moitié des valeurs sont au-dessous, l'autre moitié "
+                "au-dessus. La moyenne, elle, additionne tout et divise : une seule valeur très élevée suffit à la "
+                "faire grimper, alors que la médiane ne bouge presque pas. Inutile de trier la liste avant.",
+        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2026-12-18",
+        "etapes": [
+            "Saisissez cinq salaires en B2:B6, par exemple 1 500, 1 600, 1 700, 1 800 et 6 400.",
+            "Dans une cellule vide, tapez =MEDIANE(B2:B6) puis validez avec <kbd>Entrée</kbd> : Excel affiche 1 700, la valeur du milieu.",
+            "Juste à côté, tapez =MOYENNE(B2:B6) : Excel affiche 2 600, alors que quatre personnes sur cinq gagnent moins.",
+            "Ajoutez un sixième salaire de 1 900 en B7 et tapez =MEDIANE(B2:B7) : le résultat est 1 750, la moyenne des deux valeurs du milieu (1 700 et 1 800).",
+        ],
+        "formules": [
+            ("=MEDIANE(B2:B6)", "Valeur du milieu des nombres de B2:B6."),
+            ("=MOYENNE(B2:B6)", "Moyenne des mêmes nombres, pour comparer."),
+            ("=MEDIANE(B2:B6;D2:D6)", "Médiane de deux plages réunies, séparées par un point-virgule."),
+            ("=MEDIANE(SI(A2:A20=\"Lyon\";B2:B20))", "Médiane des seules lignes de Lyon. Dans les versions anciennes d'Excel, validez avec Ctrl + Maj + Entrée."),
+        ],
+        "texte": "<p>« Le salaire moyen est de 2 600 € » : c'est exact, et pourtant presque personne dans l'exemple "
+                 "ne gagne autant. Un seul salaire de 6 400 € tire la moyenne vers le haut. La médiane répond à une "
+                 "autre question : quelle est la valeur qui partage le groupe en deux moitiés ? Ici, 1 700 €.</p>"
+                 "<p><strong>La syntaxe.</strong> =MEDIANE(nombre1;nombre2;...) : indiquez une plage, plusieurs "
+                 "plages ou des nombres, séparés par des points-virgules. D'après l'aide de Microsoft, la fonction "
+                 "accepte jusqu'à 255 arguments.</p>"
+                 "<p><strong>Nombre pair de valeurs.</strong> S'il y a un nombre impair de valeurs, la médiane est "
+                 "celle du milieu. S'il y en a un nombre pair, il n'y a pas de valeur centrale : Excel fait la "
+                 "moyenne des deux valeurs du milieu. L'exemple de Microsoft : avec 1, 2, 3, 4, 5, la médiane vaut "
+                 "3 ; avec 1, 2, 3, 4, 5, 6, elle vaut 3,5.</p>"
+                 "<p><strong>Quand préférer la médiane ?</strong> Dès que quelques valeurs sont très éloignées des "
+                 "autres : salaires, prix de l'immobilier, délais de paiement, durées d'appels. La médiane décrit "
+                 "alors mieux le cas habituel. Quand les valeurs sont réparties de façon régulière autour du "
+                 "centre, moyenne et médiane sont proches, et afficher les deux côte à côte est un bon moyen de "
+                 "repérer une valeur anormale. Pour la moyenne, voyez "
+                 "<a href=\"/astuces/calculer-une-moyenne/\">calculer une moyenne dans Excel</a>.</p>"
+                 "<p><strong>Ce qui est compté, ce qui ne l'est pas.</strong> Dans une plage, les cellules vides, "
+                 "les textes et les valeurs VRAI ou FAUX sont ignorés. En revanche, une cellule qui contient 0 "
+                 "compte comme une valeur : un zéro saisi « pour faire propre » fait baisser la médiane.</p>"
+                 "<p><strong>Médiane selon un critère.</strong> Il n'existe pas de fonction MEDIANE.SI. On s'en "
+                 "sort en plaçant un SI à l'intérieur : =MEDIANE(SI(A2:A20=\"Lyon\";B2:B20)) ne garde que les "
+                 "montants des lignes où la colonne A contient Lyon. Dans Excel pour Microsoft 365 et les versions "
+                 "récentes, validez simplement avec <kbd>Entrée</kbd>.</p>"
+                 "<p><strong>Pour aller plus loin.</strong> La plus grande et la plus petite valeur s'obtiennent "
+                 "avec <a href=\"/astuces/max-min-grande-valeur-petite-valeur/\">MAX et MIN</a>, et le classement "
+                 "de chaque ligne avec <a href=\"/astuces/rang-classer-des-resultats/\">la fonction RANG</a>.</p>"
+                 "<p><strong>Quelles versions ?</strong> La page d'aide de Microsoft concerne Excel pour "
+                 "Microsoft 365, Excel 2024, 2021, 2019 et 2016.</p>",
+        "sheets": "<p>Dans Google Sheets en français, la fonction s'appelle aussi MEDIANE et s'écrit de la même "
+                  "façon : =MEDIANE(B2:B6). Avec un nombre pair de valeurs, elle renvoie également le milieu des "
+                  "deux valeurs centrales, et les textes de la plage sont ignorés. La moyenne s'obtient avec "
+                  "MOYENNE.</p>",
+        "pieges": [
+            "La médiane n'est pas la moyenne : ne remplacez pas l'une par l'autre dans un rapport sans le dire, les deux chiffres peuvent être très différents.",
+            "Une cellule contenant 0 est comptée, une cellule vide ne l'est pas. Laissez vides les cellules sans donnée.",
+            "Des nombres stockés comme du texte (alignés à gauche, parfois signalés par un petit triangle vert) sont ignorés : la médiane est alors calculée sur les autres valeurs seulement.",
+            "Si une cellule de la plage contient une erreur (#N/A, #DIV/0!), MEDIANE renvoie elle aussi une erreur.",
+            "Le séparateur entre deux plages est le point-virgule : =MEDIANE(B2:B6;D2:D6).",
+        ],
+    },
+    {
         "slug": "trier-du-plus-grand-au-plus-petit",
         "titre": "Trier une liste du plus grand au plus petit dans Excel, en deux clics",
         "court": "Trier du plus grand au plus petit",
@@ -4048,32 +4168,6 @@ ASTUCES = [
         "pieges": [
             "Une liste déroulante n'empêche pas de coller une autre valeur par-dessus : le collage remplace aussi la règle de validation.",
             "Dans Excel en français, le séparateur des choix est le point-virgule, pas la virgule.",
-        ],
-    },
-    {
-        "slug": "figer-premiere-ligne", "etapes_excel": True,
-        "titre": "Garder la ligne de titres visible quand on fait défiler",
-        "court": "Figer la ligne de titres",
-        "description": "Figer la première ligne ou la première colonne dans Excel et Google Sheets pour garder les "
-                       "titres à l'écran pendant le défilement, et comment libérer les volets.",
-        "bref": "Dans Excel : onglet Affichage, Figer les volets, Figer la ligne supérieure. Dans Google Sheets : menu "
-                "Affichage, Figer, 1 ligne.",
-        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2026-11-11",
-        "etapes": [
-            "Ouvrez l'onglet Affichage.",
-            "Cliquez sur Figer les volets.",
-            "Choisissez Figer la ligne supérieure. La ligne 1 reste affichée quand vous descendez dans le tableau.",
-        ],
-        "formules": [],
-        "texte": "<p>Pour figer à la fois des lignes et des colonnes, cliquez d'abord sur la cellule située juste sous "
-                 "les lignes et juste à droite des colonnes à garder, par exemple B2 pour conserver la ligne 1 et la "
-                 "colonne A. Choisissez ensuite Figer les volets dans le même menu.</p>"
-                 "<p>Pour revenir en arrière : Affichage, Figer les volets, Libérer les volets.</p>",
-        "sheets": "<p>Dans Google Sheets, ouvrez le menu Affichage, puis Figer, et choisissez 1 ligne ou 1 colonne. "
-                  "Vous pouvez aussi faire glisser le trait épais gris situé dans le coin en haut à gauche de la "
-                  "grille.</p>",
-        "pieges": [
-            "Figer les volets ne change rien à l'impression. Pour répéter les titres sur chaque page imprimée dans Excel : onglet Mise en page, Imprimer les titres.",
         ],
     },
     {

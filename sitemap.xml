@@ -1,8 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://tableurmalin.fr/</loc><lastmod>2026-12-17</lastmod></url>
-<url><loc>https://tableurmalin.fr/astuces/</loc><lastmod>2026-12-17</lastmod></url>
-<url><loc>https://tableurmalin.fr/pack-modeles/</loc><lastmod>2026-12-17</lastmod></url>
+<url><loc>https://tableurmalin.fr/</loc><lastmod>2026-12-18</lastmod></url>
+<url><loc>https://tableurmalin.fr/astuces/</loc><lastmod>2026-12-18</lastmod></url>
+<url><loc>https://tableurmalin.fr/pack-modeles/</loc><lastmod>2026-12-18</lastmod></url>
+<url><loc>https://tableurmalin.fr/astuces/figer-premiere-ligne/</loc><lastmod>2026-12-18</lastmod></url>
+<url><loc>https://tableurmalin.fr/astuces/mediane-difference-avec-moyenne/</loc><lastmod>2026-12-18</lastmod></url>
 <url><loc>https://tableurmalin.fr/astuces/trier-du-plus-grand-au-plus-petit/</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://tableurmalin.fr/astuces/rang-classer-des-resultats/</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://tableurmalin.fr/astuces/graphique-sparkline/</loc><lastmod>2026-12-16</lastmod></url>
@@ -75,7 +77,6 @@
 <url><loc>https://tableurmalin.fr/astuces/remplissage-instantane-ctrl-e/</loc><lastmod>2026-11-11</lastmod></url>
 <url><loc>https://tableurmalin.fr/astuces/recherchex-remplacer-recherchev/</loc><lastmod>2026-11-11</lastmod></url>
 <url><loc>https://tableurmalin.fr/astuces/liste-deroulante/</loc><lastmod>2026-11-11</lastmod></url>
-<url><loc>https://tableurmalin.fr/astuces/figer-premiere-ligne/</loc><lastmod>2026-11-11</lastmod></url>
 <url><loc>https://tableurmalin.fr/astuces/supprimer-les-doublons/</loc><lastmod>2026-11-11</lastmod></url>
 <url><loc>https://tableurmalin.fr/astuces/somme-si-ens/</loc><lastmod>2026-11-11</lastmod></url>
 </urlset>
