@@ -39,6 +39,133 @@ PACK_MODELES = [
 
 ASTUCES = [
     {
+        "slug": "liste-deroulante", "etapes_excel": True,
+        "titre": "Créer une liste déroulante dans Excel : limiter une cellule à quelques choix",
+        "court": "Créer une liste déroulante",
+        "description": "Sélectionnez les cellules, puis onglet Données, Validation des données, Autoriser : Liste, et "
+                       "tapez vos choix séparés par des points-virgules dans Source. Une flèche propose alors les "
+                       "choix dans chaque cellule. Étapes, source dans une plage, Google Sheets et pièges.",
+        "bref": "Sélectionnez les cellules à remplir, ouvrez l'onglet Données et cliquez sur Validation des données. "
+                "Dans Autoriser, choisissez Liste, puis tapez vos choix dans Source en les séparant par des "
+                "points-virgules : Payé;En attente;En retard. Validez avec OK : une flèche apparaît à droite de la "
+                "cellule sélectionnée et propose les trois choix. Dans Google Sheets : menu Insertion, Menu "
+                "déroulant.",
+        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2026-12-19",
+        "video": "liste-deroulante",
+        "etapes": [
+            "Sélectionnez les cellules qui doivent proposer la liste, par exemple C2:C5 dans une colonne Statut.",
+            "Ouvrez l'onglet Données, puis cliquez sur Validation des données.",
+            "Dans la boîte qui s'ouvre (onglet Options), cliquez sur le champ Autoriser et choisissez Liste.",
+            "Dans le champ Source, tapez vos choix séparés par des points-virgules, sans signe égal : Payé;En attente;En retard. Vous pouvez aussi cliquer dans Source puis sélectionner une plage qui contient les choix.",
+            "Laissez cochée la case Liste déroulante dans la cellule, puis cliquez sur OK.",
+            "Cliquez sur une des cellules : une flèche apparaît à sa droite. Cliquez dessus et choisissez une valeur.",
+        ],
+        "formules": [
+            ("Payé;En attente;En retard", "À saisir dans le champ Source, sans signe égal ni guillemets."),
+            ("=$E$2:$E$4", "Autre possibilité pour Source : une plage de la feuille qui contient les choix."),
+        ],
+        "texte": "<p>« Payé », « payée », « paye », « OK » : quand chacun écrit le statut à sa façon, impossible "
+                 "ensuite de filtrer la colonne ou de compter les factures réglées. Une liste déroulante règle le "
+                 "problème à la source : la cellule n'accepte que les choix prévus, toujours écrits de la même "
+                 "manière.</p>"
+                 "<p><strong>Taper les choix ou désigner une plage ?</strong> Pour trois ou quatre choix qui ne "
+                 "changeront pas (Oui;Non, ou Payé;En attente;En retard), tapez-les directement dans Source. Si la "
+                 "liste risque d'évoluer, écrivez plutôt vos choix dans une colonne à part, sur un autre onglet "
+                 "par exemple, et indiquez cette plage comme source. Vous n'aurez qu'à modifier la colonne pour "
+                 "mettre à jour toutes les listes.</p>"
+                 "<p><strong>Une liste qui s'allonge toute seule.</strong> Microsoft conseille de placer les "
+                 "choix dans un <a href=\"/astuces/liste-en-tableau-ctrl-t/\">tableau créé avec Ctrl + T</a> : "
+                 "quand vous ajoutez ou supprimez un élément dans ce tableau, les listes déroulantes qui s'appuient "
+                 "dessus suivent automatiquement.</p>"
+                 "<p><strong>Et si quelqu'un tape autre chose ?</strong> Par défaut, Excel refuse la saisie et "
+                 "affiche un message. Ce comportement se règle dans l'onglet Alerte d'erreur de la même boîte : le "
+                 "style Arrêter bloque la saisie, tandis que les styles Avertissement et Informations affichent un "
+                 "message sans l'empêcher. L'onglet Message de saisie permet d'afficher une consigne quand la "
+                 "cellule est sélectionnée.</p>"
+                 "<p><strong>Au clavier.</strong> Dans une cellule qui contient une liste, "
+                 "<kbd>Alt</kbd> + <kbd>↓</kbd> déroule les choix ; les flèches et <kbd>Entrée</kbd> permettent "
+                 "ensuite de choisir sans la souris.</p>"
+                 "<p><strong>Modifier ou retirer la liste.</strong> Sélectionnez les cellules, rouvrez Données, "
+                 "Validation des données : vous pouvez corriger la source, ou cliquer sur Effacer tout pour "
+                 "supprimer la règle. Les valeurs déjà saisies restent en place.</p>"
+                 "<p><strong>Pour aller plus loin.</strong> Une fois les statuts toujours écrits pareil, vous "
+                 "pouvez <a href=\"/astuces/filtrer-liste-ctrl-maj-l/\">filtrer la liste</a>, "
+                 "<a href=\"/astuces/compter-cellules-nb-si/\">compter les lignes avec NB.SI</a> ou "
+                 "<a href=\"/astuces/valeurs-negatives-en-rouge/\">colorer automatiquement</a> certaines "
+                 "lignes. Pour un simple oui ou non, des "
+                 "<a href=\"/astuces/cases-a-cocher/\">cases à cocher</a> sont parfois plus rapides.</p>",
+        "sheets": "<p>Dans Google Sheets, sélectionnez les cellules puis ouvrez le menu Insertion et choisissez Menu "
+                  "déroulant (on y arrive aussi par un clic droit, ou par Données, Validation des données, Ajouter "
+                  "une règle). Saisissez chaque choix dans le panneau qui s'ouvre à droite ; vous pouvez attribuer "
+                  "une couleur à chacun. Pour partir d'une plage, choisissez le critère Menu déroulant (depuis une "
+                  "plage). Terminez avec OK. D'après l'aide de Google, une valeur absente de la liste est refusée "
+                  "par défaut ; pour l'accepter avec un simple avertissement, ouvrez Options avancées. Les libellés "
+                  "exacts peuvent varier légèrement d'une version à l'autre.</p>",
+        "pieges": [
+            "Dans Excel en français, le séparateur des choix est le point-virgule, pas la virgule : avec des virgules, toute la ligne devient un seul choix.",
+            "Une liste déroulante n'empêche pas de coller une autre valeur par-dessus : le collage remplace aussi la règle de validation.",
+            "La flèche n'apparaît que lorsque la cellule est sélectionnée. Si elle n'apparaît jamais, vérifiez que la case Liste déroulante dans la cellule est bien cochée.",
+            "La règle ne corrige pas les valeurs déjà saisies avant sa création : relisez la colonne après avoir posé la liste.",
+            "Si la source est une plage, n'y laissez pas de cellule vide au milieu : elle apparaîtrait comme un choix vide dans la liste.",
+        ],
+    },
+    {
+        "slug": "moyenne-ponderee-sommeprod",
+        "titre": "Calculer une moyenne pondérée dans Excel avec SOMMEPROD (notes et coefficients)",
+        "court": "Moyenne pondérée avec SOMMEPROD",
+        "description": "=SOMMEPROD(B2:B5;C2:C5)/SOMME(C2:C5) multiplie chaque note par son coefficient, additionne "
+                       "le tout, puis divise par le total des coefficients. Exemple chiffré, prix moyen pondéré, "
+                       "Google Sheets et pièges.",
+        "bref": "Avec les notes en B2:B5 et les coefficients en C2:C5, tapez "
+                "=SOMMEPROD(B2:B5;C2:C5)/SOMME(C2:C5). SOMMEPROD multiplie chaque note par son coefficient et "
+                "additionne les résultats ; il reste à diviser par la somme des coefficients. La fonction MOYENNE, "
+                "elle, donne le même poids à toutes les lignes.",
+        "outils": "Excel, Google Sheets", "niveau": "Intermédiaire", "date": "2026-12-19",
+        "etapes": [
+            "Saisissez quatre notes en B2:B5, par exemple 12, 15, 8 et 14.",
+            "Saisissez leurs coefficients juste à côté, en C2:C5 : 2, 3, 1 et 4.",
+            "Dans une cellule vide, tapez =SOMMEPROD(B2:B5;C2:C5)/SOMME(C2:C5) puis validez avec <kbd>Entrée</kbd>.",
+            "Excel affiche 13,3 : (12×2 + 15×3 + 8×1 + 14×4) = 133, divisé par 10, le total des coefficients.",
+            "Pour comparer, tapez =MOYENNE(B2:B5) : vous obtenez 12,25, la moyenne simple, qui ignore les coefficients.",
+        ],
+        "formules": [
+            ("=SOMMEPROD(B2:B5;C2:C5)/SOMME(C2:C5)", "Moyenne des valeurs de B2:B5, pondérée par les coefficients de C2:C5."),
+            ("=SOMMEPROD(B2:B5;C2:C5)", "Seulement le total des produits : 133 dans l'exemple."),
+            ("=MOYENNE(B2:B5)", "Moyenne simple, pour comparer."),
+        ],
+        "texte": "<p>Un devoir coefficient 4 ne pèse pas autant qu'une interrogation coefficient 1. La moyenne "
+                 "pondérée en tient compte : chaque valeur compte autant de fois que son coefficient. Dans "
+                 "l'exemple, la note de 14 (coefficient 4) tire la moyenne vers le haut, et le 8 (coefficient 1) "
+                 "pèse peu : 13,3 au lieu de 12,25.</p>"
+                 "<p><strong>Comment lire la formule.</strong> SOMMEPROD(B2:B5;C2:C5) multiplie B2 par C2, B3 par "
+                 "C3, et ainsi de suite, puis additionne tous ces produits. On divise ensuite par SOMME(C2:C5), "
+                 "le total des coefficients. C'est exactement le calcul que l'on ferait à la main, sans colonne "
+                 "intermédiaire.</p>"
+                 "<p><strong>Pas seulement pour les notes.</strong> L'aide de Microsoft prend l'exemple d'un prix "
+                 "moyen : avec le prix unitaire de chaque commande dans une colonne et le nombre d'unités dans "
+                 "l'autre, la même formule donne le prix moyen réellement payé par unité. Elle sert aussi pour un "
+                 "taux moyen pondéré par les montants, ou une note de satisfaction pondérée par le nombre de "
+                 "réponses.</p>"
+                 "<p><strong>Des pourcentages comme poids.</strong> Si vos poids sont des pourcentages dont le "
+                 "total fait 100 %, la division par SOMME ne change rien, mais gardez-la : la formule reste juste "
+                 "le jour où le total ne fait plus exactement 100 %.</p>"
+                 "<p><strong>Pour aller plus loin.</strong> Pour la moyenne simple et la moyenne selon un critère, "
+                 "voyez <a href=\"/astuces/calculer-une-moyenne/\">calculer une moyenne dans Excel</a> ; pour la "
+                 "valeur du milieu, <a href=\"/astuces/mediane-difference-avec-moyenne/\">la médiane</a>.</p>",
+        "sheets": "<p>Dans Google Sheets en français, la même formule fonctionne : "
+                  "=SOMMEPROD(B2:B5;C2:C5)/SOMME(C2:C5). Google Sheets propose aussi une fonction dédiée, "
+                  "AVERAGE.WEIGHTED, qui garde son nom anglais dans l'aide en français : "
+                  "=AVERAGE.WEIGHTED(B2:B5;C2:C5), les valeurs d'abord, les pondérations ensuite. Cette fonction "
+                  "n'existe pas dans Excel.</p>",
+        "pieges": [
+            "Les deux plages doivent avoir la même taille (B2:B5 et C2:C5) : sinon SOMMEPROD renvoie l'erreur #VALEUR!.",
+            "Ne divisez pas par le nombre de lignes : on divise par la somme des coefficients, pas par le nombre de notes.",
+            "Une cellule de texte dans une des plages est comptée comme zéro par SOMMEPROD : une note saisie comme du texte disparaît du calcul sans message d'erreur.",
+            "Une note manquante dont le coefficient est rempli compte comme un zéro et fait baisser la moyenne : videz aussi le coefficient de cette ligne.",
+            "Si tous les coefficients sont vides ou nuls, la formule renvoie #DIV/0!.",
+        ],
+    },
+    {
         "slug": "figer-premiere-ligne",
         "titre": "Figer la première ligne dans Excel : garder les titres visibles quand on fait défiler",
         "court": "Figer la ligne de titres",
@@ -4140,34 +4267,6 @@ ASTUCES = [
             "RECHERCHEX n'existe pas dans Excel 2019 et les versions plus anciennes : la cellule affiche #NOM?. Dans ce cas, gardez RECHERCHEV ou INDEX et EQUIV.",
             "Les deux colonnes doivent avoir la même hauteur (A2:A100 et C2:C100), sinon la formule renvoie #VALEUR!.",
             "Un nombre stocké comme du texte ne correspond pas au même nombre stocké comme un nombre : vérifiez le format des deux côtés.",
-        ],
-    },
-    {
-        "slug": "liste-deroulante", "etapes_excel": True,
-        "titre": "Créer une liste déroulante dans une cellule",
-        "court": "Créer une liste déroulante",
-        "description": "Comment ajouter une liste déroulante dans Excel et dans Google Sheets pour limiter la saisie à "
-                       "quelques choix : étapes, source de la liste et erreurs fréquentes.",
-        "bref": "Dans Excel : onglet Données, Validation des données, Autoriser « Liste ». Dans Google Sheets : menu "
-                "Insertion, Menu déroulant.",
-        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2026-11-11",
-        "etapes": [
-            "Sélectionnez les cellules qui doivent proposer la liste.",
-            "Dans Excel, ouvrez l'onglet Données puis cliquez sur Validation des données.",
-            "Dans le champ Autoriser, choisissez Liste.",
-            "Dans le champ Source, tapez vos choix séparés par des points-virgules, ou sélectionnez une plage qui les contient.",
-            "Validez : une flèche apparaît à droite de la cellule quand vous cliquez dessus.",
-        ],
-        "formules": [("Payé;En attente;En retard", "À saisir dans le champ Source, sans signe égal.")],
-        "texte": "<p>Si la liste risque d'évoluer, écrivez plutôt vos choix dans une colonne à part, sur un autre "
-                 "onglet par exemple, et indiquez cette plage comme source. Vous n'aurez qu'à modifier la colonne "
-                 "pour mettre à jour toutes les listes.</p>",
-        "sheets": "<p>Dans Google Sheets, sélectionnez les cellules puis ouvrez le menu Insertion et choisissez Menu "
-                  "déroulant. Saisissez chaque choix dans le panneau qui s'ouvre à droite ; vous pouvez attribuer une "
-                  "couleur à chacun.</p>",
-        "pieges": [
-            "Une liste déroulante n'empêche pas de coller une autre valeur par-dessus : le collage remplace aussi la règle de validation.",
-            "Dans Excel en français, le séparateur des choix est le point-virgule, pas la virgule.",
         ],
     },
     {

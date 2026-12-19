@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculer une moyenne pondérée dans Excel avec SOMMEPROD (notes et coefficients) | Tableur Malin</title>
+<meta name="description" content="=SOMMEPROD(B2:B5;C2:C5)/SOMME(C2:C5) multiplie chaque note par son coefficient, additionne le tout, puis divise par le total des coefficients. Exemple chiffré, prix moyen pondéré, Google Sheets et pièges.">
+<link rel="canonical" href="https://tableurmalin.fr/astuces/moyenne-ponderee-sommeprod/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Tableur Malin">
+<meta property="og:title" content="Calculer une moyenne pondérée dans Excel avec SOMMEPROD (notes et coefficients) | Tableur Malin">
+<meta property="og:description" content="=SOMMEPROD(B2:B5;C2:C5)/SOMME(C2:C5) multiplie chaque note par son coefficient, additionne le tout, puis divise par le total des coefficients. Exemple chiffré, prix moyen pondéré, Google Sheets et pièges.">
+<meta property="og:url" content="https://tableurmalin.fr/astuces/moyenne-ponderee-sommeprod/">
+<meta property="og:locale" content="fr_FR">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Calculer une moyenne pondérée dans Excel avec SOMMEPROD (notes et coefficients)", "description": "=SOMMEPROD(B2:B5;C2:C5)/SOMME(C2:C5) multiplie chaque note par son coefficient, additionne le tout, puis divise par le total des coefficients. Exemple chiffré, prix moyen pondéré, Google Sheets et pièges.", "inLanguage": "fr", "datePublished": "2026-12-19", "dateModified": "2026-12-19", "mainEntityOfPage": "https://tableurmalin.fr/astuces/moyenne-ponderee-sommeprod/", "author": {"@type": "Organization", "name": "Tableur Malin", "url": "https://tableurmalin.fr/"}, "publisher": {"@type": "Organization", "name": "Tableur Malin"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "Calculer une moyenne pondérée dans Excel avec SOMMEPROD (notes et coefficients)", "inLanguage": "fr", "step": [{"@type": "HowToStep", "position": 1, "text": "Saisissez quatre notes en B2:B5, par exemple 12, 15, 8 et 14."}, {"@type": "HowToStep", "position": 2, "text": "Saisissez leurs coefficients juste à côté, en C2:C5 : 2, 3, 1 et 4."}, {"@type": "HowToStep", "position": 3, "text": "Dans une cellule vide, tapez =SOMMEPROD(B2:B5;C2:C5)/SOMME(C2:C5) puis validez avec Entrée."}, {"@type": "HowToStep", "position": 4, "text": "Excel affiche 13,3 : (12×2 + 15×3 + 8×1 + 14×4) = 133, divisé par 10, le total des coefficients."}, {"@type": "HowToStep", "position": 5, "text": "Pour comparer, tapez =MOYENNE(B2:B5) : vous obtenez 12,25, la moyenne simple, qui ignore les coefficients."}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://tableurmalin.fr/"}, {"@type": "ListItem", "position": 2, "name": "Astuces", "item": "https://tableurmalin.fr/astuces/"}, {"@type": "ListItem", "position": 3, "name": "Moyenne pondérée avec SOMMEPROD", "item": "https://tableurmalin.fr/astuces/moyenne-ponderee-sommeprod/"}]}</script>
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="barre">
+  <a class="marque" href="../../index.html"><span class="marque-cellule" aria-hidden="true"></span>Tableur Malin</a>
+  <nav aria-label="Navigation principale">
+    <a href="../../astuces/index.html">Astuces</a>
+    <a href="../../pack-modeles/index.html">Pack de modèles</a>
+  </nav>
+</header>
+<main id="contenu">
+<nav class="fil" aria-label="Fil d'Ariane"><a href="../../index.html">Accueil</a> / <a href="../index.html">Astuces</a></nav>
+<article class="fiche">
+<h1>Calculer une moyenne pondérée dans Excel avec SOMMEPROD (notes et coefficients)</h1>
+<p class="fiche-meta">Fonctionne dans Excel, Google Sheets. Niveau intermédiaire.</p>
+<p class="bref">Avec les notes en B2:B5 et les coefficients en C2:C5, tapez =SOMMEPROD(B2:B5;C2:C5)/SOMME(C2:C5). SOMMEPROD multiplie chaque note par son coefficient et additionne les résultats ; il reste à diviser par la somme des coefficients. La fonction MOYENNE, elle, donne le même poids à toutes les lignes.</p>
+<h2>Les étapes</h2><ol class="etapes"><li>Saisissez quatre notes en B2:B5, par exemple 12, 15, 8 et 14.</li><li>Saisissez leurs coefficients juste à côté, en C2:C5 : 2, 3, 1 et 4.</li><li>Dans une cellule vide, tapez =SOMMEPROD(B2:B5;C2:C5)/SOMME(C2:C5) puis validez avec <kbd>Entrée</kbd>.</li><li>Excel affiche 13,3 : (12×2 + 15×3 + 8×1 + 14×4) = 133, divisé par 10, le total des coefficients.</li><li>Pour comparer, tapez =MOYENNE(B2:B5) : vous obtenez 12,25, la moyenne simple, qui ignore les coefficients.</li></ol>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=SOMMEPROD(B2:B5;C2:C5)/SOMME(C2:C5)</code><button type="button" class="copier" data-copie="=SOMMEPROD(B2:B5;C2:C5)/SOMME(C2:C5)">Copier</button></div><figcaption>Moyenne des valeurs de B2:B5, pondérée par les coefficients de C2:C5.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=SOMMEPROD(B2:B5;C2:C5)</code><button type="button" class="copier" data-copie="=SOMMEPROD(B2:B5;C2:C5)">Copier</button></div><figcaption>Seulement le total des produits : 133 dans l&#x27;exemple.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=MOYENNE(B2:B5)</code><button type="button" class="copier" data-copie="=MOYENNE(B2:B5)">Copier</button></div><figcaption>Moyenne simple, pour comparer.</figcaption></figure>
+<h2>À savoir</h2><p>Un devoir coefficient 4 ne pèse pas autant qu'une interrogation coefficient 1. La moyenne pondérée en tient compte : chaque valeur compte autant de fois que son coefficient. Dans l'exemple, la note de 14 (coefficient 4) tire la moyenne vers le haut, et le 8 (coefficient 1) pèse peu : 13,3 au lieu de 12,25.</p><p><strong>Comment lire la formule.</strong> SOMMEPROD(B2:B5;C2:C5) multiplie B2 par C2, B3 par C3, et ainsi de suite, puis additionne tous ces produits. On divise ensuite par SOMME(C2:C5), le total des coefficients. C'est exactement le calcul que l'on ferait à la main, sans colonne intermédiaire.</p><p><strong>Pas seulement pour les notes.</strong> L'aide de Microsoft prend l'exemple d'un prix moyen : avec le prix unitaire de chaque commande dans une colonne et le nombre d'unités dans l'autre, la même formule donne le prix moyen réellement payé par unité. Elle sert aussi pour un taux moyen pondéré par les montants, ou une note de satisfaction pondérée par le nombre de réponses.</p><p><strong>Des pourcentages comme poids.</strong> Si vos poids sont des pourcentages dont le total fait 100 %, la division par SOMME ne change rien, mais gardez-la : la formule reste juste le jour où le total ne fait plus exactement 100 %.</p><p><strong>Pour aller plus loin.</strong> Pour la moyenne simple et la moyenne selon un critère, voyez <a href="/astuces/calculer-une-moyenne/">calculer une moyenne dans Excel</a> ; pour la valeur du milieu, <a href="/astuces/mediane-difference-avec-moyenne/">la médiane</a>.</p>
+<h2>Dans Google Sheets</h2><p>Dans Google Sheets en français, la même formule fonctionne : =SOMMEPROD(B2:B5;C2:C5)/SOMME(C2:C5). Google Sheets propose aussi une fonction dédiée, AVERAGE.WEIGHTED, qui garde son nom anglais dans l'aide en français : =AVERAGE.WEIGHTED(B2:B5;C2:C5), les valeurs d'abord, les pondérations ensuite. Cette fonction n'existe pas dans Excel.</p>
+<h2>Les pièges à éviter</h2><ul><li>Les deux plages doivent avoir la même taille (B2:B5 et C2:C5) : sinon SOMMEPROD renvoie l&#x27;erreur #VALEUR!.</li><li>Ne divisez pas par le nombre de lignes : on divise par la somme des coefficients, pas par le nombre de notes.</li><li>Une cellule de texte dans une des plages est comptée comme zéro par SOMMEPROD : une note saisie comme du texte disparaît du calcul sans message d&#x27;erreur.</li><li>Une note manquante dont le coefficient est rempli compte comme un zéro et fait baisser la moyenne : videz aussi le coefficient de cette ligne.</li><li>Si tous les coefficients sont vides ou nuls, la formule renvoie #DIV/0!.</li></ul>
+</article>
+<section><h2>D'autres astuces</h2><ol class="feuille" start="1">
+<li><span class="num" aria-hidden="true">1</span><a class="lien-astuce" href="../../astuces/liste-deroulante/index.html">Créer une liste déroulante dans Excel : limiter une cellule à quelques choix</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+<li><span class="num" aria-hidden="true">2</span><a class="lien-astuce" href="../../astuces/figer-premiere-ligne/index.html">Figer la première ligne dans Excel : garder les titres visibles quand on fait défiler</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+<li><span class="num" aria-hidden="true">3</span><a class="lien-astuce" href="../../astuces/mediane-difference-avec-moyenne/index.html">Calculer une médiane dans Excel avec MEDIANE (et la différence avec la moyenne)</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+</ol></section>
+<aside class="bande-pack">
+  <h2>Des tableaux déjà prêts, plutôt que de partir d'une feuille vide</h2>
+  <p>Le pack de modèles réunit vingt tableaux prêts à remplir (budget, factures, planning, stock, prêt, épargne), avec les formules
+  déjà en place. Il fonctionne dans Excel et dans Google Sheets.</p>
+  <a class="bouton" href="../../pack-modeles/index.html">Voir le contenu du pack</a>
+</aside>
+</main>
+<footer class="pied">
+  <p>Tableur Malin publie une astuce Excel ou Google Sheets par jour, en français.</p>
+  <p><a href="../../astuces/index.html">Toutes les astuces</a> <a href="../../pack-modeles/index.html">Pack de modèles</a>
+  <a href="../../mentions-legales/index.html">Mentions légales</a></p>
+  <p class="discret">Site indépendant, sans lien avec Microsoft ni Google. Excel et Google Sheets sont des marques
+  de leurs propriétaires respectifs.</p>
+</footer>
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>

@@ -51,7 +51,7 @@ Mode d'emploi pour la routine du jour :
 - [x] Mini-graphique dans une cellule (Sparkline) — graphique-sparkline
 - [x] Trier une liste du plus grand au plus petit en deux clics — trier-du-plus-grand-au-plus-petit
 - [x] Figer la première ligne (version vidéo de la page figer-premiere-ligne, enrichie et redatée le 18/12) — figer-premiere-ligne
-- [ ] Liste déroulante (version vidéo de la page liste-deroulante) (pack)
+- [x] Liste déroulante (version vidéo de la page liste-deroulante, enrichie et redatée le 19/12) (pack) — liste-deroulante
 - [ ] Supprimer les doublons (version vidéo de la page supprimer-les-doublons)
 - [ ] Bloquer une cellule avec F4 dans une formule (version vidéo de bloquer-cellule-formule-dollar-f4)
 - [x] Retour à la ligne dans une cellule Alt + Entrée (version vidéo) — retour-ligne-alt-entree
@@ -117,7 +117,7 @@ Mode d'emploi pour la routine du jour :
 - [x] MAX, MIN, GRANDE.VALEUR, PETITE.VALEUR — max-min-grande-valeur-petite-valeur
 - [x] RANG : classer des résultats — rang-classer-des-resultats
 - [x] MEDIANE et différence avec la moyenne — mediane-difference-avec-moyenne
-- [ ] Moyenne pondérée (SOMMEPROD)
+- [x] Moyenne pondérée (SOMMEPROD) — moyenne-ponderee-sommeprod
 - [ ] SI.CONDITIONS et SI.MULTIPLE
 - [ ] ET, OU dans une condition
 - [ ] UNIQUE, TRIER, FILTRE : les fonctions dynamiques
