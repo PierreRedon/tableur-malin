@@ -39,6 +39,126 @@ PACK_MODELES = [
 
 ASTUCES = [
     {
+        "slug": "supprimer-les-doublons", "etapes_excel": True,
+        "titre": "Supprimer les doublons dans Excel : nettoyer une liste en quelques clics",
+        "court": "Supprimer les doublons",
+        "description": "Cliquez dans la liste, puis onglet Données, Supprimer les doublons, cochez les colonnes à "
+                       "comparer et validez avec OK : Excel garde la première occurrence et supprime les lignes "
+                       "répétées. Étapes, choix des colonnes, fonction UNIQUE, Google Sheets et pièges.",
+        "bref": "Cliquez dans votre liste, ouvrez l'onglet Données et cliquez sur Supprimer les doublons. Cochez "
+                "les colonnes à comparer, puis validez avec OK : Excel conserve la première occurrence de chaque "
+                "ligne et supprime les suivantes. En cas d'erreur, Ctrl + Z annule tout de suite. Dans Google "
+                "Sheets : menu Données, Nettoyage des données, Supprimer les doublons.",
+        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2026-12-20",
+        "video": "supprimer-les-doublons",
+        "etapes": [
+            "Faites d'abord une copie de votre onglet ou de votre liste : la suppression est définitive une fois le fichier enregistré et fermé.",
+            "Cliquez dans une cellule de la liste, par exemple A2.",
+            "Ouvrez l'onglet Données, puis cliquez sur Supprimer les doublons (groupe Outils de données).",
+            "Cochez « Mes données ont des en-têtes » si la première ligne contient des titres, puis cochez les colonnes à comparer. Les boutons Sélectionner tout et Désélectionner tout évitent de cocher une à une.",
+            "Cliquez sur OK. Excel indique combien de valeurs en double ont été supprimées et combien de valeurs uniques restent.",
+            "Le résultat ne vous convient pas ? Appuyez tout de suite sur <kbd>Ctrl</kbd> + <kbd>Z</kbd> pour retrouver la liste d'origine.",
+        ],
+        "formules": [("=UNIQUE(A2:A100)",
+                      "Affiche la liste sans doublons dans une autre colonne, sans toucher aux données d'origine.")],
+        "texte": "<p>Un fichier clients fusionné, une liste d'adresses e-mail copiée deux fois, un export qui répète "
+                 "des lignes : les doublons faussent les totaux et les comptages. L'outil Supprimer les doublons "
+                 "les retire en une fois, sans formule.</p>"
+                 "<p><strong>Le choix des colonnes compte.</strong> Si vous cochez seulement la colonne E-mail, "
+                 "deux lignes avec le même e-mail sont des doublons, même si le reste diffère, et la ligne entière "
+                 "est supprimée. Si vous cochez toutes les colonnes, seules les lignes entièrement identiques sont "
+                 "supprimées. Dans tous les cas, c'est la première ligne rencontrée qui est conservée : triez la "
+                 "liste au préalable si vous voulez garder, par exemple, la ligne la plus récente.</p>"
+                 "<p><strong>Voir avant de supprimer.</strong> Pour vérifier ce qui va disparaître, commencez par "
+                 "<a href=\"/astuces/reperer-les-doublons/\">repérer les doublons en couleur</a> avec la mise en "
+                 "forme conditionnelle. Vous saurez ainsi si les doublons sont de vraies répétitions ou des "
+                 "homonymes à conserver.</p>"
+                 "<p><strong>Excel compare ce qui est affiché.</strong> D'après l'aide de Microsoft, la comparaison "
+                 "porte sur ce qui apparaît dans la cellule, pas sur la valeur enregistrée : une même date "
+                 "affichée « 08/03/2006 » dans une cellule et « 8 mars 2006 » dans une autre n'est pas vue comme "
+                 "un doublon. Harmonisez le format des colonnes avant de lancer l'outil.</p>"
+                 "<p><strong>Garder l'original intact.</strong> La fonction UNIQUE, disponible dans Excel 2021, "
+                 "Microsoft 365 et Google Sheets, affiche la liste sans doublons dans une autre colonne. Elle se "
+                 "met à jour quand la liste d'origine change, et rien n'est supprimé.</p>",
+        "sheets": "<p>Dans Google Sheets, sélectionnez la plage, ouvrez le menu Données, puis Nettoyage des données, "
+                  "et choisissez Supprimer les doublons. Indiquez si les données ont une ligne d'en-tête, cochez "
+                  "les colonnes à analyser, puis validez : un message annonce le nombre de lignes en double "
+                  "supprimées et le nombre de lignes uniques restantes. Les libellés exacts peuvent varier "
+                  "légèrement d'une version à l'autre.</p>",
+        "pieges": [
+            "« Dupont » et « Dupont » suivi d'un espace ne sont pas des doublons pour le tableur. Nettoyez d'abord les espaces avec la fonction SUPPRESPACE.",
+            "Ne cochez pas une seule colonne par habitude : avec la colonne Ville seule, Excel ne garderait qu'un client par ville.",
+            "Ctrl + Z ne fonctionne que tant que le classeur est ouvert : une fois le fichier enregistré puis fermé, les lignes supprimées sont perdues. Gardez une copie.",
+            "L'outil refuse de fonctionner sur des données en plan ou avec des sous-totaux : supprimez-les d'abord.",
+        ],
+    },
+    {
+        "slug": "si-conditions-si-multiple",
+        "titre": "SI.CONDITIONS et SI.MULTIPLE dans Excel : plusieurs conditions sans imbriquer les SI",
+        "court": "SI.CONDITIONS et SI.MULTIPLE",
+        "description": "=SI.CONDITIONS(A2>=16;\"Très bien\";A2>=14;\"Bien\";A2>=10;\"Passable\";VRAI;\"Insuffisant\") "
+                       "teste les conditions dans l'ordre et s'arrête à la première vraie. SI.MULTIPLE compare une "
+                       "valeur à une liste de cas. Exemples, valeur par défaut, Google Sheets et pièges.",
+        "bref": "SI.CONDITIONS remplace les SI imbriqués : =SI.CONDITIONS(A2>=16;\"Très bien\";A2>=14;\"Bien\";"
+                "A2>=10;\"Passable\";VRAI;\"Insuffisant\"). Excel lit les conditions de gauche à droite et renvoie "
+                "le résultat de la première qui est vraie ; le VRAI final sert de « sinon ». SI.MULTIPLE, elle, "
+                "compare une valeur à une liste de cas précis. Les deux existent depuis Excel 2019.",
+        "outils": "Excel, Google Sheets", "niveau": "Intermédiaire", "date": "2026-12-20",
+        "etapes": [
+            "Saisissez une note sur 20 en A2, par exemple 15.",
+            "En B2, tapez =SI.CONDITIONS(A2>=16;\"Très bien\";A2>=14;\"Bien\";A2>=10;\"Passable\";VRAI;\"Insuffisant\") puis validez avec <kbd>Entrée</kbd>.",
+            "Excel affiche Bien : 15 n'atteint pas 16, mais dépasse 14, et la lecture s'arrête là.",
+            "Remplacez 15 par 7 : aucune des trois premières conditions n'est vraie, c'est le VRAI final qui répond et la cellule affiche Insuffisant.",
+            "Pour un choix parmi des valeurs exactes, essayez SI.MULTIPLE : avec un code 1, 2 ou 3 en A2, =SI.MULTIPLE(A2;1;\"Or\";2;\"Argent\";3;\"Bronze\";\"Hors podium\").",
+        ],
+        "formules": [
+            ("=SI.CONDITIONS(A2>=16;\"Très bien\";A2>=14;\"Bien\";A2>=10;\"Passable\";VRAI;\"Insuffisant\")",
+             "Plusieurs seuils testés dans l'ordre ; VRAI en dernier sert de cas par défaut."),
+            ("=SI.MULTIPLE(A2;1;\"Or\";2;\"Argent\";3;\"Bronze\";\"Hors podium\")",
+             "Compare A2 à 1, 2 puis 3 ; le dernier argument, seul, est la valeur par défaut."),
+            ("=SI.MULTIPLE(JOURSEM(A2;2);6;\"Samedi\";7;\"Dimanche\";\"Semaine\")",
+             "Avec une date en A2 : Samedi, Dimanche, ou Semaine pour les cinq autres jours."),
+        ],
+        "texte": "<p>Avec la <a href=\"/astuces/fonction-si/\">fonction SI</a>, chaque cas supplémentaire oblige à "
+                 "glisser un SI dans le précédent, et la formule se termine par une rangée de parenthèses où l'on "
+                 "se perd vite. SI.CONDITIONS écrit la même chose à plat : une condition, son résultat, la "
+                 "condition suivante, son résultat, et une seule parenthèse à la fin.</p>"
+                 "<p><strong>L'ordre des conditions est décisif.</strong> Excel s'arrête à la première condition "
+                 "vraie. Avec des seuils, commencez donc par le plus exigeant : si A2>=10 était placé en premier, "
+                 "une note de 18 afficherait Passable, puisque 18 dépasse aussi 10.</p>"
+                 "<p><strong>Prévoir le cas « sinon ».</strong> SI.CONDITIONS n'a pas d'argument « sinon ». "
+                 "L'aide de Microsoft indique la marche à suivre : saisir VRAI comme dernière condition, suivie du "
+                 "résultat par défaut. Sans cela, quand aucune condition n'est vraie, la fonction renvoie l'erreur "
+                 "#N/A.</p>"
+                 "<p><strong>SI.MULTIPLE, pour des valeurs exactes.</strong> SI.MULTIPLE ne teste pas des "
+                 "comparaisons comme « supérieur à » : elle prend une valeur et la compare à une liste de cas, "
+                 "valeur puis résultat. Le dernier argument, s'il est seul, est renvoyé quand rien ne correspond ; "
+                 "s'il manque, la fonction renvoie #N/A. Elle convient bien pour traduire un code en libellé.</p>"
+                 "<p><strong>Laquelle choisir ?</strong> Des seuils ou des conditions différentes d'un cas à "
+                 "l'autre : SI.CONDITIONS. Une même cellule comparée à des valeurs précises : SI.MULTIPLE, plus "
+                 "courte puisque la cellule n'est écrite qu'une fois. Au-delà de cinq ou six cas, un petit tableau "
+                 "de correspondance avec <a href=\"/astuces/recherchex-remplacer-recherchev/\">RECHERCHEX</a> ou "
+                 "<a href=\"/astuces/recherchev/\">RECHERCHEV</a> est plus facile à tenir à jour qu'une longue "
+                 "formule.</p>"
+                 "<p><strong>Versions.</strong> D'après l'aide de Microsoft, les deux fonctions sont disponibles "
+                 "dans Excel 2019, 2021, 2024, Microsoft 365 et Excel pour le web. SI.CONDITIONS accepte jusqu'à "
+                 "127 conditions et SI.MULTIPLE jusqu'à 126 paires valeur et résultat, bien plus qu'il n'est "
+                 "raisonnable d'en écrire.</p>",
+        "sheets": "<p>Google Sheets propose les deux fonctions. L'aide de Google en français nomme la première "
+                  "SI.CONDITIONS, avec la même syntaxe : =SI.CONDITIONS(A2>=16;\"Très bien\";A2>=14;\"Bien\";VRAI;"
+                  "\"Autre\"). La seconde correspond à la fonction que l'aide de Google appelle SWITCH : "
+                  "=SWITCH(A2;1;\"Or\";2;\"Argent\";3;\"Bronze\";\"Hors podium\"). Nous n'avons pas pu "
+                  "confirmer son nom dans l'interface en français : si SWITCH n'est pas reconnu dans votre "
+                  "feuille, essayez SI.MULTIPLE, et inversement IFS à la place de SI.CONDITIONS.</p>",
+        "pieges": [
+            "Dans Excel 2016 et les versions plus anciennes, ces fonctions n'existent pas : la cellule affiche #NOM?. Revenez alors à des SI imbriqués.",
+            "Sans VRAI en dernière condition (ou sans valeur par défaut dans SI.MULTIPLE), une valeur imprévue donne #N/A.",
+            "Avec des seuils, placez toujours la condition la plus restrictive en premier : la lecture s'arrête à la première condition vraie.",
+            "Chaque condition de SI.CONDITIONS doit être suivie de son résultat : s'il en manque un, Excel signale que vous avez entré trop peu d'arguments.",
+            "SI.MULTIPLE ne compare que des égalités : pour « supérieur à » ou « inférieur à », utilisez SI.CONDITIONS.",
+        ],
+    },
+    {
         "slug": "liste-deroulante", "etapes_excel": True,
         "titre": "Créer une liste déroulante dans Excel : limiter une cellule à quelques choix",
         "court": "Créer une liste déroulante",
@@ -4267,36 +4387,6 @@ ASTUCES = [
             "RECHERCHEX n'existe pas dans Excel 2019 et les versions plus anciennes : la cellule affiche #NOM?. Dans ce cas, gardez RECHERCHEV ou INDEX et EQUIV.",
             "Les deux colonnes doivent avoir la même hauteur (A2:A100 et C2:C100), sinon la formule renvoie #VALEUR!.",
             "Un nombre stocké comme du texte ne correspond pas au même nombre stocké comme un nombre : vérifiez le format des deux côtés.",
-        ],
-    },
-    {
-        "slug": "supprimer-les-doublons", "etapes_excel": True,
-        "titre": "Supprimer les doublons d'une liste en deux clics",
-        "court": "Supprimer les doublons",
-        "description": "Supprimer les lignes en double dans Excel et Google Sheets avec l'outil intégré, ou obtenir une "
-                       "liste sans doublons qui se met à jour avec la fonction UNIQUE.",
-        "bref": "Dans Excel : onglet Données, Supprimer les doublons. Dans Google Sheets : menu Données, Nettoyage des "
-                "données, Supprimer les doublons.",
-        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2026-11-11",
-        "etapes": [
-            "Faites une copie de votre onglet : la suppression est définitive une fois le fichier enregistré.",
-            "Cliquez dans votre tableau.",
-            "Dans Excel, ouvrez l'onglet Données et cliquez sur Supprimer les doublons.",
-            "Cochez « Mes données ont des en-têtes » si la première ligne contient des titres, puis choisissez les colonnes à comparer.",
-            "Validez. Excel indique combien de lignes ont été supprimées et combien il en reste.",
-        ],
-        "formules": [("=UNIQUE(A2:A100)",
-                      "Affiche la liste sans doublons dans une autre colonne, sans toucher aux données d'origine.")],
-        "texte": "<p>Le choix des colonnes compte. Si vous cochez seulement la colonne E-mail, deux lignes avec le même "
-                 "e-mail sont des doublons, même si le reste diffère. Si vous cochez toutes les colonnes, seules les "
-                 "lignes entièrement identiques sont supprimées. Dans tous les cas, c'est la première ligne "
-                 "rencontrée qui est conservée.</p>"
-                 "<p>La fonction UNIQUE est disponible dans Excel 2021, Microsoft 365 et Google Sheets. Elle se met à "
-                 "jour quand la liste d'origine change.</p>",
-        "sheets": "<p>Dans Google Sheets, sélectionnez la plage, ouvrez le menu Données, puis Nettoyage des données, "
-                  "et choisissez Supprimer les doublons.</p>",
-        "pieges": [
-            "« Dupont » et « Dupont » suivi d'un espace ne sont pas des doublons pour le tableur. Nettoyez d'abord les espaces avec la fonction SUPPRESPACE.",
         ],
     },
     {

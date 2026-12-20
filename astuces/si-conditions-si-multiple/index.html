@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SI.CONDITIONS et SI.MULTIPLE dans Excel : plusieurs conditions sans imbriquer les SI | Tableur Malin</title>
+<meta name="description" content="=SI.CONDITIONS(A2&gt;=16;&quot;Très bien&quot;;A2&gt;=14;&quot;Bien&quot;;A2&gt;=10;&quot;Passable&quot;;VRAI;&quot;Insuffisant&quot;) teste les conditions dans l&#x27;ordre et s&#x27;arrête à la première vraie. SI.MULTIPLE compare une valeur à une liste de cas. Exemples, valeur par défaut, Google Sheets et pièges.">
+<link rel="canonical" href="https://tableurmalin.fr/astuces/si-conditions-si-multiple/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Tableur Malin">
+<meta property="og:title" content="SI.CONDITIONS et SI.MULTIPLE dans Excel : plusieurs conditions sans imbriquer les SI | Tableur Malin">
+<meta property="og:description" content="=SI.CONDITIONS(A2&gt;=16;&quot;Très bien&quot;;A2&gt;=14;&quot;Bien&quot;;A2&gt;=10;&quot;Passable&quot;;VRAI;&quot;Insuffisant&quot;) teste les conditions dans l&#x27;ordre et s&#x27;arrête à la première vraie. SI.MULTIPLE compare une valeur à une liste de cas. Exemples, valeur par défaut, Google Sheets et pièges.">
+<meta property="og:url" content="https://tableurmalin.fr/astuces/si-conditions-si-multiple/">
+<meta property="og:locale" content="fr_FR">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "SI.CONDITIONS et SI.MULTIPLE dans Excel : plusieurs conditions sans imbriquer les SI", "description": "=SI.CONDITIONS(A2>=16;\"Très bien\";A2>=14;\"Bien\";A2>=10;\"Passable\";VRAI;\"Insuffisant\") teste les conditions dans l'ordre et s'arrête à la première vraie. SI.MULTIPLE compare une valeur à une liste de cas. Exemples, valeur par défaut, Google Sheets et pièges.", "inLanguage": "fr", "datePublished": "2026-12-20", "dateModified": "2026-12-20", "mainEntityOfPage": "https://tableurmalin.fr/astuces/si-conditions-si-multiple/", "author": {"@type": "Organization", "name": "Tableur Malin", "url": "https://tableurmalin.fr/"}, "publisher": {"@type": "Organization", "name": "Tableur Malin"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "SI.CONDITIONS et SI.MULTIPLE dans Excel : plusieurs conditions sans imbriquer les SI", "inLanguage": "fr", "step": [{"@type": "HowToStep", "position": 1, "text": "Saisissez une note sur 20 en A2, par exemple 15."}, {"@type": "HowToStep", "position": 2, "text": "En B2, tapez =SI.CONDITIONS(A2>=16;\"Très bien\";A2>=14;\"Bien\";A2>=10;\"Passable\";VRAI;\"Insuffisant\") puis validez avec Entrée."}, {"@type": "HowToStep", "position": 3, "text": "Excel affiche Bien : 15 n'atteint pas 16, mais dépasse 14, et la lecture s'arrête là."}, {"@type": "HowToStep", "position": 4, "text": "Remplacez 15 par 7 : aucune des trois premières conditions n'est vraie, c'est le VRAI final qui répond et la cellule affiche Insuffisant."}, {"@type": "HowToStep", "position": 5, "text": "Pour un choix parmi des valeurs exactes, essayez SI.MULTIPLE : avec un code 1, 2 ou 3 en A2, =SI.MULTIPLE(A2;1;\"Or\";2;\"Argent\";3;\"Bronze\";\"Hors podium\")."}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://tableurmalin.fr/"}, {"@type": "ListItem", "position": 2, "name": "Astuces", "item": "https://tableurmalin.fr/astuces/"}, {"@type": "ListItem", "position": 3, "name": "SI.CONDITIONS et SI.MULTIPLE", "item": "https://tableurmalin.fr/astuces/si-conditions-si-multiple/"}]}</script>
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="barre">
+  <a class="marque" href="../../index.html"><span class="marque-cellule" aria-hidden="true"></span>Tableur Malin</a>
+  <nav aria-label="Navigation principale">
+    <a href="../../astuces/index.html">Astuces</a>
+    <a href="../../pack-modeles/index.html">Pack de modèles</a>
+  </nav>
+</header>
+<main id="contenu">
+<nav class="fil" aria-label="Fil d'Ariane"><a href="../../index.html">Accueil</a> / <a href="../index.html">Astuces</a></nav>
+<article class="fiche">
+<h1>SI.CONDITIONS et SI.MULTIPLE dans Excel : plusieurs conditions sans imbriquer les SI</h1>
+<p class="fiche-meta">Fonctionne dans Excel, Google Sheets. Niveau intermédiaire.</p>
+<p class="bref">SI.CONDITIONS remplace les SI imbriqués : =SI.CONDITIONS(A2&gt;=16;&quot;Très bien&quot;;A2&gt;=14;&quot;Bien&quot;;A2&gt;=10;&quot;Passable&quot;;VRAI;&quot;Insuffisant&quot;). Excel lit les conditions de gauche à droite et renvoie le résultat de la première qui est vraie ; le VRAI final sert de « sinon ». SI.MULTIPLE, elle, compare une valeur à une liste de cas précis. Les deux existent depuis Excel 2019.</p>
+<h2>Les étapes</h2><ol class="etapes"><li>Saisissez une note sur 20 en A2, par exemple 15.</li><li>En B2, tapez =SI.CONDITIONS(A2>=16;"Très bien";A2>=14;"Bien";A2>=10;"Passable";VRAI;"Insuffisant") puis validez avec <kbd>Entrée</kbd>.</li><li>Excel affiche Bien : 15 n'atteint pas 16, mais dépasse 14, et la lecture s'arrête là.</li><li>Remplacez 15 par 7 : aucune des trois premières conditions n'est vraie, c'est le VRAI final qui répond et la cellule affiche Insuffisant.</li><li>Pour un choix parmi des valeurs exactes, essayez SI.MULTIPLE : avec un code 1, 2 ou 3 en A2, =SI.MULTIPLE(A2;1;"Or";2;"Argent";3;"Bronze";"Hors podium").</li></ol>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=SI.CONDITIONS(A2&gt;=16;&quot;Très bien&quot;;A2&gt;=14;&quot;Bien&quot;;A2&gt;=10;&quot;Passable&quot;;VRAI;&quot;Insuffisant&quot;)</code><button type="button" class="copier" data-copie="=SI.CONDITIONS(A2&gt;=16;&quot;Très bien&quot;;A2&gt;=14;&quot;Bien&quot;;A2&gt;=10;&quot;Passable&quot;;VRAI;&quot;Insuffisant&quot;)">Copier</button></div><figcaption>Plusieurs seuils testés dans l&#x27;ordre ; VRAI en dernier sert de cas par défaut.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=SI.MULTIPLE(A2;1;&quot;Or&quot;;2;&quot;Argent&quot;;3;&quot;Bronze&quot;;&quot;Hors podium&quot;)</code><button type="button" class="copier" data-copie="=SI.MULTIPLE(A2;1;&quot;Or&quot;;2;&quot;Argent&quot;;3;&quot;Bronze&quot;;&quot;Hors podium&quot;)">Copier</button></div><figcaption>Compare A2 à 1, 2 puis 3 ; le dernier argument, seul, est la valeur par défaut.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=SI.MULTIPLE(JOURSEM(A2;2);6;&quot;Samedi&quot;;7;&quot;Dimanche&quot;;&quot;Semaine&quot;)</code><button type="button" class="copier" data-copie="=SI.MULTIPLE(JOURSEM(A2;2);6;&quot;Samedi&quot;;7;&quot;Dimanche&quot;;&quot;Semaine&quot;)">Copier</button></div><figcaption>Avec une date en A2 : Samedi, Dimanche, ou Semaine pour les cinq autres jours.</figcaption></figure>
+<h2>À savoir</h2><p>Avec la <a href="/astuces/fonction-si/">fonction SI</a>, chaque cas supplémentaire oblige à glisser un SI dans le précédent, et la formule se termine par une rangée de parenthèses où l'on se perd vite. SI.CONDITIONS écrit la même chose à plat : une condition, son résultat, la condition suivante, son résultat, et une seule parenthèse à la fin.</p><p><strong>L'ordre des conditions est décisif.</strong> Excel s'arrête à la première condition vraie. Avec des seuils, commencez donc par le plus exigeant : si A2>=10 était placé en premier, une note de 18 afficherait Passable, puisque 18 dépasse aussi 10.</p><p><strong>Prévoir le cas « sinon ».</strong> SI.CONDITIONS n'a pas d'argument « sinon ». L'aide de Microsoft indique la marche à suivre : saisir VRAI comme dernière condition, suivie du résultat par défaut. Sans cela, quand aucune condition n'est vraie, la fonction renvoie l'erreur #N/A.</p><p><strong>SI.MULTIPLE, pour des valeurs exactes.</strong> SI.MULTIPLE ne teste pas des comparaisons comme « supérieur à » : elle prend une valeur et la compare à une liste de cas, valeur puis résultat. Le dernier argument, s'il est seul, est renvoyé quand rien ne correspond ; s'il manque, la fonction renvoie #N/A. Elle convient bien pour traduire un code en libellé.</p><p><strong>Laquelle choisir ?</strong> Des seuils ou des conditions différentes d'un cas à l'autre : SI.CONDITIONS. Une même cellule comparée à des valeurs précises : SI.MULTIPLE, plus courte puisque la cellule n'est écrite qu'une fois. Au-delà de cinq ou six cas, un petit tableau de correspondance avec <a href="/astuces/recherchex-remplacer-recherchev/">RECHERCHEX</a> ou <a href="/astuces/recherchev/">RECHERCHEV</a> est plus facile à tenir à jour qu'une longue formule.</p><p><strong>Versions.</strong> D'après l'aide de Microsoft, les deux fonctions sont disponibles dans Excel 2019, 2021, 2024, Microsoft 365 et Excel pour le web. SI.CONDITIONS accepte jusqu'à 127 conditions et SI.MULTIPLE jusqu'à 126 paires valeur et résultat, bien plus qu'il n'est raisonnable d'en écrire.</p>
+<h2>Dans Google Sheets</h2><p>Google Sheets propose les deux fonctions. L'aide de Google en français nomme la première SI.CONDITIONS, avec la même syntaxe : =SI.CONDITIONS(A2>=16;"Très bien";A2>=14;"Bien";VRAI;"Autre"). La seconde correspond à la fonction que l'aide de Google appelle SWITCH : =SWITCH(A2;1;"Or";2;"Argent";3;"Bronze";"Hors podium"). Nous n'avons pas pu confirmer son nom dans l'interface en français : si SWITCH n'est pas reconnu dans votre feuille, essayez SI.MULTIPLE, et inversement IFS à la place de SI.CONDITIONS.</p>
+<h2>Les pièges à éviter</h2><ul><li>Dans Excel 2016 et les versions plus anciennes, ces fonctions n&#x27;existent pas : la cellule affiche #NOM?. Revenez alors à des SI imbriqués.</li><li>Sans VRAI en dernière condition (ou sans valeur par défaut dans SI.MULTIPLE), une valeur imprévue donne #N/A.</li><li>Avec des seuils, placez toujours la condition la plus restrictive en premier : la lecture s&#x27;arrête à la première condition vraie.</li><li>Chaque condition de SI.CONDITIONS doit être suivie de son résultat : s&#x27;il en manque un, Excel signale que vous avez entré trop peu d&#x27;arguments.</li><li>SI.MULTIPLE ne compare que des égalités : pour « supérieur à » ou « inférieur à », utilisez SI.CONDITIONS.</li></ul>
+</article>
+<section><h2>D'autres astuces</h2><ol class="feuille" start="1">
+<li><span class="num" aria-hidden="true">1</span><a class="lien-astuce" href="../../astuces/supprimer-les-doublons/index.html">Supprimer les doublons dans Excel : nettoyer une liste en quelques clics</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+<li><span class="num" aria-hidden="true">2</span><a class="lien-astuce" href="../../astuces/liste-deroulante/index.html">Créer une liste déroulante dans Excel : limiter une cellule à quelques choix</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+<li><span class="num" aria-hidden="true">3</span><a class="lien-astuce" href="../../astuces/moyenne-ponderee-sommeprod/index.html">Calculer une moyenne pondérée dans Excel avec SOMMEPROD (notes et coefficients)</a><span class="meta">Excel, Google Sheets</span><span class="meta">Intermédiaire</span></li>
+</ol></section>
+<aside class="bande-pack">
+  <h2>Des tableaux déjà prêts, plutôt que de partir d'une feuille vide</h2>
+  <p>Le pack de modèles réunit vingt tableaux prêts à remplir (budget, factures, planning, stock, prêt, épargne), avec les formules
+  déjà en place. Il fonctionne dans Excel et dans Google Sheets.</p>
+  <a class="bouton" href="../../pack-modeles/index.html">Voir le contenu du pack</a>
+</aside>
+</main>
+<footer class="pied">
+  <p>Tableur Malin publie une astuce Excel ou Google Sheets par jour, en français.</p>
+  <p><a href="../../astuces/index.html">Toutes les astuces</a> <a href="../../pack-modeles/index.html">Pack de modèles</a>
+  <a href="../../mentions-legales/index.html">Mentions légales</a></p>
+  <p class="discret">Site indépendant, sans lien avec Microsoft ni Google. Excel et Google Sheets sont des marques
+  de leurs propriétaires respectifs.</p>
+</footer>
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>
