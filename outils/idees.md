@@ -53,7 +53,7 @@ Mode d'emploi pour la routine du jour :
 - [x] Figer la première ligne (version vidéo de la page figer-premiere-ligne, enrichie et redatée le 18/12) — figer-premiere-ligne
 - [x] Liste déroulante (version vidéo de la page liste-deroulante, enrichie et redatée le 19/12) (pack) — liste-deroulante
 - [x] Supprimer les doublons (version vidéo de la page supprimer-les-doublons, enrichie et redatée le 20/12) — supprimer-les-doublons
-- [ ] Bloquer une cellule avec F4 dans une formule (version vidéo de bloquer-cellule-formule-dollar-f4)
+- [x] Bloquer une cellule avec F4 dans une formule (version vidéo de la page bloquer-cellule-formule-dollar-f4, enrichie et redatée le 21/12) — bloquer-cellule-formule-dollar-f4
 - [x] Retour à la ligne dans une cellule Alt + Entrée (version vidéo) — retour-ligne-alt-entree
 - [ ] Séparer une colonne en deux (Données, Convertir)
 - [ ] Analyse rapide (Ctrl + Q) : totaux et graphiques proposés
@@ -119,7 +119,7 @@ Mode d'emploi pour la routine du jour :
 - [x] MEDIANE et différence avec la moyenne — mediane-difference-avec-moyenne
 - [x] Moyenne pondérée (SOMMEPROD) — moyenne-ponderee-sommeprod
 - [x] SI.CONDITIONS et SI.MULTIPLE — si-conditions-si-multiple
-- [ ] ET, OU dans une condition
+- [x] ET, OU dans une condition — et-ou-dans-une-condition
 - [ ] UNIQUE, TRIER, FILTRE : les fonctions dynamiques
 - [ ] JOINDRE.TEXTE : assembler une liste avec un séparateur
 - [ ] FRACTIONNER.TEXTE / SPLIT : couper un texte

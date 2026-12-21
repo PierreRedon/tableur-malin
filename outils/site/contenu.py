@@ -39,6 +39,125 @@ PACK_MODELES = [
 
 ASTUCES = [
     {
+        "slug": "bloquer-cellule-formule-dollar-f4", "etapes_excel": True,
+        "titre": "Bloquer une cellule dans une formule Excel avec F4 et le signe $",
+        "court": "Bloquer une cellule avec $ (F4)",
+        "description": "Dans la formule, cliquez sur la référence à bloquer et appuyez sur F4 : B1 devient $B$1 et ne "
+                       "se décale plus quand vous recopiez la formule. Étapes, références absolues, relatives et "
+                       "mixtes, Google Sheets et pièges.",
+        "bref": "Dans la barre de formule, cliquez sur la référence à bloquer, par exemple B1, puis appuyez sur F4 : "
+                "elle devient $B$1. Quand vous recopiez la formule, cette cellule ne bouge plus, alors que les "
+                "autres références continuent de suivre la recopie. Vous pouvez aussi taper les deux signes $ à la "
+                "main. La touche F4 fait la même chose dans Google Sheets.",
+        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2026-12-21",
+        "video": "bloquer-cellule-formule-dollar-f4",
+        "etapes": [
+            "Saisissez le taux une seule fois, par exemple 20 % en B1, et vos prix à partir de A3.",
+            "En B3, tapez la formule normalement : =A3*B1.",
+            "Dans la barre de formule, cliquez sur la référence à bloquer, ici B1 (le curseur peut être dedans ou juste après).",
+            "Appuyez sur <kbd>F4</kbd> : B1 devient $B$1. Vous pouvez aussi taper les deux signes $ à la main.",
+            "Validez avec <kbd>Entrée</kbd>, puis recopiez la formule vers le bas avec la poignée de recopie, le petit carré en bas à droite de la cellule.",
+            "Cliquez sur la dernière cellule pour vérifier : A3 est devenu A6, mais $B$1 est resté $B$1.",
+        ],
+        "formules": [("=A3*$B$1", "A3 suit la recopie ligne après ligne ; $B$1 désigne toujours la même cellule."),
+                     ("=$A3*B$2", "Référence mixte : colonne A bloquée d'un côté, ligne 2 bloquée de l'autre, pour un tableau à double entrée.")],
+        "texte": "<p>Un taux de TVA, un taux de change, un pourcentage de remise : on le saisit une seule fois, dans "
+                 "une cellule à part, et toutes les formules doivent s'y reporter. Or, par défaut, une référence est "
+                 "relative : quand on recopie la formule d'une ligne vers le bas, toutes ses références descendent "
+                 "d'une ligne avec elle. =A3*B1 devient =A4*B2, puis =A5*B3, et le taux n'est plus au rendez-vous : "
+                 "les résultats sont faux, ou la cellule affiche une erreur comme "
+                 "<a href=\"/astuces/comprendre-les-erreurs-excel/\">#VALEUR!</a> si elle tombe sur du texte.</p>"
+                 "<p><strong>Ce que fait le signe $.</strong> Placé devant la lettre, il bloque la colonne ; placé "
+                 "devant le chiffre, il bloque la ligne. Avec les deux, la référence est dite absolue : $B$1 "
+                 "désigne toujours la cellule B1, où que la formule soit recopiée.</p>"
+                 "<p><strong>F4 fait défiler les quatre formes.</strong> Chaque appui sur F4 passe au type suivant : "
+                 "$B$1 (tout est bloqué), B$1 (seule la ligne est bloquée), $B1 (seule la colonne est bloquée), "
+                 "puis de nouveau B1. Les deux formes intermédiaires, dites mixtes, servent surtout dans les "
+                 "tableaux à double entrée, par exemple une table de multiplication ou une grille de prix selon "
+                 "la quantité et la remise.</p>"
+                 "<p><strong>Sur une formule déjà écrite.</strong> Inutile de tout retaper : sélectionnez la "
+                 "cellule, cliquez sur la référence dans la barre de formule, appuyez sur F4, puis validez et "
+                 "recopiez de nouveau. Pour recopier rapidement jusqu'en bas de la liste, voyez "
+                 "<a href=\"/astuces/recopier-formule-double-clic/\">le double-clic sur la poignée de recopie</a>.</p>"
+                 "<p><strong>F4 a deux rôles.</strong> Pendant la saisie ou la modification d'une formule, F4 "
+                 "ajoute les signes $. En dehors d'une formule, la même touche "
+                 "<a href=\"/astuces/repeter-derniere-action-f4/\">répète la dernière action</a>.</p>",
+        "sheets": "<p>Le signe $ fonctionne exactement de la même façon dans Google Sheets. D'après la liste des "
+                  "raccourcis publiée par Google, la touche F4 y bascule aussi entre références absolues et "
+                  "relatives pendant la saisie d'une formule ; sur Mac, le raccourci indiqué est Fn + F4.</p>",
+        "pieges": [
+            "Le signe $ n'a aucun rapport avec la monnaie et ne change pas le résultat de la formule : il agit seulement au moment de la recopie.",
+            "Sur beaucoup d'ordinateurs portables, F4 règle d'abord le son ou la luminosité : essayez alors Fn + F4.",
+            "F4 n'ajoute les $ que si vous êtes en train de modifier la formule, le curseur placé sur la référence. Sinon, la touche répète votre dernière action.",
+            "Un appui de trop et vous obtenez B$1 ou $B1 : continuez d'appuyer sur F4 jusqu'à retrouver $B$1.",
+            "Bloquer une cellule dans une formule ne la protège pas contre la modification : pour cela, il faut passer par la protection de la feuille.",
+        ],
+    },
+    {
+        "slug": "et-ou-dans-une-condition",
+        "titre": "ET et OU dans Excel : tester plusieurs conditions dans une formule SI",
+        "court": "ET, OU dans une condition",
+        "description": "=SI(ET(B2>=10;C2>=10);\"Admis\";\"Refusé\") exige que toutes les conditions soient vraies ; "
+                       "avec OU, une seule suffit. Syntaxe, exemples, combinaison de ET et OU, Google Sheets et pièges.",
+        "bref": "Placez ET ou OU à l'intérieur de SI, à la place de la condition : "
+                "=SI(ET(B2>=10;C2>=10);\"Admis\";\"Refusé\") affiche Admis seulement si les deux notes atteignent 10. "
+                "Avec OU à la place de ET, une seule des deux suffit. Les conditions sont séparées par des "
+                "points-virgules, et vous pouvez en mettre plus de deux.",
+        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2026-12-21",
+        "etapes": [
+            "Saisissez deux notes sur 20 : par exemple 12 en B2 et 8 en C2.",
+            "En D2, tapez =SI(ET(B2>=10;C2>=10);\"Admis\";\"Refusé\") puis validez avec <kbd>Entrée</kbd>.",
+            "La cellule affiche Refusé : la première note atteint 10, mais pas la seconde, et ET exige les deux.",
+            "Remplacez ET par OU dans la formule : =SI(OU(B2>=10;C2>=10);\"Admis\";\"Refusé\"). La cellule affiche Admis, car une seule condition vraie suffit.",
+            "Recopiez la formule vers le bas pour l'appliquer aux autres lignes.",
+        ],
+        "formules": [
+            ("=SI(ET(B2>=10;C2>=10);\"Admis\";\"Refusé\")",
+             "Admis seulement si les deux conditions sont vraies."),
+            ("=SI(OU(B2>=10;C2>=10);\"Admis\";\"Refusé\")",
+             "Admis dès qu'une des deux conditions est vraie."),
+            ("=SI(ET(B2>=10;B2<=20);\"Dans la plage\";\"Hors plage\")",
+             "Vérifie qu'une valeur est comprise entre deux bornes."),
+            ("=SI(ET(C2>=100;OU(B2=\"Paris\";B2=\"Lyon\"));\"Livraison offerte\";\"\")",
+             "ET et OU combinés : montant d'au moins 100, et ville égale à Paris ou à Lyon."),
+        ],
+        "texte": "<p>La <a href=\"/astuces/fonction-si/\">fonction SI</a> ne teste qu'une condition. Dès qu'il en "
+                 "faut deux, « la note d'écrit ET la note d'oral », « un client de Paris OU de Lyon », on confie le "
+                 "test à ET ou à OU, et on place cette fonction dans SI, à l'endroit de la condition.</p>"
+                 "<p><strong>ET : toutes les conditions.</strong> D'après l'aide de Microsoft, ET renvoie VRAI si "
+                 "tous ses arguments sont vrais. Il suffit donc d'une seule condition fausse pour que le résultat "
+                 "soit FAUX.</p>"
+                 "<p><strong>OU : au moins une.</strong> OU renvoie VRAI si au moins un argument est vrai. Le "
+                 "résultat n'est FAUX que si toutes les conditions sont fausses. Attention, ce OU n'est pas "
+                 "exclusif : si les deux conditions sont vraies, le résultat est VRAI aussi.</p>"
+                 "<p><strong>Seules, elles répondent VRAI ou FAUX.</strong> Tapez =ET(B2>=10;C2>=10) dans une "
+                 "cellule : elle affiche VRAI ou FAUX. C'est SI qui transforme cette réponse en texte ou en calcul "
+                 "de votre choix.</p>"
+                 "<p><strong>Combiner ET et OU.</strong> Une fonction peut en contenir une autre. Dans le dernier "
+                 "exemple ci-dessus, OU vérifie la ville, puis ET exige à la fois un montant suffisant et une ville "
+                 "acceptée. Avancez par étapes : écrivez d'abord le OU seul dans une cellule, vérifiez qu'il répond "
+                 "bien VRAI ou FAUX, puis glissez-le dans le ET.</p>"
+                 "<p><strong>Et NON ?</strong> La fonction NON inverse une réponse : =NON(B2>=10) vaut VRAI quand "
+                 "la note est inférieure à 10. Elle sert surtout à écrire « sauf » : =SI(NON(B2=\"Annulé\");C2;0). "
+                 "Excel propose aussi OUX, le « ou exclusif », d'un usage bien plus rare.</p>"
+                 "<p><strong>Pour compter ou additionner.</strong> ET et OU donnent une réponse ligne par ligne. "
+                 "Pour compter ou additionner les lignes qui remplissent plusieurs critères à la fois, utilisez "
+                 "plutôt <a href=\"/astuces/nb-si-ens/\">NB.SI.ENS</a> ou "
+                 "<a href=\"/astuces/somme-si-ens/\">SOMME.SI.ENS</a>. Et si vos conditions mènent à plus de deux "
+                 "résultats différents, voyez <a href=\"/astuces/si-conditions-si-multiple/\">SI.CONDITIONS</a>.</p>",
+        "sheets": "<p>Google Sheets propose les mêmes fonctions sous les mêmes noms en français, ET, OU et NON, et "
+                  "elles se placent dans SI de la même façon : =SI(ET(B2>=10;C2>=10);\"Admis\";\"Refusé\"). L'aide "
+                  "de Google précise que le nombre 0 est considéré comme FAUX et tous les autres nombres, même "
+                  "négatifs, comme VRAI.</p>",
+        "pieges": [
+            "ET et OU s'écrivent avant la parenthèse, pas entre les conditions : =SI(B2>=10 ET C2>=10;...) ne fonctionne pas. Il faut =SI(ET(B2>=10;C2>=10);...).",
+            "Pour tester « entre 10 et 20 », n'écrivez pas 10<=B2<=20 : le tableur ne le lit pas comme en mathématiques. Écrivez ET(B2>=10;B2<=20).",
+            "Un texte se met entre guillemets (B2=\"Paris\"), un nombre non : avec B2=\"10\", vous comparez à un texte et non au nombre 10.",
+            "Comptez les parenthèses : une pour fermer ET ou OU, une autre pour fermer SI. Excel colore les paires pour vous aider.",
+            "« Paris ou Lyon » ne s'écrit pas B2=OU(\"Paris\";\"Lyon\") : chaque condition doit être complète, OU(B2=\"Paris\";B2=\"Lyon\").",
+        ],
+    },
+    {
         "slug": "supprimer-les-doublons", "etapes_excel": True,
         "titre": "Supprimer les doublons dans Excel : nettoyer une liste en quelques clics",
         "court": "Supprimer les doublons",
@@ -4295,36 +4414,6 @@ ASTUCES = [
             "Excel s'arrête à la première cellule vide : si votre colonne contient un trou, la plage proposée est incomplète. Corrigez-la avant de valider.",
             "Un nombre saisi comme du texte (souvent aligné à gauche dans la cellule) n'est pas compté dans la somme.",
             "Le raccourci Alt + = est celui d'Excel pour Windows. Sur Mac, le plus simple est de cliquer sur le bouton Somme automatique de l'onglet Accueil.",
-        ],
-    },
-    {
-        "slug": "bloquer-cellule-formule-dollar-f4",
-        "titre": "Bloquer une cellule dans une formule avec le signe $",
-        "court": "Bloquer une cellule avec $ (F4)",
-        "description": "Comment figer une cellule dans une formule Excel ou Google Sheets pour qu'elle ne se décale pas "
-                       "quand on recopie : le signe $, la touche F4 et les références absolues, relatives et mixtes.",
-        "bref": "Écrivez la référence avec deux signes dollar, $B$1 au lieu de B1 : elle ne bouge plus quand vous "
-                "recopiez la formule. La touche F4 ajoute les dollars à votre place.",
-        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2026-11-12",
-        "etapes": [
-            "Commencez votre formule normalement, par exemple =A2*B1 pour multiplier un prix (A2) par un taux saisi une seule fois en B1.",
-            "Dans la barre de formule, cliquez sur la référence à bloquer, ici B1.",
-            "Appuyez sur <kbd>F4</kbd> : B1 devient $B$1. Vous pouvez aussi taper les deux signes $ à la main.",
-            "Validez, puis recopiez la formule vers le bas : A2 devient A3, A4, A5, mais $B$1 reste $B$1.",
-        ],
-        "formules": [("=A2*$B$1", "A2 suit la recopie ligne après ligne ; $B$1 désigne toujours la même cellule.")],
-        "texte": "<p>Par défaut, une référence est relative : quand on recopie la formule, elle se décale avec elle. "
-                 "Le signe $ placé devant la lettre bloque la colonne, celui placé devant le chiffre bloque la ligne. "
-                 "Avec les deux, la référence est dite absolue.</p>"
-                 "<p>Chaque appui sur F4 passe au type suivant : $B$1 (tout est bloqué), B$1 (seule la ligne est "
-                 "bloquée), $B1 (seule la colonne est bloquée), puis de nouveau B1. Les deux formes intermédiaires, "
-                 "dites mixtes, servent surtout dans les tableaux à double entrée.</p>",
-        "sheets": "<p>Le signe $ fonctionne exactement de la même façon dans Google Sheets, et la touche F4 y ajoute "
-                  "aussi les dollars pendant la saisie ou la modification d'une formule.</p>",
-        "pieges": [
-            "Le signe $ n'a aucun rapport avec la monnaie et ne change pas le résultat de la formule : il agit seulement au moment de la recopie.",
-            "Sur beaucoup d'ordinateurs portables, F4 règle d'abord le son ou la luminosité : essayez alors Fn + F4.",
-            "Bloquer une cellule dans une formule ne la protège pas contre la modification : pour cela, il faut passer par la protection de la feuille.",
         ],
     },
     {
