@@ -55,7 +55,7 @@ Mode d'emploi pour la routine du jour :
 - [x] Supprimer les doublons (version vidéo de la page supprimer-les-doublons, enrichie et redatée le 20/12) — supprimer-les-doublons
 - [x] Bloquer une cellule avec F4 dans une formule (version vidéo de la page bloquer-cellule-formule-dollar-f4, enrichie et redatée le 21/12) — bloquer-cellule-formule-dollar-f4
 - [x] Retour à la ligne dans une cellule Alt + Entrée (version vidéo) — retour-ligne-alt-entree
-- [ ] Séparer une colonne en deux (Données, Convertir)
+- [x] Séparer une colonne en deux (Données, Convertir) — separer-colonne-en-deux-convertir
 - [ ] Analyse rapide (Ctrl + Q) : totaux et graphiques proposés
 - [ ] Ligne des totaux d'un tableau en un clic
 - [ ] Segments : des boutons pour filtrer un tableau
@@ -120,7 +120,7 @@ Mode d'emploi pour la routine du jour :
 - [x] Moyenne pondérée (SOMMEPROD) — moyenne-ponderee-sommeprod
 - [x] SI.CONDITIONS et SI.MULTIPLE — si-conditions-si-multiple
 - [x] ET, OU dans une condition — et-ou-dans-une-condition
-- [ ] UNIQUE, TRIER, FILTRE : les fonctions dynamiques
+- [x] UNIQUE, TRIER, FILTRE : les fonctions dynamiques — unique-trier-filtre-fonctions-dynamiques
 - [ ] JOINDRE.TEXTE : assembler une liste avec un séparateur
 - [ ] FRACTIONNER.TEXTE / SPLIT : couper un texte
 - [ ] Créer un tableau croisé dynamique pas à pas
@@ -132,7 +132,7 @@ Mode d'emploi pour la routine du jour :
 - [ ] Protéger une feuille, verrouiller certaines cellules
 - [ ] Mettre un mot de passe sur un classeur
 - [ ] Fusionner des cellules (et pourquoi préférer « Centrer sur plusieurs colonnes »)
-- [ ] Séparer le contenu d'une cellule en plusieurs colonnes
+- [ ] ~~Séparer le contenu d'une cellule en plusieurs colonnes~~ — écartée le 22/12 : couverte par la page et la vidéo separer-colonne-en-deux-convertir
 - [ ] Trier sur plusieurs colonnes
 - [ ] Filtrer avec plusieurs critères, filtre par couleur
 - [ ] Figer à la fois une ligne et une colonne

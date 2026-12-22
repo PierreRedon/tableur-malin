@@ -39,6 +39,133 @@ PACK_MODELES = [
 
 ASTUCES = [
     {
+        "slug": "separer-colonne-en-deux-convertir", "etapes_excel": True,
+        "titre": "Séparer une colonne en deux dans Excel : prénom et nom avec l'outil Convertir",
+        "court": "Séparer une colonne en deux (Convertir)",
+        "description": "Sélectionnez la colonne, puis onglet Données, Convertir : choisissez Délimité, cochez le "
+                       "séparateur (Espace, Virgule, Point-virgule) et cliquez sur Terminer. Étapes, colonne de "
+                       "destination, codes postaux, Google Sheets et pièges.",
+        "bref": "Sélectionnez les cellules à découper, ouvrez l'onglet Données et cliquez sur Convertir. Dans "
+                "l'assistant, choisissez Délimité, cliquez sur Suivant, cochez le séparateur, par exemple Espace, "
+                "puis cliquez sur Terminer : le premier mot reste en place et la suite passe dans la colonne de "
+                "droite. Gardez cette colonne vide, sinon son contenu est remplacé. Dans Google Sheets : menu "
+                "Données, Scinder le texte en colonnes.",
+        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2026-12-22",
+        "video": "separer-colonne-en-deux-convertir",
+        "etapes": [
+            "Vérifiez que la ou les colonnes situées à droite sont vides : le résultat s'y inscrit. Au besoin, insérez d'abord une colonne vide.",
+            "Sélectionnez les cellules à découper, par exemple A2 à A6. Une seule colonne à la fois, sans la ligne de titre.",
+            "Ouvrez l'onglet Données, puis cliquez sur Convertir (groupe Outils de données). Selon la version, le bouton peut s'intituler « Convertir en colonnes » ou « Texte en colonnes ».",
+            "Dans l'assistant, laissez l'option Délimité sélectionnée, puis cliquez sur Suivant.",
+            "Cochez le séparateur qui se trouve entre les éléments, ici Espace, et décochez les autres. L'aperçu en bas de la fenêtre montre le découpage.",
+            "Cliquez sur Terminer : le prénom reste en colonne A, le nom passe en colonne B.",
+        ],
+        "formules": [],
+        "texte": "<p>Un export de logiciel, une liste copiée depuis un e-mail, un fichier d'inscriptions : très "
+                 "souvent, le prénom et le nom, ou la ville et le code postal, arrivent dans une seule cellule. "
+                 "Impossible alors de trier par nom ou de préparer un publipostage. L'outil Convertir découpe "
+                 "toute la colonne en une fois, sans formule.</p>"
+                 "<p><strong>Choisir le bon séparateur.</strong> L'assistant propose Tabulation, Point-virgule, "
+                 "Virgule et Espace, ainsi qu'une case Autre pour saisir un autre caractère, par exemple un tiret "
+                 "ou une barre oblique. Regardez l'aperçu avant de valider : chaque trait vertical correspond à "
+                 "une future colonne.</p>"
+                 "<p><strong>Choisir où écrire le résultat.</strong> Par défaut, le premier morceau remplace la "
+                 "cellule d'origine. Pour conserver la colonne de départ intacte, cliquez sur Suivant une "
+                 "seconde fois au lieu de Terminer, puis indiquez dans la zone Destination la première cellule "
+                 "où écrire, par exemple B2.</p>"
+                 "<p><strong>Codes postaux et numéros.</strong> À cette même dernière étape, vous pouvez "
+                 "sélectionner une colonne dans l'aperçu et lui donner le format Texte. C'est utile pour un code "
+                 "postal comme 01000 ou un numéro de téléphone : sans cela, Excel les lit comme des nombres et "
+                 "supprime le zéro du début.</p>"
+                 "<p><strong>Le découpage n'est pas dynamique.</strong> Convertir agit une fois, sur les cellules "
+                 "sélectionnées. Si de nouvelles lignes arrivent, il faut recommencer. Pour un résultat qui se "
+                 "met à jour, préférez une formule : voyez "
+                 "<a href=\"/astuces/extraire-texte-gauche-droite-stxt/\">GAUCHE, DROITE et STXT</a>. Et si le "
+                 "découpage n'est pas régulier, "
+                 "<a href=\"/astuces/remplissage-instantane-ctrl-e/\">le remplissage instantané avec Ctrl + E</a> "
+                 "devine souvent la règle à partir d'un seul exemple. L'opération inverse est expliquée dans "
+                 "<a href=\"/astuces/reunir-deux-cellules-concatener/\">réunir deux cellules</a>.</p>",
+        "sheets": "<p>Dans Google Sheets, sélectionnez les cellules, ouvrez le menu Données, puis cliquez sur "
+                  "« Scinder le texte en colonnes ». Le découpage est immédiat. Un petit menu Séparateur apparaît "
+                  "sous les données : d'après l'aide de Google, il permet de changer le caractère de séparation "
+                  "ou de revenir à la détection automatique. Pour un découpage qui se met à jour, la fonction "
+                  "SPLIT fait le même travail : =SPLIT(A2;\" \").</p>",
+        "pieges": [
+            "Si la colonne de droite contient déjà des données, elles sont remplacées. Insérez une colonne vide avant de commencer.",
+            "Avec le séparateur Espace, « Jean Pierre Martin » ou « Paul De Souza » occupent trois colonnes : vérifiez les prénoms et les noms composés après coup.",
+            "Deux espaces à la suite créent une colonne vide. La case « Interpréter des séparateurs identiques consécutifs comme uniques » règle le problème, ou nettoyez d'abord avec SUPPRESPACE.",
+            "Ne sélectionnez pas la ligne de titre : « Nom complet » serait lui aussi coupé en deux.",
+            "Le résultat ne vous convient pas ? Ctrl + Z annule le découpage tant que le classeur est ouvert.",
+        ],
+    },
+    {
+        "slug": "unique-trier-filtre-fonctions-dynamiques",
+        "titre": "UNIQUE, TRIER et FILTRE dans Excel : des listes qui se mettent à jour toutes seules",
+        "court": "UNIQUE, TRIER, FILTRE",
+        "description": "=UNIQUE(A2:A100) donne la liste sans doublons, =TRIER(A2:B100;2;-1) la classe, "
+                       "=FILTRE(A2:C100;C2:C100=\"Lyon\";\"\") n'en garde qu'une partie. Une seule formule, un "
+                       "résultat sur plusieurs cellules. Syntaxe, exemples, Google Sheets et pièges.",
+        "bref": "Ces trois fonctions s'écrivent dans une seule cellule et remplissent d'elles-mêmes les cellules "
+                "voisines. =UNIQUE(A2:A100) affiche chaque valeur une seule fois, =TRIER(A2:B100;2;-1) classe le "
+                "tableau selon sa deuxième colonne, du plus grand au plus petit, et "
+                "=FILTRE(A2:C100;C2:C100=\"Lyon\";\"\") ne garde que les lignes de Lyon. Le résultat se met à jour "
+                "dès que les données changent. Elles existent dans Excel 2021, Excel 2024 et Microsoft 365.",
+        "outils": "Excel, Google Sheets", "niveau": "Intermédiaire", "date": "2026-12-22",
+        "etapes": [
+            "Prévoyez de la place : le résultat s'étend vers le bas et vers la droite, sur des cellules qui doivent être vides.",
+            "Avec des clients en A2:A100, tapez dans une cellule libre =UNIQUE(A2:A100) puis validez avec <kbd>Entrée</kbd> : chaque client apparaît une seule fois.",
+            "Pour classer un tableau A2:B100 selon les montants de la deuxième colonne, du plus grand au plus petit : =TRIER(A2:B100;2;-1).",
+            "Pour n'afficher que les lignes dont la colonne C contient Lyon : =FILTRE(A2:C100;C2:C100=\"Lyon\";\"\").",
+            "Modifiez ou ajoutez une donnée dans la plage d'origine : les résultats se recalculent aussitôt.",
+        ],
+        "formules": [
+            ("=UNIQUE(A2:A100)", "La liste des valeurs de A2:A100, chacune une seule fois."),
+            ("=TRIER(A2:B100;2;-1)", "Le tableau classé selon sa 2e colonne ; 1 pour l'ordre croissant, -1 pour l'ordre décroissant."),
+            ("=FILTRE(A2:C100;C2:C100=\"Lyon\";\"\")", "Seulement les lignes où la colonne C vaut Lyon ; le dernier argument est ce qui s'affiche s'il n'y en a aucune."),
+            ("=TRIER(UNIQUE(A2:A100))", "Les deux ensemble : la liste sans doublons, classée par ordre alphabétique."),
+        ],
+        "texte": "<p>Pendant longtemps, une formule Excel donnait un seul résultat, dans une seule cellule. Les "
+                 "fonctions dites dynamiques changent la règle : la formule est écrite dans une cellule, et son "
+                 "résultat se propage dans autant de cellules que nécessaire. Un cadre fin entoure la zone "
+                 "remplie quand vous cliquez dedans, et seule la première cellule contient réellement la "
+                 "formule.</p>"
+                 "<p><strong>UNIQUE, pour la liste sans doublons.</strong> =UNIQUE(A2:A100) renvoie chaque valeur "
+                 "une fois. Contrairement à l'outil "
+                 "<a href=\"/astuces/supprimer-les-doublons/\">Supprimer les doublons</a>, rien n'est effacé : "
+                 "la liste d'origine reste intacte et le résultat suit ses modifications.</p>"
+                 "<p><strong>TRIER, pour classer sans toucher aux données.</strong> La syntaxe indiquée par "
+                 "Microsoft est =TRIER(matrice;[index_tri];[ordre_tri];[par_col]). Le deuxième argument est le "
+                 "numéro de la colonne qui sert au classement, le troisième vaut 1 pour l'ordre croissant (c'est "
+                 "le choix par défaut) ou -1 pour l'ordre décroissant. Pour trier les données elles-mêmes, sur "
+                 "place, voyez plutôt "
+                 "<a href=\"/astuces/trier-du-plus-grand-au-plus-petit/\">le tri en deux clics</a>.</p>"
+                 "<p><strong>FILTRE, pour extraire une partie du tableau.</strong> =FILTRE(tableau;inclure;"
+                 "[si_vide]) garde les lignes pour lesquelles la condition est vraie. Pour exiger deux conditions "
+                 "à la fois, multipliez-les : =FILTRE(A2:C100;(C2:C100=\"Lyon\")*(B2:B100>1000);\"\"). Pour "
+                 "accepter l'une ou l'autre, additionnez-les avec le signe +. Chaque condition doit être entre "
+                 "parenthèses.</p>"
+                 "<p><strong>Les combiner.</strong> Ces fonctions s'emboîtent : =TRIER(FILTRE(A2:C100;"
+                 "C2:C100=\"Lyon\";\"\");2;-1) affiche les lignes de Lyon, classées du plus gros montant au plus "
+                 "petit. Avec <a href=\"/astuces/liste-deroulante/\">une liste déroulante</a> pour choisir la "
+                 "ville, on obtient un petit moteur de recherche sans aucune macro.</p>",
+        "sheets": "<p>Google Sheets propose les mêmes fonctions, avec des noms restés en anglais pour deux d'entre "
+                  "elles : UNIQUE, SORT et FILTER. =UNIQUE(A2:A100) s'écrit de la même façon. Pour trier : "
+                  "=SORT(A2:B100;2;FAUX), où le dernier argument indique si l'ordre est croissant (VRAI) ou non "
+                  "(FAUX). Pour filtrer, d'après l'aide de Google, la syntaxe est FILTER(plage; condition1; "
+                  "[condition2; …]) : les conditions s'ajoutent simplement les unes après les autres, par exemple "
+                  "=FILTER(A2:C100;C2:C100=\"Lyon\";B2:B100>1000). Il n'y a pas d'argument « si vide » : quand "
+                  "aucune ligne ne correspond, le résultat est #N/A, que vous pouvez habiller avec "
+                  "<a href=\"/astuces/sierreur/\">SIERREUR</a>.</p>",
+        "pieges": [
+            "Si une cellule gêne la zone où le résultat doit s'étendre, Excel affiche l'erreur #PROPAGATION! : videz les cellules concernées et le résultat apparaît.",
+            "D'après l'aide de Microsoft, ces formules ne fonctionnent pas à l'intérieur d'un tableau créé avec Ctrl + T : écrivez-les à côté, dans la grille ordinaire. Elles peuvent en revanche lire un tableau.",
+            "Dans FILTRE, la plage de la condition doit avoir la même hauteur que le tableau filtré : A2:C100 avec C2:C100, pas avec C2:C50.",
+            "Sans le troisième argument de FILTRE, Excel renvoie l'erreur #CALC! quand aucune ligne ne correspond. Ajoutez \"\" ou un texte comme \"Aucun résultat\".",
+            "On ne peut pas modifier ni supprimer une seule cellule du résultat : tout se corrige dans la première cellule, celle qui contient la formule.",
+            "Ces fonctions n'existent pas dans Excel 2019 et les versions antérieures : un classeur qui les utilise y affichera des erreurs.",
+        ],
+    },
+    {
         "slug": "bloquer-cellule-formule-dollar-f4", "etapes_excel": True,
         "titre": "Bloquer une cellule dans une formule Excel avec F4 et le signe $",
         "court": "Bloquer une cellule avec $ (F4)",

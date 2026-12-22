@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UNIQUE, TRIER et FILTRE dans Excel : des listes qui se mettent à jour toutes seules | Tableur Malin</title>
+<meta name="description" content="=UNIQUE(A2:A100) donne la liste sans doublons, =TRIER(A2:B100;2;-1) la classe, =FILTRE(A2:C100;C2:C100=&quot;Lyon&quot;;&quot;&quot;) n&#x27;en garde qu&#x27;une partie. Une seule formule, un résultat sur plusieurs cellules. Syntaxe, exemples, Google Sheets et pièges.">
+<link rel="canonical" href="https://tableurmalin.fr/astuces/unique-trier-filtre-fonctions-dynamiques/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Tableur Malin">
+<meta property="og:title" content="UNIQUE, TRIER et FILTRE dans Excel : des listes qui se mettent à jour toutes seules | Tableur Malin">
+<meta property="og:description" content="=UNIQUE(A2:A100) donne la liste sans doublons, =TRIER(A2:B100;2;-1) la classe, =FILTRE(A2:C100;C2:C100=&quot;Lyon&quot;;&quot;&quot;) n&#x27;en garde qu&#x27;une partie. Une seule formule, un résultat sur plusieurs cellules. Syntaxe, exemples, Google Sheets et pièges.">
+<meta property="og:url" content="https://tableurmalin.fr/astuces/unique-trier-filtre-fonctions-dynamiques/">
+<meta property="og:locale" content="fr_FR">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "UNIQUE, TRIER et FILTRE dans Excel : des listes qui se mettent à jour toutes seules", "description": "=UNIQUE(A2:A100) donne la liste sans doublons, =TRIER(A2:B100;2;-1) la classe, =FILTRE(A2:C100;C2:C100=\"Lyon\";\"\") n'en garde qu'une partie. Une seule formule, un résultat sur plusieurs cellules. Syntaxe, exemples, Google Sheets et pièges.", "inLanguage": "fr", "datePublished": "2026-12-22", "dateModified": "2026-12-22", "mainEntityOfPage": "https://tableurmalin.fr/astuces/unique-trier-filtre-fonctions-dynamiques/", "author": {"@type": "Organization", "name": "Tableur Malin", "url": "https://tableurmalin.fr/"}, "publisher": {"@type": "Organization", "name": "Tableur Malin"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "UNIQUE, TRIER et FILTRE dans Excel : des listes qui se mettent à jour toutes seules", "inLanguage": "fr", "step": [{"@type": "HowToStep", "position": 1, "text": "Prévoyez de la place : le résultat s'étend vers le bas et vers la droite, sur des cellules qui doivent être vides."}, {"@type": "HowToStep", "position": 2, "text": "Avec des clients en A2:A100, tapez dans une cellule libre =UNIQUE(A2:A100) puis validez avec Entrée : chaque client apparaît une seule fois."}, {"@type": "HowToStep", "position": 3, "text": "Pour classer un tableau A2:B100 selon les montants de la deuxième colonne, du plus grand au plus petit : =TRIER(A2:B100;2;-1)."}, {"@type": "HowToStep", "position": 4, "text": "Pour n'afficher que les lignes dont la colonne C contient Lyon : =FILTRE(A2:C100;C2:C100=\"Lyon\";\"\")."}, {"@type": "HowToStep", "position": 5, "text": "Modifiez ou ajoutez une donnée dans la plage d'origine : les résultats se recalculent aussitôt."}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://tableurmalin.fr/"}, {"@type": "ListItem", "position": 2, "name": "Astuces", "item": "https://tableurmalin.fr/astuces/"}, {"@type": "ListItem", "position": 3, "name": "UNIQUE, TRIER, FILTRE", "item": "https://tableurmalin.fr/astuces/unique-trier-filtre-fonctions-dynamiques/"}]}</script>
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="barre">
+  <a class="marque" href="../../index.html"><span class="marque-cellule" aria-hidden="true"></span>Tableur Malin</a>
+  <nav aria-label="Navigation principale">
+    <a href="../../astuces/index.html">Astuces</a>
+    <a href="../../pack-modeles/index.html">Pack de modèles</a>
+  </nav>
+</header>
+<main id="contenu">
+<nav class="fil" aria-label="Fil d'Ariane"><a href="../../index.html">Accueil</a> / <a href="../index.html">Astuces</a></nav>
+<article class="fiche">
+<h1>UNIQUE, TRIER et FILTRE dans Excel : des listes qui se mettent à jour toutes seules</h1>
+<p class="fiche-meta">Fonctionne dans Excel, Google Sheets. Niveau intermédiaire.</p>
+<p class="bref">Ces trois fonctions s&#x27;écrivent dans une seule cellule et remplissent d&#x27;elles-mêmes les cellules voisines. =UNIQUE(A2:A100) affiche chaque valeur une seule fois, =TRIER(A2:B100;2;-1) classe le tableau selon sa deuxième colonne, du plus grand au plus petit, et =FILTRE(A2:C100;C2:C100=&quot;Lyon&quot;;&quot;&quot;) ne garde que les lignes de Lyon. Le résultat se met à jour dès que les données changent. Elles existent dans Excel 2021, Excel 2024 et Microsoft 365.</p>
+<h2>Les étapes</h2><ol class="etapes"><li>Prévoyez de la place : le résultat s'étend vers le bas et vers la droite, sur des cellules qui doivent être vides.</li><li>Avec des clients en A2:A100, tapez dans une cellule libre =UNIQUE(A2:A100) puis validez avec <kbd>Entrée</kbd> : chaque client apparaît une seule fois.</li><li>Pour classer un tableau A2:B100 selon les montants de la deuxième colonne, du plus grand au plus petit : =TRIER(A2:B100;2;-1).</li><li>Pour n'afficher que les lignes dont la colonne C contient Lyon : =FILTRE(A2:C100;C2:C100="Lyon";"").</li><li>Modifiez ou ajoutez une donnée dans la plage d'origine : les résultats se recalculent aussitôt.</li></ol>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=UNIQUE(A2:A100)</code><button type="button" class="copier" data-copie="=UNIQUE(A2:A100)">Copier</button></div><figcaption>La liste des valeurs de A2:A100, chacune une seule fois.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=TRIER(A2:B100;2;-1)</code><button type="button" class="copier" data-copie="=TRIER(A2:B100;2;-1)">Copier</button></div><figcaption>Le tableau classé selon sa 2e colonne ; 1 pour l&#x27;ordre croissant, -1 pour l&#x27;ordre décroissant.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=FILTRE(A2:C100;C2:C100=&quot;Lyon&quot;;&quot;&quot;)</code><button type="button" class="copier" data-copie="=FILTRE(A2:C100;C2:C100=&quot;Lyon&quot;;&quot;&quot;)">Copier</button></div><figcaption>Seulement les lignes où la colonne C vaut Lyon ; le dernier argument est ce qui s&#x27;affiche s&#x27;il n&#x27;y en a aucune.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=TRIER(UNIQUE(A2:A100))</code><button type="button" class="copier" data-copie="=TRIER(UNIQUE(A2:A100))">Copier</button></div><figcaption>Les deux ensemble : la liste sans doublons, classée par ordre alphabétique.</figcaption></figure>
+<h2>À savoir</h2><p>Pendant longtemps, une formule Excel donnait un seul résultat, dans une seule cellule. Les fonctions dites dynamiques changent la règle : la formule est écrite dans une cellule, et son résultat se propage dans autant de cellules que nécessaire. Un cadre fin entoure la zone remplie quand vous cliquez dedans, et seule la première cellule contient réellement la formule.</p><p><strong>UNIQUE, pour la liste sans doublons.</strong> =UNIQUE(A2:A100) renvoie chaque valeur une fois. Contrairement à l'outil <a href="/astuces/supprimer-les-doublons/">Supprimer les doublons</a>, rien n'est effacé : la liste d'origine reste intacte et le résultat suit ses modifications.</p><p><strong>TRIER, pour classer sans toucher aux données.</strong> La syntaxe indiquée par Microsoft est =TRIER(matrice;[index_tri];[ordre_tri];[par_col]). Le deuxième argument est le numéro de la colonne qui sert au classement, le troisième vaut 1 pour l'ordre croissant (c'est le choix par défaut) ou -1 pour l'ordre décroissant. Pour trier les données elles-mêmes, sur place, voyez plutôt <a href="/astuces/trier-du-plus-grand-au-plus-petit/">le tri en deux clics</a>.</p><p><strong>FILTRE, pour extraire une partie du tableau.</strong> =FILTRE(tableau;inclure;[si_vide]) garde les lignes pour lesquelles la condition est vraie. Pour exiger deux conditions à la fois, multipliez-les : =FILTRE(A2:C100;(C2:C100="Lyon")*(B2:B100>1000);""). Pour accepter l'une ou l'autre, additionnez-les avec le signe +. Chaque condition doit être entre parenthèses.</p><p><strong>Les combiner.</strong> Ces fonctions s'emboîtent : =TRIER(FILTRE(A2:C100;C2:C100="Lyon";"");2;-1) affiche les lignes de Lyon, classées du plus gros montant au plus petit. Avec <a href="/astuces/liste-deroulante/">une liste déroulante</a> pour choisir la ville, on obtient un petit moteur de recherche sans aucune macro.</p>
+<h2>Dans Google Sheets</h2><p>Google Sheets propose les mêmes fonctions, avec des noms restés en anglais pour deux d'entre elles : UNIQUE, SORT et FILTER. =UNIQUE(A2:A100) s'écrit de la même façon. Pour trier : =SORT(A2:B100;2;FAUX), où le dernier argument indique si l'ordre est croissant (VRAI) ou non (FAUX). Pour filtrer, d'après l'aide de Google, la syntaxe est FILTER(plage; condition1; [condition2; …]) : les conditions s'ajoutent simplement les unes après les autres, par exemple =FILTER(A2:C100;C2:C100="Lyon";B2:B100>1000). Il n'y a pas d'argument « si vide » : quand aucune ligne ne correspond, le résultat est #N/A, que vous pouvez habiller avec <a href="/astuces/sierreur/">SIERREUR</a>.</p>
+<h2>Les pièges à éviter</h2><ul><li>Si une cellule gêne la zone où le résultat doit s&#x27;étendre, Excel affiche l&#x27;erreur #PROPAGATION! : videz les cellules concernées et le résultat apparaît.</li><li>D&#x27;après l&#x27;aide de Microsoft, ces formules ne fonctionnent pas à l&#x27;intérieur d&#x27;un tableau créé avec Ctrl + T : écrivez-les à côté, dans la grille ordinaire. Elles peuvent en revanche lire un tableau.</li><li>Dans FILTRE, la plage de la condition doit avoir la même hauteur que le tableau filtré : A2:C100 avec C2:C100, pas avec C2:C50.</li><li>Sans le troisième argument de FILTRE, Excel renvoie l&#x27;erreur #CALC! quand aucune ligne ne correspond. Ajoutez &quot;&quot; ou un texte comme &quot;Aucun résultat&quot;.</li><li>On ne peut pas modifier ni supprimer une seule cellule du résultat : tout se corrige dans la première cellule, celle qui contient la formule.</li><li>Ces fonctions n&#x27;existent pas dans Excel 2019 et les versions antérieures : un classeur qui les utilise y affichera des erreurs.</li></ul>
+</article>
+<section><h2>D'autres astuces</h2><ol class="feuille" start="1">
+<li><span class="num" aria-hidden="true">1</span><a class="lien-astuce" href="../../astuces/separer-colonne-en-deux-convertir/index.html">Séparer une colonne en deux dans Excel : prénom et nom avec l&#x27;outil Convertir</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+<li><span class="num" aria-hidden="true">2</span><a class="lien-astuce" href="../../astuces/bloquer-cellule-formule-dollar-f4/index.html">Bloquer une cellule dans une formule Excel avec F4 et le signe $</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+<li><span class="num" aria-hidden="true">3</span><a class="lien-astuce" href="../../astuces/et-ou-dans-une-condition/index.html">ET et OU dans Excel : tester plusieurs conditions dans une formule SI</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+</ol></section>
+<aside class="bande-pack">
+  <h2>Des tableaux déjà prêts, plutôt que de partir d'une feuille vide</h2>
+  <p>Le pack de modèles réunit vingt tableaux prêts à remplir (budget, factures, planning, stock, prêt, épargne), avec les formules
+  déjà en place. Il fonctionne dans Excel et dans Google Sheets.</p>
+  <a class="bouton" href="../../pack-modeles/index.html">Voir le contenu du pack</a>
+</aside>
+</main>
+<footer class="pied">
+  <p>Tableur Malin publie une astuce Excel ou Google Sheets par jour, en français.</p>
+  <p><a href="../../astuces/index.html">Toutes les astuces</a> <a href="../../pack-modeles/index.html">Pack de modèles</a>
+  <a href="../../mentions-legales/index.html">Mentions légales</a></p>
+  <p class="discret">Site indépendant, sans lien avec Microsoft ni Google. Excel et Google Sheets sont des marques
+  de leurs propriétaires respectifs.</p>
+</footer>
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>
