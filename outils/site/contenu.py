@@ -39,6 +39,133 @@ PACK_MODELES = [
 
 ASTUCES = [
     {
+        "slug": "analyse-rapide-ctrl-q", "etapes_excel": True,
+        "titre": "Analyse rapide dans Excel : un total ou un graphique en deux clics avec Ctrl + Q",
+        "court": "Analyse rapide (Ctrl + Q)",
+        "description": "Sélectionnez vos données et appuyez sur Ctrl + Q : la galerie Analyse rapide propose "
+                       "totaux, graphiques, mises en forme, tableaux et graphiques sparkline, avec un aperçu "
+                       "avant de valider. Étapes, onglets, Google Sheets et pièges.",
+        "bref": "Sélectionnez vos données, titres compris, puis appuyez sur Ctrl + Q ou cliquez sur le petit "
+                "bouton Analyse rapide qui apparaît en bas à droite de la sélection. Une galerie s'ouvre avec "
+                "cinq onglets : Mise en forme, Graphiques, Totaux, Tableaux et Graphiques sparkline. Cliquez "
+                "sur Totaux puis sur Somme : la ligne de total s'ajoute sous vos données, sans formule à taper. "
+                "Google Sheets n'a pas d'équivalent direct : la somme d'une sélection s'y lit en bas à droite.",
+        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2026-12-23",
+        "video": "analyse-rapide-ctrl-q",
+        "etapes": [
+            "Sélectionnez la plage à analyser, par exemple A1 à B5, en incluant la ligne de titres.",
+            "Appuyez sur <kbd>Ctrl</kbd> + <kbd>Q</kbd>, ou cliquez sur le bouton Analyse rapide qui apparaît en bas à droite de la sélection.",
+            "Dans la galerie, cliquez sur l'onglet Totaux.",
+            "Passez la souris sur Somme : Excel montre un aperçu du résultat directement dans la feuille.",
+            "Cliquez sur Somme : la ligne de total est ajoutée sous les données.",
+            "Pour un graphique, recommencez et choisissez l'onglet Graphiques : survolez les modèles proposés, puis cliquez sur celui qui vous convient.",
+        ],
+        "formules": [],
+        "texte": "<p>L'Analyse rapide réunit au même endroit les gestes les plus courants sur un petit tableau de "
+                 "chiffres : additionner, colorer, tracer un graphique. Son intérêt tient à l'aperçu : tant "
+                 "que vous n'avez pas cliqué, rien n'est modifié, et il suffit de promener la souris sur les "
+                 "boutons pour voir ce que chacun donnerait.</p>"
+                 "<p><strong>Les cinq onglets.</strong> Mise en forme applique une "
+                 "mise en forme conditionnelle, par exemple "
+                 "<a href=\"/astuces/barres-de-donnees/\">des barres de données</a>. Graphiques propose des "
+                 "modèles adaptés à la sélection, et un bouton pour afficher les autres. Totaux ajoute des "
+                 "calculs comme la somme ou la moyenne. Tableaux transforme la plage en tableau, comme "
+                 "<a href=\"/astuces/liste-en-tableau-ctrl-t/\">Ctrl + T</a>. Graphiques sparkline place "
+                 "<a href=\"/astuces/graphique-sparkline/\">un mini-graphique</a> dans la cellule voisine de "
+                 "chaque ligne.</p>"
+                 "<p><strong>Total en bas ou total à droite.</strong> L'onglet Totaux contient deux séries de "
+                 "boutons : les premiers écrivent le résultat sous chaque colonne, les suivants, accessibles "
+                 "avec la petite flèche au bout de la galerie, l'écrivent à droite de chaque ligne. L'aperçu "
+                 "lève le doute avant de cliquer.</p>"
+                 "<p><strong>C'est une vraie formule.</strong> Le total ajouté n'est pas un nombre figé : "
+                 "cliquez dessus et la barre de formule affiche une fonction SOMME. Il se recalcule donc quand "
+                 "les montants changent. Pour un total sans la galerie, voyez "
+                 "<a href=\"/astuces/somme-automatique-alt-egal/\">la somme automatique avec Alt + =</a>, et "
+                 "pour un simple coup d'œil sans rien écrire, "
+                 "<a href=\"/astuces/somme-sans-formule-barre-etat/\">la barre d'état</a>.</p>"
+                 "<p><strong>Versions.</strong> La page d'aide de Microsoft sur l'Analyse rapide cite Excel 2016, "
+                 "2019, 2021, 2024 et Microsoft 365. Si le bouton n'apparaît pas dans votre version, les mêmes "
+                 "commandes restent disponibles dans les onglets Accueil et Insertion du ruban.</p>",
+        "sheets": "<p>Google Sheets n'a pas de galerie équivalente à l'Analyse rapide. Pour un total, "
+                  "sélectionnez les nombres : leur somme apparaît en bas à droite de la fenêtre, et un clic sur "
+                  "ce résultat permet de choisir la moyenne, le minimum, le maximum ou le nombre de valeurs. "
+                  "Pour un graphique, sélectionnez les données, ouvrez le menu Insertion, puis choisissez "
+                  "Graphique : Google Sheets en propose un et ouvre un panneau à droite pour changer son type.</p>",
+        "pieges": [
+            "Le bouton n'apparaît que si la sélection contient des données : sur une seule cellule ou sur des cellules vides, Ctrl + Q ne propose rien.",
+            "Les boutons de l'onglet Totaux écrivent dans la ligne située sous la sélection ou dans la colonne située à droite : vérifiez qu'elles sont vides.",
+            "Si le bouton ne s'affiche jamais, regardez dans Fichier, Options, Général : la case « Afficher les options d'analyse rapide lors de la sélection » doit être cochée. Le libellé peut varier légèrement selon la version.",
+            "Ne sélectionnez pas une ligne de total déjà présente, sinon elle sera comptée une seconde fois.",
+            "Un clic de trop ? Ctrl + Z annule l'ajout.",
+        ],
+    },
+    {
+        "slug": "joindre-texte-assembler-avec-separateur",
+        "titre": "JOINDRE.TEXTE dans Excel : assembler une liste avec un séparateur",
+        "court": "JOINDRE.TEXTE",
+        "description": "=JOINDRE.TEXTE(\", \";VRAI;A2:A8) réunit toute une plage en une seule cellule, en plaçant "
+                       "une virgule entre chaque valeur et en sautant les cellules vides. Syntaxe, exemples "
+                       "(adresses e-mail, adresse postale), Google Sheets et pièges.",
+        "bref": "Tapez =JOINDRE.TEXTE(\", \";VRAI;A2:A8) : Excel réunit le contenu de A2 à A8 dans une seule "
+                "cellule, avec une virgule et une espace entre chaque valeur. Le premier argument est le "
+                "séparateur, entre guillemets ; le deuxième, VRAI, demande d'ignorer les cellules vides ; "
+                "viennent ensuite les cellules ou les plages à assembler. La fonction existe dans Excel 2019, "
+                "2021, 2024 et Microsoft 365. Dans Google Sheets, elle s'appelle TEXTJOIN.",
+        "outils": "Excel, Google Sheets", "niveau": "Intermédiaire", "date": "2026-12-23",
+        "etapes": [
+            "Cliquez dans la cellule qui doit recevoir le texte assemblé.",
+            "Tapez =JOINDRE.TEXTE( puis le séparateur entre guillemets, par exemple \", \" pour une virgule suivie d'une espace.",
+            "Tapez un point-virgule, puis VRAI pour ignorer les cellules vides.",
+            "Tapez un point-virgule, puis sélectionnez la plage à réunir, par exemple A2:A8.",
+            "Fermez la parenthèse et validez avec <kbd>Entrée</kbd> : =JOINDRE.TEXTE(\", \";VRAI;A2:A8).",
+        ],
+        "formules": [
+            ('=JOINDRE.TEXTE(", ";VRAI;A2:A8)', "Les valeurs de A2 à A8 à la suite, séparées par une virgule et une espace ; les cellules vides sont ignorées."),
+            ('=JOINDRE.TEXTE(";";VRAI;C2:C50)', "Une liste d'adresses e-mail séparées par des points-virgules, prête à coller dans le champ destinataires d'un message."),
+            ('=JOINDRE.TEXTE(" ";VRAI;A2:D2)', "Civilité, prénom, deuxième prénom et nom réunis par une espace, sans double espace quand une cellule est vide."),
+            ('=JOINDRE.TEXTE(" - ";VRAI;A2;C2;E2)', "On peut aussi citer des cellules séparées, une par une, au lieu d'une plage."),
+        ],
+        "texte": "<p>Avec le signe &amp; ou la fonction CONCAT, réunir dix cellules en les séparant par une "
+                 "virgule oblige à répéter dix fois le séparateur dans la formule. JOINDRE.TEXTE le demande "
+                 "une seule fois, accepte une plage entière et sait sauter les cellules vides. C'est la "
+                 "fonction à retenir dès qu'il y a plus de trois ou quatre éléments à assembler ; pour deux "
+                 "cellules, <a href=\"/astuces/reunir-deux-cellules-concatener/\">le signe &amp;</a> reste le "
+                 "plus simple.</p>"
+                 "<p><strong>La syntaxe.</strong> D'après l'aide de Microsoft : =JOINDRE.TEXTE(séparateur;"
+                 "ignorer_vide;texte1;[texte2];…). Le séparateur est un texte entre guillemets, qui peut "
+                 "compter plusieurs caractères ou être vide (\"\"). Le deuxième argument vaut VRAI ou FAUX. Les "
+                 "arguments suivants sont les éléments à joindre : des cellules, des plages ou des textes "
+                 "entre guillemets, jusqu'à 252.</p>"
+                 "<p><strong>VRAI ou FAUX ?</strong> Avec VRAI, une cellule vide est simplement sautée. Avec "
+                 "FAUX, elle compte comme un élément vide et le séparateur apparaît deux fois de suite : "
+                 "« Paris, , Lyon ». VRAI convient dans presque tous les cas ; FAUX sert quand la position de "
+                 "chaque élément doit rester visible, par exemple pour fabriquer une ligne de fichier CSV.</p>"
+                 "<p><strong>Une plage sur plusieurs colonnes.</strong> Avec une plage comme A2:B8, l'exemple "
+                 "donné par Microsoft montre que les valeurs sont lues ligne par ligne : A2, B2, A3, B3, et "
+                 "ainsi de suite.</p>"
+                 "<p><strong>Assembler seulement certaines lignes.</strong> Dans les versions qui disposent "
+                 "aussi de <a href=\"/astuces/unique-trier-filtre-fonctions-dynamiques/\">FILTRE et UNIQUE</a>, "
+                 "les fonctions s'emboîtent : =JOINDRE.TEXTE(\", \";VRAI;FILTRE(A2:A100;B2:B100=\"Lyon\";\"\")) "
+                 "donne sur une seule ligne tous les noms dont la ville est Lyon, et "
+                 "=JOINDRE.TEXTE(\", \";VRAI;UNIQUE(B2:B100)) la liste des villes, chacune une seule fois.</p>"
+                 "<p><strong>Les nombres et les dates.</strong> JOINDRE.TEXTE reprend la valeur brute des "
+                 "cellules, pas leur format d'affichage : une date ressort sous la forme d'
+                 "46379. Pour l'afficher correctement, habillez-la avec "
+                 "<a href=\"/astuces/fonction-texte-format/\">la fonction TEXTE</a> : "
+                 "=JOINDRE.TEXTE(\" \";VRAI;\"Rendez-vous le\";TEXTE(A2;\"jj/mm/aaaa\")).</p>",
+        "sheets": "<p>Google Sheets possède la même fonction, présentée dans son aide en français sous son nom "
+                  "anglais : TEXTJOIN(délimiteur; ignorer_cellules_vides; texte1; [texte2; ...]). L'exemple "
+                  "devient =TEXTJOIN(\", \";VRAI;A2:A8). Le fonctionnement est le même : un séparateur, VRAI "
+                  "pour sauter les cellules vides, puis les cellules ou les plages à réunir.</p>",
+        "pieges": [
+            "N'oubliez pas le deuxième argument : =JOINDRE.TEXTE(\", \";A2:A8) ne fonctionne pas comme prévu, car Excel attend VRAI ou FAUX avant la plage.",
+            "L'espace après la virgule fait partie du séparateur : \", \" donne « Paris, Lyon », \",\" donne « Paris,Lyon ».",
+            "D'après l'aide de Microsoft, si le texte obtenu dépasse 32 767 caractères, la limite d'une cellule, la fonction renvoie l'erreur #VALEUR!.",
+            "La fonction n'existe pas dans Excel 2016 et les versions antérieures : un classeur qui l'utilise y affichera #NOM?. Utilisez alors le signe & ou CONCATENER.",
+            "Le résultat est un texte : même s'il ne contient que des chiffres, il ne peut plus servir tel quel dans une somme.",
+        ],
+    },
+    {
         "slug": "separer-colonne-en-deux-convertir", "etapes_excel": True,
         "titre": "Séparer une colonne en deux dans Excel : prénom et nom avec l'outil Convertir",
         "court": "Séparer une colonne en deux (Convertir)",

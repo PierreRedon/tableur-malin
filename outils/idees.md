@@ -56,7 +56,7 @@ Mode d'emploi pour la routine du jour :
 - [x] Bloquer une cellule avec F4 dans une formule (version vidéo de la page bloquer-cellule-formule-dollar-f4, enrichie et redatée le 21/12) — bloquer-cellule-formule-dollar-f4
 - [x] Retour à la ligne dans une cellule Alt + Entrée (version vidéo) — retour-ligne-alt-entree
 - [x] Séparer une colonne en deux (Données, Convertir) — separer-colonne-en-deux-convertir
-- [ ] Analyse rapide (Ctrl + Q) : totaux et graphiques proposés
+- [x] Analyse rapide (Ctrl + Q) : totaux et graphiques proposés — analyse-rapide-ctrl-q
 - [ ] Ligne des totaux d'un tableau en un clic
 - [ ] Segments : des boutons pour filtrer un tableau
 - [ ] Nommer une cellule pour écrire =Prix*TVA
@@ -121,7 +121,7 @@ Mode d'emploi pour la routine du jour :
 - [x] SI.CONDITIONS et SI.MULTIPLE — si-conditions-si-multiple
 - [x] ET, OU dans une condition — et-ou-dans-une-condition
 - [x] UNIQUE, TRIER, FILTRE : les fonctions dynamiques — unique-trier-filtre-fonctions-dynamiques
-- [ ] JOINDRE.TEXTE : assembler une liste avec un séparateur
+- [x] JOINDRE.TEXTE : assembler une liste avec un séparateur — joindre-texte-assembler-avec-separateur
 - [ ] FRACTIONNER.TEXTE / SPLIT : couper un texte
 - [ ] Créer un tableau croisé dynamique pas à pas
 - [ ] Créer un graphique et choisir le bon type

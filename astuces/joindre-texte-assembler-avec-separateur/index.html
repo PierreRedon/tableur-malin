@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JOINDRE.TEXTE dans Excel : assembler une liste avec un séparateur | Tableur Malin</title>
+<meta name="description" content="=JOINDRE.TEXTE(&quot;, &quot;;VRAI;A2:A8) réunit toute une plage en une seule cellule, en plaçant une virgule entre chaque valeur et en sautant les cellules vides. Syntaxe, exemples (adresses e-mail, adresse postale), Google Sheets et pièges.">
+<link rel="canonical" href="https://tableurmalin.fr/astuces/joindre-texte-assembler-avec-separateur/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Tableur Malin">
+<meta property="og:title" content="JOINDRE.TEXTE dans Excel : assembler une liste avec un séparateur | Tableur Malin">
+<meta property="og:description" content="=JOINDRE.TEXTE(&quot;, &quot;;VRAI;A2:A8) réunit toute une plage en une seule cellule, en plaçant une virgule entre chaque valeur et en sautant les cellules vides. Syntaxe, exemples (adresses e-mail, adresse postale), Google Sheets et pièges.">
+<meta property="og:url" content="https://tableurmalin.fr/astuces/joindre-texte-assembler-avec-separateur/">
+<meta property="og:locale" content="fr_FR">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "JOINDRE.TEXTE dans Excel : assembler une liste avec un séparateur", "description": "=JOINDRE.TEXTE(\", \";VRAI;A2:A8) réunit toute une plage en une seule cellule, en plaçant une virgule entre chaque valeur et en sautant les cellules vides. Syntaxe, exemples (adresses e-mail, adresse postale), Google Sheets et pièges.", "inLanguage": "fr", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "mainEntityOfPage": "https://tableurmalin.fr/astuces/joindre-texte-assembler-avec-separateur/", "author": {"@type": "Organization", "name": "Tableur Malin", "url": "https://tableurmalin.fr/"}, "publisher": {"@type": "Organization", "name": "Tableur Malin"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "JOINDRE.TEXTE dans Excel : assembler une liste avec un séparateur", "inLanguage": "fr", "step": [{"@type": "HowToStep", "position": 1, "text": "Cliquez dans la cellule qui doit recevoir le texte assemblé."}, {"@type": "HowToStep", "position": 2, "text": "Tapez =JOINDRE.TEXTE( puis le séparateur entre guillemets, par exemple \", \" pour une virgule suivie d'une espace."}, {"@type": "HowToStep", "position": 3, "text": "Tapez un point-virgule, puis VRAI pour ignorer les cellules vides."}, {"@type": "HowToStep", "position": 4, "text": "Tapez un point-virgule, puis sélectionnez la plage à réunir, par exemple A2:A8."}, {"@type": "HowToStep", "position": 5, "text": "Fermez la parenthèse et validez avec Entrée : =JOINDRE.TEXTE(\", \";VRAI;A2:A8)."}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://tableurmalin.fr/"}, {"@type": "ListItem", "position": 2, "name": "Astuces", "item": "https://tableurmalin.fr/astuces/"}, {"@type": "ListItem", "position": 3, "name": "JOINDRE.TEXTE", "item": "https://tableurmalin.fr/astuces/joindre-texte-assembler-avec-separateur/"}]}</script>
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="barre">
+  <a class="marque" href="../../index.html"><span class="marque-cellule" aria-hidden="true"></span>Tableur Malin</a>
+  <nav aria-label="Navigation principale">
+    <a href="../../astuces/index.html">Astuces</a>
+    <a href="../../pack-modeles/index.html">Pack de modèles</a>
+  </nav>
+</header>
+<main id="contenu">
+<nav class="fil" aria-label="Fil d'Ariane"><a href="../../index.html">Accueil</a> / <a href="../index.html">Astuces</a></nav>
+<article class="fiche">
+<h1>JOINDRE.TEXTE dans Excel : assembler une liste avec un séparateur</h1>
+<p class="fiche-meta">Fonctionne dans Excel, Google Sheets. Niveau intermédiaire.</p>
+<p class="bref">Tapez =JOINDRE.TEXTE(&quot;, &quot;;VRAI;A2:A8) : Excel réunit le contenu de A2 à A8 dans une seule cellule, avec une virgule et une espace entre chaque valeur. Le premier argument est le séparateur, entre guillemets ; le deuxième, VRAI, demande d&#x27;ignorer les cellules vides ; viennent ensuite les cellules ou les plages à assembler. La fonction existe dans Excel 2019, 2021, 2024 et Microsoft 365. Dans Google Sheets, elle s&#x27;appelle TEXTJOIN.</p>
+<h2>Les étapes</h2><ol class="etapes"><li>Cliquez dans la cellule qui doit recevoir le texte assemblé.</li><li>Tapez =JOINDRE.TEXTE( puis le séparateur entre guillemets, par exemple ", " pour une virgule suivie d'une espace.</li><li>Tapez un point-virgule, puis VRAI pour ignorer les cellules vides.</li><li>Tapez un point-virgule, puis sélectionnez la plage à réunir, par exemple A2:A8.</li><li>Fermez la parenthèse et validez avec <kbd>Entrée</kbd> : =JOINDRE.TEXTE(", ";VRAI;A2:A8).</li></ol>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=JOINDRE.TEXTE(&quot;, &quot;;VRAI;A2:A8)</code><button type="button" class="copier" data-copie="=JOINDRE.TEXTE(&quot;, &quot;;VRAI;A2:A8)">Copier</button></div><figcaption>Les valeurs de A2 à A8 à la suite, séparées par une virgule et une espace ; les cellules vides sont ignorées.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=JOINDRE.TEXTE(&quot;;&quot;;VRAI;C2:C50)</code><button type="button" class="copier" data-copie="=JOINDRE.TEXTE(&quot;;&quot;;VRAI;C2:C50)">Copier</button></div><figcaption>Une liste d&#x27;adresses e-mail séparées par des points-virgules, prête à coller dans le champ destinataires d&#x27;un message.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=JOINDRE.TEXTE(&quot; &quot;;VRAI;A2:D2)</code><button type="button" class="copier" data-copie="=JOINDRE.TEXTE(&quot; &quot;;VRAI;A2:D2)">Copier</button></div><figcaption>Civilité, prénom, deuxième prénom et nom réunis par une espace, sans double espace quand une cellule est vide.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=JOINDRE.TEXTE(&quot; - &quot;;VRAI;A2;C2;E2)</code><button type="button" class="copier" data-copie="=JOINDRE.TEXTE(&quot; - &quot;;VRAI;A2;C2;E2)">Copier</button></div><figcaption>On peut aussi citer des cellules séparées, une par une, au lieu d&#x27;une plage.</figcaption></figure>
+<h2>À savoir</h2><p>Avec le signe &amp; ou la fonction CONCAT, réunir dix cellules en les séparant par une virgule oblige à répéter dix fois le séparateur dans la formule. JOINDRE.TEXTE le demande une seule fois, accepte une plage entière et sait sauter les cellules vides. C'est la fonction à retenir dès qu'il y a plus de trois ou quatre éléments à assembler ; pour deux cellules, <a href="/astuces/reunir-deux-cellules-concatener/">le signe &amp;</a> reste le plus simple.</p><p><strong>La syntaxe.</strong> D'après l'aide de Microsoft : =JOINDRE.TEXTE(séparateur;ignorer_vide;texte1;[texte2];…). Le séparateur est un texte entre guillemets, qui peut compter plusieurs caractères ou être vide (""). Le deuxième argument vaut VRAI ou FAUX. Les arguments suivants sont les éléments à joindre : des cellules, des plages ou des textes entre guillemets, jusqu'à 252.</p><p><strong>VRAI ou FAUX ?</strong> Avec VRAI, une cellule vide est simplement sautée. Avec FAUX, elle compte comme un élément vide et le séparateur apparaît deux fois de suite : « Paris, , Lyon ». VRAI convient dans presque tous les cas ; FAUX sert quand la position de chaque élément doit rester visible, par exemple pour fabriquer une ligne de fichier CSV.</p><p><strong>Une plage sur plusieurs colonnes.</strong> Avec une plage comme A2:B8, l'exemple donné par Microsoft montre que les valeurs sont lues ligne par ligne : A2, B2, A3, B3, et ainsi de suite.</p><p><strong>Assembler seulement certaines lignes.</strong> Dans les versions qui disposent aussi de <a href="/astuces/unique-trier-filtre-fonctions-dynamiques/">FILTRE et UNIQUE</a>, les fonctions s'emboîtent : =JOINDRE.TEXTE(", ";VRAI;FILTRE(A2:A100;B2:B100="Lyon";"")) donne sur une seule ligne tous les noms dont la ville est Lyon, et =JOINDRE.TEXTE(", ";VRAI;UNIQUE(B2:B100)) la liste des villes, chacune une seule fois.</p><p><strong>Les nombres et les dates.</strong> JOINDRE.TEXTE reprend la valeur brute des cellules, pas leur format d'affichage : une date ressort sous la forme d'un nombre comme 46014. Pour l'afficher correctement, habillez-la avec <a href="/astuces/fonction-texte-format/">la fonction TEXTE</a> : =JOINDRE.TEXTE(" ";VRAI;"Rendez-vous le";TEXTE(A2;"jj/mm/aaaa")).</p>
+<h2>Dans Google Sheets</h2><p>Google Sheets possède la même fonction, présentée dans son aide en français sous son nom anglais : TEXTJOIN(délimiteur; ignorer_cellules_vides; texte1; [texte2; ...]). L'exemple devient =TEXTJOIN(", ";VRAI;A2:A8). Le fonctionnement est le même : un séparateur, VRAI pour sauter les cellules vides, puis les cellules ou les plages à réunir.</p>
+<h2>Les pièges à éviter</h2><ul><li>N&#x27;oubliez pas le deuxième argument : =JOINDRE.TEXTE(&quot;, &quot;;A2:A8) ne fonctionne pas comme prévu, car Excel attend VRAI ou FAUX avant la plage.</li><li>L&#x27;espace après la virgule fait partie du séparateur : &quot;, &quot; donne « Paris, Lyon », &quot;,&quot; donne « Paris,Lyon ».</li><li>D&#x27;après l&#x27;aide de Microsoft, si le texte obtenu dépasse 32 767 caractères, la limite d&#x27;une cellule, la fonction renvoie l&#x27;erreur #VALEUR!.</li><li>La fonction n&#x27;existe pas dans Excel 2016 et les versions antérieures : un classeur qui l&#x27;utilise y affichera #NOM?. Utilisez alors le signe &amp; ou CONCATENER.</li><li>Le résultat est un texte : même s&#x27;il ne contient que des chiffres, il ne peut plus servir tel quel dans une somme.</li></ul>
+</article>
+<section><h2>D'autres astuces</h2><ol class="feuille" start="1">
+<li><span class="num" aria-hidden="true">1</span><a class="lien-astuce" href="../../astuces/analyse-rapide-ctrl-q/index.html">Analyse rapide dans Excel : un total ou un graphique en deux clics avec Ctrl + Q</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+<li><span class="num" aria-hidden="true">2</span><a class="lien-astuce" href="../../astuces/separer-colonne-en-deux-convertir/index.html">Séparer une colonne en deux dans Excel : prénom et nom avec l&#x27;outil Convertir</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+<li><span class="num" aria-hidden="true">3</span><a class="lien-astuce" href="../../astuces/unique-trier-filtre-fonctions-dynamiques/index.html">UNIQUE, TRIER et FILTRE dans Excel : des listes qui se mettent à jour toutes seules</a><span class="meta">Excel, Google Sheets</span><span class="meta">Intermédiaire</span></li>
+</ol></section>
+<aside class="bande-pack">
+  <h2>Des tableaux déjà prêts, plutôt que de partir d'une feuille vide</h2>
+  <p>Le pack de modèles réunit vingt tableaux prêts à remplir (budget, factures, planning, stock, prêt, épargne), avec les formules
+  déjà en place. Il fonctionne dans Excel et dans Google Sheets.</p>
+  <a class="bouton" href="../../pack-modeles/index.html">Voir le contenu du pack</a>
+</aside>
+</main>
+<footer class="pied">
+  <p>Tableur Malin publie une astuce Excel ou Google Sheets par jour, en français.</p>
+  <p><a href="../../astuces/index.html">Toutes les astuces</a> <a href="../../pack-modeles/index.html">Pack de modèles</a>
+  <a href="../../mentions-legales/index.html">Mentions légales</a></p>
+  <p class="discret">Site indépendant, sans lien avec Microsoft ni Google. Excel et Google Sheets sont des marques
+  de leurs propriétaires respectifs.</p>
+</footer>
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>
