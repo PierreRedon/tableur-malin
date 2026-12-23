@@ -149,7 +149,7 @@ ASTUCES = [
                  "donne sur une seule ligne tous les noms dont la ville est Lyon, et "
                  "=JOINDRE.TEXTE(\", \";VRAI;UNIQUE(B2:B100)) la liste des villes, chacune une seule fois.</p>"
                  "<p><strong>Les nombres et les dates.</strong> JOINDRE.TEXTE reprend la valeur brute des "
-                 "cellules, pas leur format d'affichage : une date ressort sous la forme d'
+                 "cellules, pas leur format d'affichage : une date ressort sous la forme d'un nombre comme "
                  "46379. Pour l'afficher correctement, habillez-la avec "
                  "<a href=\"/astuces/fonction-texte-format/\">la fonction TEXTE</a> : "
                  "=JOINDRE.TEXTE(\" \";VRAI;\"Rendez-vous le\";TEXTE(A2;\"jj/mm/aaaa\")).</p>",
