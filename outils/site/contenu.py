@@ -39,6 +39,137 @@ PACK_MODELES = [
 
 ASTUCES = [
     {
+        "slug": "ligne-des-totaux-tableau", "etapes_excel": True,
+        "titre": "Ligne des totaux d'un tableau Excel : un total qui suit vos filtres, en une case à cocher",
+        "court": "Ligne des totaux d'un tableau",
+        "description": "Cliquez dans le tableau, ouvrez l'onglet Création de tableau et cochez Ligne des totaux : "
+                       "Excel ajoute le total en bas, et il ne compte que les lignes affichées quand vous filtrez. "
+                       "Étapes, autres calculs (moyenne, nombre, max), Google Sheets et pièges.",
+        "bref": "Cliquez dans un tableau créé avec Ctrl + T, ouvrez l'onglet Création de tableau et cochez la case "
+                "Ligne des totaux. Une ligne Total apparaît sous le tableau, avec la somme de la dernière colonne. "
+                "Cliquez sur une cellule de cette ligne pour choisir un autre calcul dans la liste déroulante. "
+                "Excel y écrit une formule SOUS.TOTAL : quand vous filtrez le tableau, le total ne tient compte "
+                "que des lignes affichées.",
+        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2026-12-24",
+        "video": "ligne-des-totaux-tableau",
+        "etapes": [
+            "Vos données doivent être dans un tableau : cliquez dans la liste et appuyez sur <kbd>Ctrl</kbd> + <kbd>T</kbd>, puis validez, si ce n'est pas déjà fait.",
+            "Cliquez sur n'importe quelle cellule du tableau.",
+            "Ouvrez l'onglet Création de tableau, qui n'apparaît dans le ruban que lorsqu'une cellule du tableau est sélectionnée. Dans les versions plus anciennes, il s'appelle Création, sous Outils de tableau.",
+            "Cochez la case Ligne des totaux : une ligne Total s'ajoute en bas du tableau, avec la somme de la dernière colonne.",
+            "Pour totaliser une autre colonne, cliquez sur sa cellule dans la ligne Total, puis sur la flèche qui apparaît, et choisissez Somme.",
+            "Dans cette même liste, choisissez un autre calcul si besoin, par exemple Moyenne, Nombre, Max ou Min.",
+        ],
+        "formules": [
+            ("=SOUS.TOTAL(109;[Ventes])", "La formule qu'Excel écrit lui-même dans la ligne des totaux : 109 désigne la somme, [Ventes] la colonne du tableau."),
+        ],
+        "texte": "<p>Sous une liste, le réflexe est d'écrire une formule SOMME. Elle fonctionne, mais elle a deux "
+                 "défauts : elle continue d'additionner les lignes masquées par un filtre, et il faut la "
+                 "déplacer ou la corriger quand la liste s'allonge. La ligne des totaux d'un tableau règle les "
+                 "deux problèmes d'un coup, sans rien taper.</p>"
+                 "<p><strong>Il faut d'abord un tableau.</strong> La case Ligne des totaux n'existe que pour "
+                 "les données mises sous forme de tableau. Si votre liste est encore une simple plage, "
+                 "transformez-la avec <a href=\"/astuces/liste-en-tableau-ctrl-t/\">Ctrl + T</a> : c'est "
+                 "l'affaire de deux touches.</p>"
+                 "<p><strong>Un total qui suit les filtres.</strong> D'après l'aide de Microsoft, la ligne des "
+                 "totaux utilise par défaut la fonction SOUS.TOTAL, qui permet d'inclure ou d'ignorer les lignes "
+                 "masquées. Pour une somme, Excel écrit =SOUS.TOTAL(109;[Ventes]). Résultat : si vous "
+                 "<a href=\"/astuces/filtrer-liste-ctrl-maj-l/\">filtrez le tableau</a> pour n'afficher que les "
+                 "ventes de Lyon, le total affiche la somme de Lyon, et il revient au total général dès que "
+                 "vous retirez le filtre.</p>"
+                 "<p><strong>Un calcul différent par colonne.</strong> Chaque cellule de la ligne Total possède "
+                 "sa propre liste déroulante. Vous pouvez afficher la somme des montants dans une colonne, le "
+                 "nombre de lignes dans une autre et une moyenne dans une troisième. La dernière entrée de la "
+                 "liste (« Autres fonctions » ou « Plus de fonctions », selon la version) donne accès à toutes "
+                 "les fonctions d'Excel, et vous pouvez aussi taper votre propre formule dans la cellule.</p>"
+                 "<p><strong>Au clavier.</strong> Dans Excel pour Windows, le raccourci Ctrl + Maj + T affiche ou "
+                 "masque en principe la ligne des totaux quand une cellule du tableau est sélectionnée. S'il ne "
+                 "réagit pas dans votre version, la case à cocher fait le même travail.</p>"
+                 "<p><strong>La retirer.</strong> Décochez simplement Ligne des totaux : la ligne disparaît, vos "
+                 "données ne sont pas touchées.</p>",
+        "sheets": "<p>Google Sheets propose aussi des tableaux : menu Format, puis « Convertir en tableau ». "
+                  "D'après l'aide de Google, un pied de tableau peut être affiché : ouvrez le menu du tableau "
+                  "(la flèche à côté de son nom), cliquez sur « Mise en forme du tableau » et cochez « Afficher "
+                  "le pied de page du tableau ». L'aide ne détaille pas les calculs proposés dans ce pied de "
+                  "page ; pour un total qui suit les filtres à coup sûr, écrivez sous vos données "
+                  "=SOUS.TOTAL(109;C2:C7), la fonction existe dans Sheets avec la même écriture.</p>",
+        "sheets_formule": "=SOUS.TOTAL(109;C2:C7)",
+        "pieges": [
+            "La case Ligne des totaux reste introuvable ? L'onglet Création de tableau ne s'affiche que si la cellule sélectionnée se trouve dans un tableau.",
+            "Par défaut, seule la dernière colonne reçoit un total. Pour les autres, cliquez sur la cellule voulue dans la ligne Total et choisissez le calcul dans la liste.",
+            "Quand la ligne des totaux est affichée, ce que vous tapez juste en dessous n'entre plus dans le tableau. Pour ajouter une ligne, placez-vous dans la dernière cellule de données et appuyez sur Tab, ou insérez une ligne dans le tableau.",
+            "Si la dernière colonne contient du texte, Excel y affiche un nombre de lignes au lieu d'une somme : c'est normal, changez de calcul ou de colonne.",
+            "Une formule SOMME écrite à côté du tableau continue, elle, de compter les lignes masquées par un filtre : ne soyez pas surpris de voir deux totaux différents.",
+        ],
+    },
+    {
+        "slug": "fractionner-texte-split",
+        "titre": "FRACTIONNER.TEXTE dans Excel (SPLIT dans Google Sheets) : couper un texte avec une formule",
+        "court": "FRACTIONNER.TEXTE et SPLIT",
+        "description": "=FRACTIONNER.TEXTE(A2;\" \") coupe le texte de A2 à chaque espace et range les morceaux dans "
+                       "les cellules voisines. Syntaxe, découpage en lignes, séparateurs répétés, versions "
+                       "concernées, SPLIT dans Google Sheets et pièges.",
+        "bref": "Tapez =FRACTIONNER.TEXTE(A2;\" \") : Excel coupe le contenu de A2 à chaque espace et place chaque "
+                "morceau dans une cellule, vers la droite. Le deuxième argument est le séparateur, entre "
+                "guillemets : une espace, une virgule, un tiret. Le résultat se met à jour quand le texte "
+                "change. La fonction existe dans Microsoft 365, Excel 2024 et Excel pour le web. Dans Google "
+                "Sheets, utilisez =SPLIT(A2;\" \").",
+        "outils": "Excel, Google Sheets", "niveau": "Intermédiaire", "date": "2026-12-24",
+        "etapes": [
+            "Vérifiez que les cellules situées à droite de la formule sont vides : le résultat s'y étend.",
+            "Avec « Marie Dupont » en A2, tapez en B2 =FRACTIONNER.TEXTE(A2;\" \") puis validez avec <kbd>Entrée</kbd> : Marie s'affiche en B2, Dupont en C2.",
+            "Changez le séparateur selon vos données : \"-\" pour une référence comme FR-2026-0417, \";\" pour une ligne de fichier CSV, \", \" pour une liste séparée par des virgules.",
+            "Pour ranger les morceaux les uns sous les autres plutôt que côte à côte, laissez le deuxième argument vide et indiquez le séparateur en troisième position : =FRACTIONNER.TEXTE(A2;;\", \").",
+            "Recopiez la formule vers le bas pour traiter les lignes suivantes.",
+        ],
+        "formules": [
+            ("=FRACTIONNER.TEXTE(A2;\" \")", "Coupe A2 à chaque espace, un morceau par colonne."),
+            ("=FRACTIONNER.TEXTE(A2;\"-\")", "FR-2026-0417 devient FR, 2026 et 0417 dans trois cellules."),
+            ("=FRACTIONNER.TEXTE(A2;;\", \")", "Coupe à chaque virgule suivie d'une espace, un morceau par ligne."),
+            ("=FRACTIONNER.TEXTE(A2;\" \";;VRAI)", "Le quatrième argument VRAI ignore les séparateurs qui se suivent : deux espaces d'affilée ne créent pas de cellule vide."),
+        ],
+        "texte": "<p>Découper un texte se faisait longtemps avec des assemblages de GAUCHE, DROITE, STXT et CHERCHE, "
+                 "ou avec l'outil Convertir, qui n'agit qu'une fois. FRACTIONNER.TEXTE fait le même travail en "
+                 "une seule formule, et le résultat suit les modifications du texte d'origine.</p>"
+                 "<p><strong>La syntaxe.</strong> D'après l'aide de Microsoft, la fonction accepte six "
+                 "arguments, dont deux seulement sont nécessaires au quotidien : le texte à couper et le "
+                 "séparateur de colonnes. Viennent ensuite, tous facultatifs : le séparateur de lignes ; VRAI "
+                 "pour ignorer les séparateurs consécutifs (par défaut, FAUX, ce qui crée une cellule vide) ; "
+                 "1 pour ne pas tenir compte des majuscules et minuscules dans le séparateur (par défaut 0, "
+                 "qui les distingue) ; enfin la valeur à afficher dans les cases manquantes d'un découpage en "
+                 "lignes et en colonnes, qui est #N/A par défaut.</p>"
+                 "<p><strong>Le séparateur peut compter plusieurs caractères.</strong> Avec \", \" (une virgule "
+                 "et une espace), Excel coupe uniquement là où les deux caractères se suivent. Pour une liste "
+                 "comme « Lyon, Paris, Nantes », cela évite de garder une espace au début de chaque ville.</p>"
+                 "<p><strong>Le résultat s'étend tout seul.</strong> Comme "
+                 "<a href=\"/astuces/unique-trier-filtre-fonctions-dynamiques/\">UNIQUE, TRIER et FILTRE</a>, "
+                 "FRACTIONNER.TEXTE est une fonction dynamique : la formule est écrite dans une cellule, les "
+                 "morceaux remplissent les cellules voisines. L'opération inverse se fait avec "
+                 "<a href=\"/astuces/joindre-texte-assembler-avec-separateur/\">JOINDRE.TEXTE</a>.</p>"
+                 "<p><strong>Si votre version ne l'a pas.</strong> La fonction n'est disponible que dans "
+                 "Microsoft 365, Excel 2024 et Excel pour le web. Dans les versions plus anciennes, utilisez "
+                 "l'outil <a href=\"/astuces/separer-colonne-en-deux-convertir/\">Convertir</a>, "
+                 "<a href=\"/astuces/remplissage-instantane-ctrl-e/\">le remplissage instantané avec Ctrl + E</a> "
+                 "ou les fonctions <a href=\"/astuces/extraire-texte-gauche-droite-stxt/\">GAUCHE, DROITE et "
+                 "STXT</a>.</p>",
+        "sheets": "<p>Dans Google Sheets, la fonction s'appelle SPLIT : =SPLIT(A2;\" \"). D'après l'aide de "
+                  "Google, sa syntaxe est SPLIT(texte; délimiteur; [séparer_à_chaque]; "
+                  "[supprimer_le_texte_vide]). Attention à une différence importante : par défaut, chaque "
+                  "caractère du délimiteur est traité séparément. =SPLIT(A2;\", \") coupe donc à chaque virgule "
+                  "et à chaque espace. Pour couper seulement là où la virgule et l'espace se suivent, ajoutez "
+                  "FAUX en troisième argument : =SPLIT(A2;\", \";FAUX). Le quatrième argument vaut VRAI par "
+                  "défaut : les séparateurs qui se suivent sont traités comme un seul, sans cellule vide.</p>",
+        "sheets_formule": '=SPLIT(A2;" ")',
+        "pieges": [
+            "Si une cellule gêne la zone où le résultat doit s'étendre, Excel affiche l'erreur #PROPAGATION! : videz les cellules concernées.",
+            "Dans Excel 2021, Excel 2019 et les versions antérieures, la fonction n'existe pas : la formule renvoie l'erreur #NOM?.",
+            "Les morceaux obtenus sont du texte, même quand ils ressemblent à des nombres : pour calculer avec, convertissez-les, par exemple avec CNUM.",
+            "Avec le séparateur Espace, « Jean Pierre Martin » occupe trois cellules : vérifiez les prénoms et les noms composés.",
+            "Dans Google Sheets, n'oubliez pas FAUX en troisième argument quand le séparateur compte plusieurs caractères, sinon le texte est coupé à chacun d'eux.",
+            "On ne peut pas modifier une seule cellule du résultat : tout se corrige dans la première cellule, celle qui contient la formule.",
+        ],
+    },
+    {
         "slug": "analyse-rapide-ctrl-q", "etapes_excel": True,
         "titre": "Analyse rapide dans Excel : un total ou un graphique en deux clics avec Ctrl + Q",
         "court": "Analyse rapide (Ctrl + Q)",

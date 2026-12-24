@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FRACTIONNER.TEXTE dans Excel (SPLIT dans Google Sheets) : couper un texte avec une formule | Tableur Malin</title>
+<meta name="description" content="=FRACTIONNER.TEXTE(A2;&quot; &quot;) coupe le texte de A2 à chaque espace et range les morceaux dans les cellules voisines. Syntaxe, découpage en lignes, séparateurs répétés, versions concernées, SPLIT dans Google Sheets et pièges.">
+<link rel="canonical" href="https://tableurmalin.fr/astuces/fractionner-texte-split/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Tableur Malin">
+<meta property="og:title" content="FRACTIONNER.TEXTE dans Excel (SPLIT dans Google Sheets) : couper un texte avec une formule | Tableur Malin">
+<meta property="og:description" content="=FRACTIONNER.TEXTE(A2;&quot; &quot;) coupe le texte de A2 à chaque espace et range les morceaux dans les cellules voisines. Syntaxe, découpage en lignes, séparateurs répétés, versions concernées, SPLIT dans Google Sheets et pièges.">
+<meta property="og:url" content="https://tableurmalin.fr/astuces/fractionner-texte-split/">
+<meta property="og:locale" content="fr_FR">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "FRACTIONNER.TEXTE dans Excel (SPLIT dans Google Sheets) : couper un texte avec une formule", "description": "=FRACTIONNER.TEXTE(A2;\" \") coupe le texte de A2 à chaque espace et range les morceaux dans les cellules voisines. Syntaxe, découpage en lignes, séparateurs répétés, versions concernées, SPLIT dans Google Sheets et pièges.", "inLanguage": "fr", "datePublished": "2026-12-24", "dateModified": "2026-12-24", "mainEntityOfPage": "https://tableurmalin.fr/astuces/fractionner-texte-split/", "author": {"@type": "Organization", "name": "Tableur Malin", "url": "https://tableurmalin.fr/"}, "publisher": {"@type": "Organization", "name": "Tableur Malin"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "FRACTIONNER.TEXTE dans Excel (SPLIT dans Google Sheets) : couper un texte avec une formule", "inLanguage": "fr", "step": [{"@type": "HowToStep", "position": 1, "text": "Vérifiez que les cellules situées à droite de la formule sont vides : le résultat s'y étend."}, {"@type": "HowToStep", "position": 2, "text": "Avec « Marie Dupont » en A2, tapez en B2 =FRACTIONNER.TEXTE(A2;\" \") puis validez avec Entrée : Marie s'affiche en B2, Dupont en C2."}, {"@type": "HowToStep", "position": 3, "text": "Changez le séparateur selon vos données : \"-\" pour une référence comme FR-2026-0417, \";\" pour une ligne de fichier CSV, \", \" pour une liste séparée par des virgules."}, {"@type": "HowToStep", "position": 4, "text": "Pour ranger les morceaux les uns sous les autres plutôt que côte à côte, laissez le deuxième argument vide et indiquez le séparateur en troisième position : =FRACTIONNER.TEXTE(A2;;\", \")."}, {"@type": "HowToStep", "position": 5, "text": "Recopiez la formule vers le bas pour traiter les lignes suivantes."}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://tableurmalin.fr/"}, {"@type": "ListItem", "position": 2, "name": "Astuces", "item": "https://tableurmalin.fr/astuces/"}, {"@type": "ListItem", "position": 3, "name": "FRACTIONNER.TEXTE et SPLIT", "item": "https://tableurmalin.fr/astuces/fractionner-texte-split/"}]}</script>
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="barre">
+  <a class="marque" href="../../index.html"><span class="marque-cellule" aria-hidden="true"></span>Tableur Malin</a>
+  <nav aria-label="Navigation principale">
+    <a href="../../astuces/index.html">Astuces</a>
+    <a href="../../pack-modeles/index.html">Pack de modèles</a>
+  </nav>
+</header>
+<main id="contenu">
+<nav class="fil" aria-label="Fil d'Ariane"><a href="../../index.html">Accueil</a> / <a href="../index.html">Astuces</a></nav>
+<article class="fiche">
+<h1>FRACTIONNER.TEXTE dans Excel (SPLIT dans Google Sheets) : couper un texte avec une formule</h1>
+<p class="fiche-meta">Fonctionne dans Excel, Google Sheets. Niveau intermédiaire.</p>
+<p class="bref">Tapez =FRACTIONNER.TEXTE(A2;&quot; &quot;) : Excel coupe le contenu de A2 à chaque espace et place chaque morceau dans une cellule, vers la droite. Le deuxième argument est le séparateur, entre guillemets : une espace, une virgule, un tiret. Le résultat se met à jour quand le texte change. La fonction existe dans Microsoft 365, Excel 2024 et Excel pour le web. Dans Google Sheets, utilisez =SPLIT(A2;&quot; &quot;).</p>
+<h2>Les étapes</h2><ol class="etapes"><li>Vérifiez que les cellules situées à droite de la formule sont vides : le résultat s'y étend.</li><li>Avec « Marie Dupont » en A2, tapez en B2 =FRACTIONNER.TEXTE(A2;" ") puis validez avec <kbd>Entrée</kbd> : Marie s'affiche en B2, Dupont en C2.</li><li>Changez le séparateur selon vos données : "-" pour une référence comme FR-2026-0417, ";" pour une ligne de fichier CSV, ", " pour une liste séparée par des virgules.</li><li>Pour ranger les morceaux les uns sous les autres plutôt que côte à côte, laissez le deuxième argument vide et indiquez le séparateur en troisième position : =FRACTIONNER.TEXTE(A2;;", ").</li><li>Recopiez la formule vers le bas pour traiter les lignes suivantes.</li></ol>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=FRACTIONNER.TEXTE(A2;&quot; &quot;)</code><button type="button" class="copier" data-copie="=FRACTIONNER.TEXTE(A2;&quot; &quot;)">Copier</button></div><figcaption>Coupe A2 à chaque espace, un morceau par colonne.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=FRACTIONNER.TEXTE(A2;&quot;-&quot;)</code><button type="button" class="copier" data-copie="=FRACTIONNER.TEXTE(A2;&quot;-&quot;)">Copier</button></div><figcaption>FR-2026-0417 devient FR, 2026 et 0417 dans trois cellules.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=FRACTIONNER.TEXTE(A2;;&quot;, &quot;)</code><button type="button" class="copier" data-copie="=FRACTIONNER.TEXTE(A2;;&quot;, &quot;)">Copier</button></div><figcaption>Coupe à chaque virgule suivie d&#x27;une espace, un morceau par ligne.</figcaption></figure>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=FRACTIONNER.TEXTE(A2;&quot; &quot;;;VRAI)</code><button type="button" class="copier" data-copie="=FRACTIONNER.TEXTE(A2;&quot; &quot;;;VRAI)">Copier</button></div><figcaption>Le quatrième argument VRAI ignore les séparateurs qui se suivent : deux espaces d&#x27;affilée ne créent pas de cellule vide.</figcaption></figure>
+<h2>À savoir</h2><p>Découper un texte se faisait longtemps avec des assemblages de GAUCHE, DROITE, STXT et CHERCHE, ou avec l'outil Convertir, qui n'agit qu'une fois. FRACTIONNER.TEXTE fait le même travail en une seule formule, et le résultat suit les modifications du texte d'origine.</p><p><strong>La syntaxe.</strong> D'après l'aide de Microsoft, la fonction accepte six arguments, dont deux seulement sont nécessaires au quotidien : le texte à couper et le séparateur de colonnes. Viennent ensuite, tous facultatifs : le séparateur de lignes ; VRAI pour ignorer les séparateurs consécutifs (par défaut, FAUX, ce qui crée une cellule vide) ; 1 pour ne pas tenir compte des majuscules et minuscules dans le séparateur (par défaut 0, qui les distingue) ; enfin la valeur à afficher dans les cases manquantes d'un découpage en lignes et en colonnes, qui est #N/A par défaut.</p><p><strong>Le séparateur peut compter plusieurs caractères.</strong> Avec ", " (une virgule et une espace), Excel coupe uniquement là où les deux caractères se suivent. Pour une liste comme « Lyon, Paris, Nantes », cela évite de garder une espace au début de chaque ville.</p><p><strong>Le résultat s'étend tout seul.</strong> Comme <a href="/astuces/unique-trier-filtre-fonctions-dynamiques/">UNIQUE, TRIER et FILTRE</a>, FRACTIONNER.TEXTE est une fonction dynamique : la formule est écrite dans une cellule, les morceaux remplissent les cellules voisines. L'opération inverse se fait avec <a href="/astuces/joindre-texte-assembler-avec-separateur/">JOINDRE.TEXTE</a>.</p><p><strong>Si votre version ne l'a pas.</strong> La fonction n'est disponible que dans Microsoft 365, Excel 2024 et Excel pour le web. Dans les versions plus anciennes, utilisez l'outil <a href="/astuces/separer-colonne-en-deux-convertir/">Convertir</a>, <a href="/astuces/remplissage-instantane-ctrl-e/">le remplissage instantané avec Ctrl + E</a> ou les fonctions <a href="/astuces/extraire-texte-gauche-droite-stxt/">GAUCHE, DROITE et STXT</a>.</p>
+<h2>Dans Google Sheets</h2><p>Dans Google Sheets, la fonction s'appelle SPLIT : =SPLIT(A2;" "). D'après l'aide de Google, sa syntaxe est SPLIT(texte; délimiteur; [séparer_à_chaque]; [supprimer_le_texte_vide]). Attention à une différence importante : par défaut, chaque caractère du délimiteur est traité séparément. =SPLIT(A2;", ") coupe donc à chaque virgule et à chaque espace. Pour couper seulement là où la virgule et l'espace se suivent, ajoutez FAUX en troisième argument : =SPLIT(A2;", ";FAUX). Le quatrième argument vaut VRAI par défaut : les séparateurs qui se suivent sont traités comme un seul, sans cellule vide.</p>
+<figure class="formule"><div class="formule-ligne"><span class="fx" aria-hidden="true">fx</span><code>=SPLIT(A2;&quot; &quot;)</code><button type="button" class="copier" data-copie="=SPLIT(A2;&quot; &quot;)">Copier</button></div></figure>
+<h2>Les pièges à éviter</h2><ul><li>Si une cellule gêne la zone où le résultat doit s&#x27;étendre, Excel affiche l&#x27;erreur #PROPAGATION! : videz les cellules concernées.</li><li>Dans Excel 2021, Excel 2019 et les versions antérieures, la fonction n&#x27;existe pas : la formule renvoie l&#x27;erreur #NOM?.</li><li>Les morceaux obtenus sont du texte, même quand ils ressemblent à des nombres : pour calculer avec, convertissez-les, par exemple avec CNUM.</li><li>Avec le séparateur Espace, « Jean Pierre Martin » occupe trois cellules : vérifiez les prénoms et les noms composés.</li><li>Dans Google Sheets, n&#x27;oubliez pas FAUX en troisième argument quand le séparateur compte plusieurs caractères, sinon le texte est coupé à chacun d&#x27;eux.</li><li>On ne peut pas modifier une seule cellule du résultat : tout se corrige dans la première cellule, celle qui contient la formule.</li></ul>
+</article>
+<section><h2>D'autres astuces</h2><ol class="feuille" start="1">
+<li><span class="num" aria-hidden="true">1</span><a class="lien-astuce" href="../../astuces/ligne-des-totaux-tableau/index.html">Ligne des totaux d&#x27;un tableau Excel : un total qui suit vos filtres, en une case à cocher</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+<li><span class="num" aria-hidden="true">2</span><a class="lien-astuce" href="../../astuces/analyse-rapide-ctrl-q/index.html">Analyse rapide dans Excel : un total ou un graphique en deux clics avec Ctrl + Q</a><span class="meta">Excel, Google Sheets</span><span class="meta">Débutant</span></li>
+<li><span class="num" aria-hidden="true">3</span><a class="lien-astuce" href="../../astuces/joindre-texte-assembler-avec-separateur/index.html">JOINDRE.TEXTE dans Excel : assembler une liste avec un séparateur</a><span class="meta">Excel, Google Sheets</span><span class="meta">Intermédiaire</span></li>
+</ol></section>
+<aside class="bande-pack">
+  <h2>Des tableaux déjà prêts, plutôt que de partir d'une feuille vide</h2>
+  <p>Le pack de modèles réunit vingt tableaux prêts à remplir (budget, factures, planning, stock, prêt, épargne), avec les formules
+  déjà en place. Il fonctionne dans Excel et dans Google Sheets.</p>
+  <a class="bouton" href="../../pack-modeles/index.html">Voir le contenu du pack</a>
+</aside>
+</main>
+<footer class="pied">
+  <p>Tableur Malin publie une astuce Excel ou Google Sheets par jour, en français.</p>
+  <p><a href="../../astuces/index.html">Toutes les astuces</a> <a href="../../pack-modeles/index.html">Pack de modèles</a>
+  <a href="../../mentions-legales/index.html">Mentions légales</a></p>
+  <p class="discret">Site indépendant, sans lien avec Microsoft ni Google. Excel et Google Sheets sont des marques
+  de leurs propriétaires respectifs.</p>
+</footer>
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>
