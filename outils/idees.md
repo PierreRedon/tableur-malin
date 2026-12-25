@@ -58,7 +58,7 @@ Mode d'emploi pour la routine du jour :
 - [x] Séparer une colonne en deux (Données, Convertir) — separer-colonne-en-deux-convertir
 - [x] Analyse rapide (Ctrl + Q) : totaux et graphiques proposés — analyse-rapide-ctrl-q
 - [x] Ligne des totaux d'un tableau en un clic — ligne-des-totaux-tableau
-- [ ] Segments : des boutons pour filtrer un tableau
+- [x] Segments : des boutons pour filtrer un tableau — segments-filtrer-tableau
 - [ ] Nommer une cellule pour écrire =Prix*TVA
 - [ ] Changer d'onglet au clavier (Ctrl + Page suivante)
 - [ ] Masquer une colonne (Ctrl + 0) ou une ligne (Ctrl + 9)
@@ -123,7 +123,7 @@ Mode d'emploi pour la routine du jour :
 - [x] UNIQUE, TRIER, FILTRE : les fonctions dynamiques — unique-trier-filtre-fonctions-dynamiques
 - [x] JOINDRE.TEXTE : assembler une liste avec un séparateur — joindre-texte-assembler-avec-separateur
 - [x] FRACTIONNER.TEXTE / SPLIT : couper un texte — fractionner-texte-split
-- [ ] Créer un tableau croisé dynamique pas à pas
+- [x] Créer un tableau croisé dynamique pas à pas — tableau-croise-dynamique-pas-a-pas
 - [ ] Créer un graphique et choisir le bon type
 - [ ] Graphique à deux axes
 - [ ] Mise en forme conditionnelle : colorer une ligne entière selon une cellule

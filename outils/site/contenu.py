@@ -39,6 +39,143 @@ PACK_MODELES = [
 
 ASTUCES = [
     {
+        "slug": "segments-filtrer-tableau", "etapes_excel": True,
+        "titre": "Segments dans Excel : des boutons pour filtrer un tableau en un clic",
+        "court": "Segments : filtrer avec des boutons",
+        "description": "Cliquez dans le tableau, ouvrez l'onglet Insertion, cliquez sur Segment et cochez une "
+                       "colonne : Excel affiche un bouton par valeur, et un clic filtre le tableau. Étapes, "
+                       "sélection multiple, effacer le filtre, Google Sheets et pièges.",
+        "bref": "Cliquez dans un tableau créé avec Ctrl + T, ouvrez l'onglet Insertion et cliquez sur Segment. "
+                "Dans la boîte Insérer des segments, cochez la colonne qui servira de filtre, par exemple Ville, "
+                "puis validez avec OK. Un panneau apparaît avec un bouton par ville : cliquez sur Lyon, le "
+                "tableau n'affiche plus que les lignes de Lyon. Maintenez Ctrl pour choisir plusieurs boutons.",
+        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2026-12-25",
+        "video": "segments-filtrer-tableau",
+        "etapes": [
+            "Vos données doivent être dans un tableau : cliquez dans la liste et appuyez sur <kbd>Ctrl</kbd> + <kbd>T</kbd>, puis validez, si ce n'est pas déjà fait.",
+            "Cliquez sur n'importe quelle cellule du tableau.",
+            "Ouvrez l'onglet Insertion et cliquez sur Segment.",
+            "Dans la boîte de dialogue Insérer des segments, cochez la ou les colonnes qui serviront de filtre, par exemple Ville, puis cliquez sur OK.",
+            "Un segment apparaît pour chaque colonne cochée, avec un bouton par valeur. Cliquez sur un bouton, par exemple Lyon : le tableau n'affiche plus que les lignes correspondantes.",
+            "Pour afficher plusieurs valeurs à la fois, maintenez la touche <kbd>Ctrl</kbd> enfoncée et cliquez sur les boutons voulus.",
+            "Pour tout réafficher, cliquez sur l'icône Effacer le filtre, en haut à droite du segment.",
+        ],
+        "formules": [],
+        "texte": "<p>Le filtre classique fonctionne bien, mais il oblige à ouvrir une petite flèche, à décocher, "
+                 "à recocher, puis à valider. Un segment fait le même travail avec des boutons toujours "
+                 "visibles : un clic sur Lyon, un clic sur Paris, et le tableau suit. C'est aussi beaucoup "
+                 "plus lisible : on voit d'un coup d'œil quel filtre est actif.</p>"
+                 "<p><strong>Il faut d'abord un tableau.</strong> Les segments s'appliquent aux données mises "
+                 "sous forme de tableau et aux tableaux croisés dynamiques, pas à une simple plage de "
+                 "cellules. Si votre liste n'est pas encore un tableau, transformez-la avec "
+                 "<a href=\"/astuces/liste-en-tableau-ctrl-t/\">Ctrl + T</a>. Une fois dans le tableau, vous "
+                 "trouverez aussi le bouton Insérer un segment dans l'onglet Création de tableau.</p>"
+                 "<p><strong>Un segment par colonne.</strong> D'après l'aide de Microsoft, Excel crée un "
+                 "segment pour chaque champ coché dans la boîte Insérer des segments. Avec un segment Ville et "
+                 "un segment Produit, vous combinez les deux : un clic sur Lyon, un clic sur Stylos, et seules "
+                 "les ventes de stylos à Lyon restent affichées.</p>"
+                 "<p><strong>Plusieurs boutons à la fois.</strong> Maintenez Ctrl et cliquez sur chaque valeur "
+                 "à afficher. Pour revenir à la liste complète, cliquez sur l'icône Effacer le filtre du "
+                 "segment.</p>"
+                 "<p><strong>Un total qui suit.</strong> Un segment applique un vrai filtre au tableau. Si vous "
+                 "avez affiché la <a href=\"/astuces/ligne-des-totaux-tableau/\">ligne des totaux</a>, elle ne "
+                 "compte donc que les lignes laissées visibles par le segment.</p>"
+                 "<p><strong>Déplacer ou retirer le segment.</strong> Le segment est un objet posé sur la "
+                 "feuille : faites-le glisser où vous voulez, à côté du tableau plutôt que dessus. Pour le "
+                 "retirer, sélectionnez-le et appuyez sur Suppr, ou faites un clic droit et choisissez la "
+                 "commande Supprimer. Vos données ne sont pas touchées.</p>"
+                 "<p><strong>Versions.</strong> La page d'aide de Microsoft sur les segments couvre Excel pour "
+                 "Microsoft 365, Excel 2024, Excel 2021 et Excel pour le web, sous Windows comme sur Mac. Les "
+                 "segments de tableau existent depuis Excel 2013.</p>",
+        "sheets": "<p>Google Sheets propose aussi des segments : menu Données, puis « Ajouter un segment ». "
+                  "D'après l'aide de Google, on choisit ensuite, à droite, la colonne qui servira de filtre, "
+                  "puis on clique sur le segment pour choisir « Filtrer par condition » ou « Filtrer par "
+                  "valeurs », en décochant les valeurs à masquer. Ce n'est donc pas un bouton par valeur comme "
+                  "dans Excel, mais une liste à cocher. Un segment ne filtre qu'une colonne : ajoutez-en "
+                  "plusieurs pour filtrer sur plusieurs colonnes. Toujours d'après l'aide, le segment agit sur "
+                  "les graphiques et les tableaux croisés dynamiques de la feuille qui utilisent les mêmes "
+                  "données, mais pas sur les formules.</p>",
+        "pieges": [
+            "Votre liste n'est pas un tableau ? Le segment ne peut pas s'y appliquer : transformez-la d'abord avec Ctrl + T.",
+            "Un bouton reste actif tant que vous ne l'avez pas effacé : si des lignes semblent avoir disparu, regardez d'abord vos segments et cliquez sur Effacer le filtre.",
+            "Supprimer le segment ne supprime aucune donnée, mais pensez à effacer le filtre avant, pour être sûr de retrouver toutes vos lignes.",
+            "Sans la touche Ctrl, un clic sur un deuxième bouton remplace le premier choix au lieu de s'y ajouter.",
+            "Évitez les segments sur une colonne aux valeurs presque toutes différentes (montants, numéros de facture) : vous obtiendriez un bouton par ligne. Ils sont faits pour les catégories : ville, mois, statut, vendeur.",
+            "Dans Google Sheets, le segment ne modifie pas le résultat des formules de la feuille : elles continuent de calculer sur toutes les lignes.",
+        ],
+    },
+    {
+        "slug": "tableau-croise-dynamique-pas-a-pas",
+        "titre": "Créer un tableau croisé dynamique dans Excel, pas à pas",
+        "court": "Créer un tableau croisé dynamique",
+        "description": "Cliquez dans vos données, onglet Insertion, Tableau croisé dynamique, OK, puis cochez les "
+                       "champs : Excel calcule les totaux par catégorie sans aucune formule. Préparation des "
+                       "données, zones Lignes, Colonnes et Valeurs, actualisation, Google Sheets et pièges.",
+        "bref": "Cliquez dans votre liste, ouvrez l'onglet Insertion et cliquez sur Tableau croisé dynamique. "
+                "Gardez Nouvelle feuille de calcul et validez avec OK. Dans le volet Champs de tableau croisé "
+                "dynamique, cochez par exemple Ville et Ventes : Excel affiche aussitôt le total des ventes "
+                "par ville, sans formule. Vos données d'origine ne sont pas modifiées.",
+        "outils": "Excel, Google Sheets", "niveau": "Intermédiaire", "date": "2026-12-25",
+        "etapes": [
+            "Préparez la liste : une ligne de titres tout en haut, un titre dans chaque colonne, pas de cellules fusionnées, une ligne par vente, par dépense ou par commande.",
+            "Cliquez sur une cellule de la liste.",
+            "Ouvrez l'onglet Insertion et cliquez sur Tableau croisé dynamique.",
+            "Vérifiez la plage proposée, gardez l'option Nouvelle feuille de calcul et cliquez sur OK.",
+            "Dans le volet Champs de tableau croisé dynamique, à droite, cochez le champ à regrouper, par exemple Ville : il se place dans la zone Lignes.",
+            "Cochez le champ à additionner, par exemple Ventes : il se place dans la zone Valeurs, et le total par ville s'affiche.",
+            "Pour croiser avec un second critère, faites glisser un autre champ, par exemple Produit, dans la zone Colonnes.",
+        ],
+        "formules": [],
+        "texte": "<p>Un tableau croisé dynamique, souvent abrégé en TCD, sert à résumer une longue liste : le "
+                 "total des ventes par ville, le nombre de commandes par mois, la dépense moyenne par "
+                 "catégorie. Il fait peur à cause de son nom, mais il se construit en cochant des cases, et il "
+                 "ne touche jamais aux données d'origine : si le résultat ne vous plaît pas, décochez et "
+                 "recommencez.</p>"
+                 "<p><strong>Des données bien rangées.</strong> D'après l'aide de Microsoft, les données "
+                 "doivent être organisées en colonnes, chaque colonne ayant un en-tête non vide, sur une seule "
+                 "ligne, sans double ligne de titres ni cellules fusionnées. Microsoft conseille aussi de "
+                 "mettre la liste sous forme de tableau, par exemple avec "
+                 "<a href=\"/astuces/liste-en-tableau-ctrl-t/\">Ctrl + T</a> : les lignes ajoutées plus tard "
+                 "seront alors prises en compte à l'actualisation.</p>"
+                 "<p><strong>Les zones.</strong> Le volet Champs de tableau croisé dynamique liste vos titres "
+                 "de colonnes en haut, et des zones en bas. Lignes : les catégories affichées les unes sous "
+                 "les autres. Colonnes : les catégories affichées côte à côte. Valeurs : les nombres à "
+                 "calculer. Une dernière zone, Filtres, sert à n'afficher qu'une partie des données. Quand "
+                 "vous cochez un champ, Excel le range lui-même : d'après l'aide, les champs non numériques "
+                 "vont dans Lignes, les dates dans Colonnes et les champs numériques dans Valeurs. Vous pouvez "
+                 "ensuite les faire glisser d'une zone à l'autre.</p>"
+                 "<p><strong>Changer le calcul.</strong> Par défaut, un champ numérique est additionné, et un "
+                 "champ de texte est compté. Pour obtenir une moyenne, un maximum ou un nombre, cliquez sur la "
+                 "flèche à droite du champ dans la zone Valeurs, puis sur Paramètres des champs de valeurs, et "
+                 "choisissez le calcul. La même boîte de dialogue contient un onglet Afficher les valeurs, "
+                 "qui permet par exemple d'afficher chaque total en pourcentage du total général.</p>"
+                 "<p><strong>Actualiser.</strong> C'est la différence majeure avec une formule : un tableau "
+                 "croisé dynamique ne se recalcule pas tout seul. Après avoir modifié ou ajouté des données, "
+                 "faites un clic droit dans le tableau croisé dynamique et choisissez Actualiser. Le bouton "
+                 "Actualiser tout du ruban met à jour tous ceux du classeur.</p>"
+                 "<p><strong>Aller plus loin.</strong> Pour filtrer le résultat avec des boutons, ajoutez un "
+                 "<a href=\"/astuces/segments-filtrer-tableau/\">segment</a>. Et si vous préférez un résultat "
+                 "qui se met à jour sans rien faire, les formules "
+                 "<a href=\"/astuces/somme-si/\">SOMME.SI</a> et "
+                 "<a href=\"/astuces/somme-si-ens/\">SOMME.SI.ENS</a> calculent elles aussi un total par "
+                 "catégorie.</p>",
+        "sheets": "<p>Dans Google Sheets, sélectionnez les cellules de vos données (chaque colonne doit avoir un "
+                  "en-tête), puis ouvrez le menu Insertion et cliquez sur « Tableau croisé dynamique ». Dans "
+                  "le panneau latéral, cliquez sur Ajouter à côté de Lignes ou de Colonnes pour choisir un "
+                  "champ, puis sur Ajouter à côté de Valeurs pour choisir le nombre à calculer. D'après "
+                  "l'aide de Google, le tableau croisé dynamique se met à jour quand vous modifiez les "
+                  "cellules d'origine : il n'y a pas de bouton Actualiser à utiliser. Sheets peut aussi "
+                  "proposer des tableaux tout faits dans la rubrique Suggestions du panneau.</p>",
+        "pieges": [
+            "Vous avez modifié les données et les totaux n'ont pas bougé ? Dans Excel, c'est normal : faites un clic droit dans le tableau croisé dynamique, puis Actualiser.",
+            "Une colonne sans titre empêche la création : Excel signale un nom de champ non valide. Donnez un titre à chaque colonne.",
+            "Les lignes ajoutées sous la liste ne sont pas prises en compte si la source est une simple plage : mettez la liste sous forme de tableau avant de créer le tableau croisé dynamique.",
+            "Excel affiche un nombre de lignes au lieu d'une somme ? La colonne contient du texte ou des nombres enregistrés comme du texte : corrigez-les, ou changez le calcul dans Paramètres des champs de valeurs.",
+            "Le volet des champs a disparu ? Cliquez simplement dans le tableau croisé dynamique : il ne s'affiche que lorsqu'une de ses cellules est sélectionnée.",
+            "On ne peut pas taper une valeur à la main dans un tableau croisé dynamique : corrigez la donnée dans la liste d'origine, puis actualisez.",
+        ],
+    },
+    {
         "slug": "ligne-des-totaux-tableau", "etapes_excel": True,
         "titre": "Ligne des totaux d'un tableau Excel : un total qui suit vos filtres, en une case à cocher",
         "court": "Ligne des totaux d'un tableau",
