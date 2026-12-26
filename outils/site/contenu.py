@@ -39,6 +39,151 @@ PACK_MODELES = [
 
 ASTUCES = [
     {
+        "slug": "nommer-une-cellule", "etapes_excel": True,
+        "titre": "Nommer une cellule dans Excel pour écrire =B4*TVA au lieu de =B4*$B$1",
+        "court": "Nommer une cellule (=B4*TVA)",
+        "description": "Cliquez sur la cellule, tapez un nom dans la zone Nom, à gauche de la barre de formule, puis "
+                       "validez avec Entrée : vous pouvez ensuite écrire =B4*TVA. Étapes, règles des noms, "
+                       "Gestionnaire de noms, plages nommées de Google Sheets et pièges.",
+        "bref": "Cliquez sur la cellule à nommer, par exemple B1, qui contient le taux de TVA. Cliquez dans la zone "
+                "Nom, à l'extrémité gauche de la barre de formule, tapez TVA et validez avec Entrée. Vous pouvez "
+                "maintenant écrire =B4*TVA au lieu de =B4*$B$1 : la formule se lit toute seule, et le nom ne se "
+                "décale pas quand vous la recopiez.",
+        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2026-12-26",
+        "video": "nommer-une-cellule",
+        "etapes": [
+            "Cliquez sur la cellule à nommer, par exemple B1, qui contient le taux de TVA (20 %).",
+            "Cliquez dans la zone Nom, à l'extrémité gauche de la barre de formule : c'est la case qui affiche B1.",
+            "Tapez le nom voulu, sans espace, par exemple TVA.",
+            "Validez avec <kbd>Entrée</kbd>. Sans cette touche, le nom n'est pas enregistré.",
+            "Dans une autre cellule, écrivez votre formule avec le nom : =B4*TVA, puis validez avec <kbd>Entrée</kbd>.",
+            "Recopiez la formule vers le bas : B4 devient B5, B6, B7, mais TVA désigne toujours la cellule B1.",
+        ],
+        "formules": [
+            ("=B4*TVA", "Le prix hors taxes de B4 multiplié par la cellule nommée TVA : le montant de la TVA."),
+            ("=B4*(1+TVA)", "Le prix toutes taxes comprises."),
+            ("=B4*$B$1", "La même formule sans nom : elle fonctionne aussi, mais il faut aller voir ce que contient B1."),
+            ("=SOMME(Ventes)", "Un nom peut aussi désigner une plage entière, ici une plage nommée Ventes."),
+        ],
+        "texte": "<p>Une formule comme =B4*$B$1 est juste, mais elle ne dit pas ce qu'elle calcule : il faut "
+                 "aller voir ce qui se trouve en B1. En donnant un nom à cette cellule, la même formule devient "
+                 "=B4*TVA. Vous la relirez sans effort dans six mois, et la personne qui reprendra votre fichier "
+                 "aussi.</p>"
+                 "<p><strong>La zone Nom.</strong> C'est la petite case située à l'extrémité gauche de la barre "
+                 "de formule, celle qui affiche d'habitude la référence de la cellule sélectionnée. D'après "
+                 "l'aide de Microsoft, il suffit de sélectionner la cellule, de taper un nom dans cette zone et "
+                 "d'appuyer sur Entrée. Une fois le nom créé, la zone Nom l'affiche à la place de B1 quand vous "
+                 "cliquez sur la cellule.</p>"
+                 "<p><strong>Un nom ne se décale pas.</strong> L'aide de Microsoft le précise : par défaut, les "
+                 "noms utilisent des références absolues. Autrement dit, TVA se comporte comme $B$1 : quand vous "
+                 "recopiez la formule vers le bas, le nom continue de désigner la même cellule. Vous n'avez plus "
+                 "à penser aux dollars, ni à la touche "
+                 "<a href=\"/astuces/bloquer-cellule-formule-dollar-f4/\">F4</a>.</p>"
+                 "<p><strong>Les règles à respecter.</strong> Toujours d'après Microsoft : le premier caractère "
+                 "doit être une lettre, un trait de soulignement (_) ou une barre oblique inverse ; le nom ne "
+                 "peut pas contenir d'espace ; il ne peut pas être identique à une référence de cellule, comme "
+                 "Z$100 ; il peut compter jusqu'à 255 caractères ; et Excel ne fait pas de différence entre "
+                 "majuscules et minuscules. Pour séparer deux mots, écrivez Taux_TVA ou TauxTVA.</p>"
+                 "<p><strong>Le nom dans la formule.</strong> Quand vous tapez les premières lettres d'un nom "
+                 "dans une formule, Excel le propose dans la liste qui s'affiche sous la cellule, au milieu des "
+                 "fonctions : vous pouvez le choisir dans cette liste au lieu de le taper en entier.</p>"
+                 "<p><strong>Modifier ou supprimer un nom.</strong> Ouvrez l'onglet Formules et, dans le groupe "
+                 "Noms définis, cliquez sur Gestionnaire de noms. La fenêtre liste tous les noms du classeur : "
+                 "le bouton Modifier permet de changer un nom ou la cellule qu'il désigne, le bouton Supprimer "
+                 "de le retirer. Le bouton Définir un nom, dans le même groupe, est l'autre façon de créer un "
+                 "nom, avec plus d'options que la zone Nom.</p>"
+                 "<p><strong>Aller quelque part.</strong> La zone Nom sert aussi à se déplacer : ouvrez sa "
+                 "liste déroulante et choisissez un nom, Excel sélectionne aussitôt la cellule ou la plage "
+                 "correspondante.</p>"
+                 "<p><strong>Versions.</strong> Les pages d'aide de Microsoft sur les noms couvrent Excel pour "
+                 "Microsoft 365, Excel 2024, Excel 2021, Excel 2019 et Excel 2016, sous Windows comme sur Mac, "
+                 "ainsi qu'Excel pour le web. Pour calculer une TVA pas à pas, voyez aussi la page "
+                 "<a href=\"/astuces/calculer-tva-ht-ttc/\">passer du HT au TTC</a>.</p>",
+        "sheets": "<p>Dans Google Sheets, on parle de plages nommées. D'après l'aide de Google : sélectionnez la "
+                  "ou les cellules à nommer, ouvrez le menu Données et cliquez sur « Plages nommées ». Un panneau "
+                  "s'affiche à droite : saisissez le nom, puis cliquez sur OK. Le nom s'utilise ensuite de la "
+                  "même façon dans une formule, par exemple =B4*TVA. Les règles sont un peu plus strictes que "
+                  "dans Excel : seulement des lettres, des chiffres et des traits de soulignement, pas d'espace "
+                  "ni de ponctuation, pas de chiffre en premier caractère, 250 caractères au plus, et rien qui "
+                  "ressemble à une référence comme A1.</p>",
+        "pieges": [
+            "Vous avez tapé le nom puis cliqué ailleurs ? Il n'est pas enregistré : il faut valider avec Entrée dans la zone Nom.",
+            "Les espaces sont interdits : « Taux TVA » est refusé, écrivez Taux_TVA ou TauxTVA.",
+            "Un nom ne peut pas ressembler à une référence de cellule : TVA1 ou AB12 sont refusés, car ce sont des cellules de la feuille.",
+            "Si vous tapez dans la zone Nom un nom qui existe déjà, Excel ne le déplace pas : il sélectionne la cellule qui porte déjà ce nom. Pour le modifier, passez par le Gestionnaire de noms.",
+            "Une formule qui utilise un nom supprimé ou mal orthographié affiche l'erreur #NOM? : vérifiez l'orthographe, ou recréez le nom.",
+            "D'après Microsoft, les lettres C et R seules (ainsi que c et r) ne peuvent pas servir de nom.",
+        ],
+    },
+    {
+        "slug": "creer-un-graphique-choisir-le-type",
+        "titre": "Créer un graphique dans Excel et choisir le bon type",
+        "court": "Créer un graphique et choisir son type",
+        "description": "Sélectionnez vos données, ouvrez l'onglet Insertion et cliquez sur Graphiques recommandés : "
+                       "Excel propose des graphiques adaptés. Colonnes, courbes, secteurs ou barres : quel type "
+                       "pour quelles données, comment en changer, Google Sheets et pièges.",
+        "bref": "Sélectionnez vos données, titres compris, ouvrez l'onglet Insertion et cliquez sur Graphiques "
+                "recommandés. Cliquez sur une proposition pour voir son aperçu, puis sur OK. Pour comparer des "
+                "catégories, choisissez des colonnes ou des barres ; pour une évolution dans le temps, une "
+                "courbe ; pour les parts d'un total, un graphique en secteurs.",
+        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2026-12-26",
+        "etapes": [
+            "Sélectionnez les cellules à représenter, en incluant la ligne de titres et la colonne des libellés : par exemple de A1 à B7 pour des mois et des ventes.",
+            "Ouvrez l'onglet Insertion et, dans le groupe Graphiques, cliquez sur Graphiques recommandés.",
+            "Dans l'onglet Graphiques recommandés de la fenêtre, cliquez sur une proposition pour afficher son aperçu avec vos données.",
+            "Si aucune proposition ne convient, cliquez sur l'onglet Tous les graphiques pour voir tous les types disponibles.",
+            "Cliquez sur le graphique choisi, puis sur OK : il s'ajoute sur la feuille.",
+            "Utilisez les boutons qui apparaissent en haut à droite du graphique (Éléments de graphique, Styles de graphique, Filtres de graphique) pour ajouter un titre ou des étiquettes, changer l'apparence ou masquer des données.",
+        ],
+        "formules": [],
+        "texte": "<p>Créer un graphique prend quelques secondes. Le plus difficile est de choisir le bon : un "
+                 "graphique mal choisi peut rendre des chiffres simples plus confus qu'un tableau. Le bouton "
+                 "Graphiques recommandés fait une première sélection à partir de vos données, mais c'est à "
+                 "vous de savoir ce que vous voulez montrer.</p>"
+                 "<p><strong>Comparer des catégories : colonnes ou barres.</strong> Les ventes par produit, les "
+                 "dépenses par poste : un graphique en colonnes convient presque toujours. Excel le range sous "
+                 "le nom d'histogramme. Quand les libellés sont longs, préférez le graphique à barres, qui est "
+                 "le même tourné à l'horizontale : d'après l'aide de Microsoft, il est indiqué lorsque les "
+                 "étiquettes des axes sont longues.</p>"
+                 "<p><strong>Montrer une évolution : courbes.</strong> Un chiffre d'affaires mois par mois, un "
+                 "poids ou une température jour après jour : d'après Microsoft, les graphiques en courbes sont "
+                 "idéaux pour afficher des tendances à intervalles réguliers. Le temps se lit de gauche à "
+                 "droite, et la pente montre tout de suite si cela monte ou descend.</p>"
+                 "<p><strong>Montrer les parts d'un total : secteurs.</strong> Le fameux camembert n'est adapté "
+                 "que dans un cas précis. Microsoft le conseille quand vous n'avez qu'une seule série de "
+                 "données, aucune valeur négative, presque aucune valeur nulle et pas plus de sept "
+                 "catégories. Au-delà, les parts deviennent trop fines pour être comparées : un graphique à "
+                 "barres trié sera plus lisible.</p>"
+                 "<p><strong>Relier deux mesures : nuage de points.</strong> Pour voir si deux séries de nombres "
+                 "varient ensemble, par exemple le budget publicitaire et les ventes, c'est le nuage de points "
+                 "qu'il faut : chaque point est placé selon deux valeurs numériques.</p>"
+                 "<p><strong>Changer d'avis.</strong> Rien n'est définitif. Cliquez sur le graphique, ouvrez "
+                 "l'onglet Création de graphique qui apparaît dans le ruban (son nom varie un peu selon la "
+                 "version) et cliquez sur Modifier le type de graphique : vous retrouvez la même fenêtre, et "
+                 "vos données ne sont pas touchées.</p>"
+                 "<p><strong>Plus vite encore.</strong> Pour un premier aperçu, le raccourci "
+                 "<a href=\"/astuces/graphique-en-une-touche-alt-f1/\">Alt + F1</a> crée le graphique par "
+                 "défaut en une touche. Et pour une simple tendance à côté d'un chiffre, un "
+                 "<a href=\"/astuces/graphique-sparkline/\">mini-graphique dans une cellule</a> suffit "
+                 "souvent.</p>"
+                 "<p><strong>Versions.</strong> La page d'aide de Microsoft sur les graphiques recommandés "
+                 "couvre Excel pour Microsoft 365, Excel 2024, Excel 2021, Excel 2019 et Excel 2016.</p>",
+        "sheets": "<p>Dans Google Sheets, sélectionnez les cellules à inclure, ouvrez le menu Insertion et "
+                  "cliquez sur Graphique. Sheets choisit un type lui-même et ouvre un panneau à droite. Pour en "
+                  "changer, d'après l'aide de Google : double-cliquez sur le graphique, ouvrez l'onglet de "
+                  "configuration du panneau, cliquez sur la flèche sous « Type de graphique » et choisissez un "
+                  "graphique dans la liste. L'onglet Personnaliser sert ensuite à modifier le titre, dans la "
+                  "rubrique « Titre du graphique et des axes ».</p>",
+        "pieges": [
+            "N'incluez pas la ligne de total dans la sélection : elle apparaîtrait comme une colonne géante qui écrase toutes les autres.",
+            "Un graphique en secteurs avec dix ou quinze parts est illisible : au-delà de sept catégories, passez aux barres.",
+            "Une courbe suppose un ordre, en général le temps. Pour des catégories sans ordre (des villes, des produits), utilisez des colonnes : relier les points n'aurait pas de sens.",
+            "Méfiez-vous des effets 3D : ils déforment les proportions et rendent les valeurs plus difficiles à comparer.",
+            "Sans la ligne de titres dans la sélection, la légende affiche Série1, Série2 : sélectionnez toujours les titres avec les données.",
+            "Un graphique sans titre oblige à deviner ce qu'il montre : ajoutez-en un avec le bouton Éléments de graphique.",
+        ],
+    },
+    {
         "slug": "segments-filtrer-tableau", "etapes_excel": True,
         "titre": "Segments dans Excel : des boutons pour filtrer un tableau en un clic",
         "court": "Segments : filtrer avec des boutons",
