@@ -39,6 +39,144 @@ PACK_MODELES = [
 
 ASTUCES = [
     {
+        "slug": "changer-onglet-ctrl-page-suivante", "etapes_excel": True,
+        "titre": "Changer d'onglet au clavier dans Excel : Ctrl + Page suivante",
+        "court": "Changer d'onglet (Ctrl + Pg suiv)",
+        "description": "Appuyez sur Ctrl + Page suivante pour passer à la feuille suivante du classeur, et sur "
+                       "Ctrl + Page précédente pour revenir. Étapes, ordinateurs portables, sélection de plusieurs "
+                       "feuilles, équivalent Google Sheets (Alt + Flèche bas) et pièges.",
+        "bref": "Maintenez la touche Ctrl et appuyez sur Page suivante (Pg suiv) : Excel affiche la feuille "
+                "suivante du classeur, celle dont l'onglet est juste à droite. Ctrl + Page précédente (Pg préc) "
+                "revient à la feuille de gauche. En gardant Ctrl enfoncée, vous pouvez appuyer plusieurs fois de "
+                "suite pour parcourir tous les onglets. Dans Google Sheets, le raccourci est Alt + Flèche bas "
+                "et Alt + Flèche haut.",
+        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2026-12-27",
+        "video": "changer-onglet-ctrl-page-suivante",
+        "etapes": [
+            "Ouvrez un classeur qui contient plusieurs feuilles, par exemple Janvier, Février et Mars.",
+            "Maintenez la touche <kbd>Ctrl</kbd> enfoncée et appuyez sur <kbd>Pg suiv</kbd> (Page suivante) : Excel affiche la feuille suivante, celle dont l'onglet se trouve juste à droite.",
+            "Appuyez de nouveau sur <kbd>Pg suiv</kbd> sans relâcher <kbd>Ctrl</kbd> pour avancer encore d'un onglet.",
+            "Pour revenir en arrière, appuyez sur <kbd>Ctrl</kbd> + <kbd>Pg préc</kbd> (Page précédente) : Excel affiche la feuille de gauche.",
+            "Relâchez <kbd>Ctrl</kbd> quand vous êtes sur la bonne feuille : vous pouvez saisir ou lire vos données tout de suite.",
+        ],
+        "formules": [],
+        "texte": "<p>Un classeur avec une feuille par mois, par client ou par projet oblige à passer sans cesse "
+                 "d'un onglet à l'autre. À la souris, il faut viser un petit onglet en bas de l'écran, puis "
+                 "revenir à ses cellules. Au clavier, deux touches suffisent, et les mains ne quittent pas "
+                 "le clavier.</p>"
+                 "<p><strong>Les deux raccourcis.</strong> La liste des raccourcis clavier d'Excel publiée par "
+                 "Microsoft les donne ainsi : Ctrl + Pg. suiv. pour atteindre la feuille suivante d'un classeur, "
+                 "Ctrl + Pg. préc pour atteindre la feuille précédente. « Suivante » veut dire l'onglet situé "
+                 "à droite, « précédente » celui de gauche.</p>"
+                 "<p><strong>Où sont ces touches ?</strong> Sur un clavier complet, Page suivante et Page "
+                 "précédente se trouvent dans le petit bloc de six touches, au-dessus des flèches. Selon les "
+                 "claviers, elles sont marquées Pg suiv et Pg préc, Page Down et Page Up (PgDn, PgUp), ou d'une "
+                 "flèche barrée de petits traits. Sur beaucoup d'ordinateurs portables, elles partagent la "
+                 "touche des flèches haut et bas : il faut alors ajouter la touche Fn, ce qui donne "
+                 "Ctrl + Fn + Flèche bas et Ctrl + Fn + Flèche haut.</p>"
+                 "<p><strong>Parcourir tout le classeur.</strong> Rien n'oblige à relâcher Ctrl entre deux "
+                 "appuis. Gardez-la enfoncée et appuyez plusieurs fois sur Pg suiv : les feuilles défilent une "
+                 "à une. Arrivé au dernier onglet, le raccourci ne fait plus rien : il ne revient pas au "
+                 "premier, il faut repartir dans l'autre sens avec Pg préc.</p>"
+                 "<p><strong>Avec Maj, on sélectionne.</strong> D'après la même liste de Microsoft, "
+                 "Ctrl + Maj + Page suivante sélectionne la feuille active et la feuille suivante. C'est utile "
+                 "pour agir sur plusieurs feuilles à la fois, mais c'est aussi un piège : tant que plusieurs "
+                 "feuilles sont sélectionnées, ce que vous tapez est écrit dans toutes (voir les pièges plus "
+                 "bas).</p>"
+                 "<p><strong>Ajouter une feuille au clavier.</strong> Toujours d'après Microsoft, Maj + F11 "
+                 "insère une nouvelle feuille de calcul.</p>"
+                 "<p><strong>Sur Mac.</strong> Les listes de raccourcis d'Excel pour Mac indiquent en général "
+                 "Option + Flèche droite pour la feuille suivante et Option + Flèche gauche pour la précédente. "
+                 "Nous n'avons pas pu le contrôler sur toutes les versions : essayez-le sur la vôtre.</p>"
+                 "<p><strong>Pour aller plus loin au clavier.</strong> À l'intérieur d'une feuille, "
+                 "<a href=\"/astuces/aller-en-bas-liste-ctrl-fleche/\">Ctrl + Flèche</a> saute au bout d'une "
+                 "liste, et <a href=\"/astuces/selectionner-tableau-ctrl-a/\">Ctrl + A</a> sélectionne tout le "
+                 "tableau autour de la cellule.</p>",
+        "sheets": "<p>Dans Google Sheets, le raccourci est différent. D'après l'aide de Google, sous Windows : "
+                  "Alt + Flèche bas pour passer à la feuille suivante, Alt + Flèche haut pour la feuille "
+                  "précédente. Sur Mac : Option + Flèche bas et Option + Flèche haut (Option + Flèche droite et "
+                  "Option + Flèche gauche sur un MacBook). Sur un Chromebook : Ctrl + Maj + Recherche + Flèche "
+                  "bas ou Flèche haut. Autre raccourci pratique quand les feuilles sont nombreuses : "
+                  "Alt + Maj + K (Option + Maj + K sur Mac) affiche la liste de toutes les feuilles.</p>",
+        "pieges": [
+            "Sans la touche Ctrl, Page suivante fait seulement défiler la feuille d'un écran vers le bas : c'est bien Ctrl qui fait changer d'onglet.",
+            "Sur un ordinateur portable, si rien ne se passe, cherchez la mention Pg suiv ou PgDn sur les touches fléchées et ajoutez la touche Fn.",
+            "Ne confondez pas avec Ctrl + Maj + Page suivante, qui sélectionne plusieurs feuilles : le mot Groupe apparaît alors dans la barre de titre, et toute saisie s'applique à toutes les feuilles sélectionnées. Pour en sortir, cliquez avec le bouton droit sur un onglet sélectionné, puis sur Dissocier les feuilles.",
+            "Arrivé au dernier onglet, le raccourci ne revient pas au premier : repartez dans l'autre sens avec Ctrl + Page précédente.",
+            "Les feuilles masquées sont ignorées : le raccourci passe directement à la feuille visible suivante.",
+            "Dans Google Sheets, Ctrl + Page suivante ne change pas de feuille : dans la plupart des navigateurs, cette combinaison passe à l'onglet suivant du navigateur. Utilisez Alt + Flèche bas.",
+        ],
+    },
+    {
+        "slug": "graphique-deux-axes-axe-secondaire",
+        "titre": "Graphique à deux axes dans Excel : ajouter un axe secondaire",
+        "court": "Graphique à deux axes (axe secondaire)",
+        "description": "Cliquez sur le graphique, puis Création de graphique, Modifier le type de graphique, "
+                       "Graphique combiné, et cochez Axe secondaire pour la série à placer à droite. Étapes, "
+                       "titres des axes, quand l'utiliser, Google Sheets et pièges.",
+        "bref": "Cliquez sur le graphique, ouvrez l'onglet Création de graphique et cliquez sur Modifier le type "
+                "de graphique. Choisissez Graphique combiné, cochez la case Axe secondaire en face de la série "
+                "dont les valeurs sont très différentes des autres, donnez-lui le type Courbes, puis validez "
+                "avec OK. Cette série se lit alors sur une deuxième échelle, à droite du graphique.",
+        "outils": "Excel, Google Sheets", "niveau": "Intermédiaire", "date": "2026-12-27",
+        "etapes": [
+            "Créez d'abord un graphique avec vos deux séries : par exemple les mois en colonne A, le chiffre d'affaires en colonne B et le nombre de commandes en colonne C.",
+            "Cliquez sur le graphique pour le sélectionner : les onglets propres aux graphiques apparaissent dans le ruban.",
+            "Ouvrez l'onglet Création de graphique (appelé Création dans certaines versions) et cliquez sur Modifier le type de graphique.",
+            "Dans la fenêtre, choisissez la catégorie Graphique combiné.",
+            "En bas de la fenêtre, chaque série a sa ligne : cochez la case Axe secondaire en face de la série à lire sur la deuxième échelle.",
+            "Dans la liste déroulante de cette même série, choisissez un type en courbes, et laissez l'autre série en colonnes.",
+            "Cliquez sur OK : la deuxième échelle s'affiche à droite du graphique.",
+        ],
+        "formules": [],
+        "texte": "<p>Un chiffre d'affaires en dizaines de milliers d'euros et un nombre de commandes qui tourne "
+                 "autour de cent : placées sur la même échelle, les commandes deviennent une ligne plate collée "
+                 "en bas du graphique. L'axe secondaire règle le problème en donnant à cette série sa propre "
+                 "échelle, affichée à droite.</p>"
+                 "<p><strong>Quand s'en servir.</strong> D'après l'aide de Microsoft, un axe vertical secondaire "
+                 "est utile dans deux cas : quand les valeurs varient beaucoup d'une série à l'autre, ou quand "
+                 "le graphique mélange des données de nature différente, par exemple un prix et un volume. "
+                 "Microsoft précise que cet axe convient bien à un graphique qui combine des colonnes et une "
+                 "courbe.</p>"
+                 "<p><strong>Pourquoi mélanger colonnes et courbe.</strong> Si les deux séries sont dessinées "
+                 "de la même façon, le lecteur ne sait plus laquelle se lit à gauche et laquelle se lit à "
+                 "droite. Avec des colonnes pour l'une et une courbe pour l'autre, la différence saute aux "
+                 "yeux.</p>"
+                 "<p><strong>Dès la création.</strong> Vous pouvez aussi partir directement d'un graphique "
+                 "combiné : sélectionnez vos données, ouvrez l'onglet Insertion et, dans le groupe Graphiques, "
+                 "utilisez le bouton du graphique combiné, puis « Créer un graphique combiné personnalisé ». "
+                 "Vous retrouvez la même fenêtre, avec la case Axe secondaire pour chaque série.</p>"
+                 "<p><strong>Par le clic droit.</strong> Autre chemin : cliquez avec le bouton droit sur la "
+                 "série dans le graphique, choisissez Mettre en forme une série de données, puis l'option Axe "
+                 "secondaire dans le volet qui s'ouvre à droite.</p>"
+                 "<p><strong>Nommez les deux axes.</strong> Un graphique à deux échelles sans titres d'axes est "
+                 "presque toujours mal lu. Cliquez sur le graphique puis, dans l'onglet Création de graphique, "
+                 "sur Ajouter un élément de graphique et Titres des axes : ajoutez un titre à l'axe vertical "
+                 "principal et un autre à l'axe vertical secondaire, par exemple « Chiffre d'affaires (€) » et "
+                 "« Nombre de commandes ».</p>"
+                 "<p><strong>Retirer l'axe secondaire.</strong> Refaites le même chemin et décochez la case Axe "
+                 "secondaire : la série revient sur l'échelle de gauche.</p>"
+                 "<p><strong>Versions.</strong> La page d'aide de Microsoft sur l'axe secondaire couvre Excel "
+                 "pour Microsoft 365, Excel 2024 et Excel 2021, sous Windows comme sur Mac. Les libellés "
+                 "peuvent varier légèrement d'une version à l'autre. Si vous débutez avec les graphiques, "
+                 "commencez par la page <a href=\"/astuces/creer-un-graphique-choisir-le-type/\">créer un "
+                 "graphique et choisir le bon type</a>.</p>",
+        "sheets": "<p>Dans Google Sheets, d'après l'aide de Google : double-cliquez sur le graphique, puis, dans "
+                  "le panneau qui s'ouvre à droite, cliquez sur Personnaliser et sur Séries. À côté de "
+                  "« Appliquer à », choisissez la série à déplacer, puis, sous « Axe », choisissez l'axe de "
+                  "droite. Une rubrique consacrée à l'axe vertical de droite permet ensuite de le régler. "
+                  "L'aide précise que ce deuxième axe vertical est proposé pour les graphiques en courbes, en "
+                  "aires et en colonnes, et qu'il n'est pas possible d'ajouter un deuxième axe horizontal.</p>",
+        "pieges": [
+            "Avec deux échelles, l'endroit où les deux tracés se croisent ne veut rien dire : il dépend seulement du réglage des axes. Ne tirez pas de conclusion d'un croisement.",
+            "Sans titres d'axes, personne ne sait quelle série se lit à gauche et laquelle à droite : ajoutez toujours les deux titres.",
+            "Ne dessinez pas les deux séries de la même façon : gardez des colonnes pour l'une et une courbe pour l'autre.",
+            "Un axe secondaire n'a d'intérêt que pour des ordres de grandeur ou des unités différents. Pour deux séries comparables, il fausse la comparaison.",
+            "Si la case Axe secondaire n'apparaît pas, vérifiez le type du graphique : elle est proposée pour les graphiques combinés, pas pour un graphique en secteurs par exemple.",
+            "Au-delà de deux mesures, le graphique devient difficile à lire : préférez deux graphiques placés côte à côte.",
+        ],
+    },
+    {
         "slug": "nommer-une-cellule", "etapes_excel": True,
         "titre": "Nommer une cellule dans Excel pour écrire =B4*TVA au lieu de =B4*$B$1",
         "court": "Nommer une cellule (=B4*TVA)",

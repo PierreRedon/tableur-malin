@@ -60,7 +60,7 @@ Mode d'emploi pour la routine du jour :
 - [x] Ligne des totaux d'un tableau en un clic — ligne-des-totaux-tableau
 - [x] Segments : des boutons pour filtrer un tableau — segments-filtrer-tableau
 - [x] Nommer une cellule pour écrire =Prix*TVA — nommer-une-cellule
-- [ ] Changer d'onglet au clavier (Ctrl + Page suivante)
+- [x] Changer d'onglet au clavier (Ctrl + Page suivante) — changer-onglet-ctrl-page-suivante
 - [ ] Masquer une colonne (Ctrl + 0) ou une ligne (Ctrl + 9)
 - [ ] Grouper des lignes pour les replier (Maj + Alt + →)
 - [ ] Zoomer sur la sélection
@@ -125,7 +125,7 @@ Mode d'emploi pour la routine du jour :
 - [x] FRACTIONNER.TEXTE / SPLIT : couper un texte — fractionner-texte-split
 - [x] Créer un tableau croisé dynamique pas à pas — tableau-croise-dynamique-pas-a-pas
 - [x] Créer un graphique et choisir le bon type — creer-un-graphique-choisir-le-type
-- [ ] Graphique à deux axes
+- [x] Graphique à deux axes — graphique-deux-axes-axe-secondaire
 - [ ] Mise en forme conditionnelle : colorer une ligne entière selon une cellule
 - [ ] Liste déroulante dépendante d'une autre
 - [ ] Empêcher la saisie d'une valeur incorrecte (validation des données)
