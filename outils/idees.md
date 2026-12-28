@@ -61,7 +61,7 @@ Mode d'emploi pour la routine du jour :
 - [x] Segments : des boutons pour filtrer un tableau — segments-filtrer-tableau
 - [x] Nommer une cellule pour écrire =Prix*TVA — nommer-une-cellule
 - [x] Changer d'onglet au clavier (Ctrl + Page suivante) — changer-onglet-ctrl-page-suivante
-- [ ] Masquer une colonne (Ctrl + 0) ou une ligne (Ctrl + 9)
+- [x] Masquer une colonne ou une ligne (clic droit, Masquer ; Ctrl + 0 et Ctrl + 9 non garantis sur clavier français) — masquer-une-colonne
 - [ ] Grouper des lignes pour les replier (Maj + Alt + →)
 - [ ] Zoomer sur la sélection
 - [ ] Aller à une cellule précise (Ctrl + T ou F5 selon version, à vérifier) / zone Nom
@@ -126,7 +126,7 @@ Mode d'emploi pour la routine du jour :
 - [x] Créer un tableau croisé dynamique pas à pas — tableau-croise-dynamique-pas-a-pas
 - [x] Créer un graphique et choisir le bon type — creer-un-graphique-choisir-le-type
 - [x] Graphique à deux axes — graphique-deux-axes-axe-secondaire
-- [ ] Mise en forme conditionnelle : colorer une ligne entière selon une cellule
+- [x] Mise en forme conditionnelle : colorer une ligne entière selon une cellule — colorer-ligne-entiere-mise-en-forme-conditionnelle
 - [ ] Liste déroulante dépendante d'une autre
 - [ ] Empêcher la saisie d'une valeur incorrecte (validation des données)
 - [ ] Protéger une feuille, verrouiller certaines cellules

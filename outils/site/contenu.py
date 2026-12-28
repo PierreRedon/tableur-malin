@@ -39,6 +39,158 @@ PACK_MODELES = [
 
 ASTUCES = [
     {
+        "slug": "masquer-une-colonne", "etapes_excel": True,
+        "titre": "Masquer une colonne dans Excel sans la supprimer (et la réafficher)",
+        "court": "Masquer une colonne (clic droit)",
+        "description": "Clic droit sur la lettre de la colonne, puis Masquer : la colonne disparaît de l'écran sans "
+                       "être effacée. Pour la revoir, double-cliquez sur le double trait. Étapes, lignes, "
+                       "raccourcis, équivalent Google Sheets et pièges.",
+        "bref": "Cliquez avec le bouton droit sur la lettre de la colonne, en haut de la feuille, puis sur Masquer. "
+                "La colonne disparaît de l'écran, mais ses données restent dans le classeur et les formules qui "
+                "s'en servent continuent de fonctionner. Pour la faire revenir, double-cliquez sur le double trait "
+                "qui a pris sa place entre les deux lettres voisines. La même méthode fonctionne pour une ligne.",
+        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2026-12-28",
+        "video": "masquer-une-colonne",
+        "etapes": [
+            "Repérez la lettre de la colonne à cacher, tout en haut de la feuille : par exemple B, qui contient vos prix d'achat.",
+            "Cliquez avec le bouton droit sur cette lettre : la colonne entière est sélectionnée et un menu s'ouvre.",
+            "Dans ce menu, cliquez sur Masquer : la colonne disparaît, et les lettres passent directement de A à C.",
+            "Un double trait apparaît entre A et C : il signale qu'une colonne est masquée à cet endroit.",
+            "Pour la faire revenir, double-cliquez sur ce double trait. Autre méthode : sélectionnez les colonnes A et C en faisant glisser la souris sur leurs lettres, cliquez avec le bouton droit sur la sélection, puis sur Afficher.",
+        ],
+        "formules": [],
+        "texte": "<p>Une colonne de prix d'achat, de marges ou de calculs intermédiaires n'a pas toujours sa place "
+                 "à l'écran : on veut montrer le tableau à un client, l'imprimer, ou simplement y voir plus clair. "
+                 "La supprimer casserait les formules qui s'en servent. La masquer la retire seulement de "
+                 "l'affichage.</p>"
+                 "<p><strong>Ce que dit Microsoft.</strong> D'après l'aide d'Excel : sélectionnez une ou plusieurs "
+                 "colonnes, cliquez avec le bouton droit sur la sélection, puis choisissez Masquer. Pour les "
+                 "réafficher, sélectionnez les colonnes adjacentes aux colonnes masquées, cliquez avec le bouton "
+                 "droit et choisissez Afficher ; vous pouvez aussi double-cliquer sur la ligne double située "
+                 "entre les deux colonnes. La même page précise que cette ligne double indique qu'une colonne "
+                 "est masquée.</p>"
+                 "<p><strong>Plusieurs colonnes d'un coup.</strong> Faites glisser la souris sur plusieurs lettres "
+                 "pour sélectionner des colonnes voisines. Pour des colonnes qui ne se touchent pas, maintenez la "
+                 "touche Ctrl enfoncée en cliquant sur chaque lettre. Un seul clic droit, puis Masquer, les cache "
+                 "toutes.</p>"
+                 "<p><strong>Pour une ligne, c'est pareil.</strong> Cliquez avec le bouton droit sur le numéro de "
+                 "la ligne, à gauche de la feuille, puis sur Masquer. Un double trait apparaît entre les deux "
+                 "numéros voisins, et les commandes pour la réafficher sont les mêmes.</p>"
+                 "<p><strong>Par le ruban.</strong> Le même réglage se trouve dans l'onglet Accueil : bouton "
+                 "Format du groupe Cellules, puis Masquer et afficher. Ce chemin est pratique quand la colonne A "
+                 "ou la ligne 1 est masquée, car il n'y a alors rien à sélectionner à sa gauche ou au-dessus.</p>"
+                 "<p><strong>Au clavier.</strong> La liste des raccourcis d'Excel publiée par Microsoft indique "
+                 "Ctrl + 0 pour masquer les colonnes sélectionnées et Ctrl + 9 pour masquer les lignes "
+                 "sélectionnées. Microsoft précise que cette liste est écrite pour la disposition de clavier "
+                 "américaine : sur un clavier français, où les chiffres du haut demandent la touche Maj, ces "
+                 "raccourcis peuvent ne pas répondre de la même façon. Essayez-les sur votre poste ; s'ils ne "
+                 "font rien, le clic droit fonctionne partout.</p>"
+                 "<p><strong>Masquer n'est pas grouper, ni filtrer.</strong> Une colonne masquée reste dans la "
+                 "feuille : une somme qui porte sur elle garde le même résultat. Si vous cachez et rouvrez "
+                 "souvent les mêmes colonnes, la commande Grouper de l'onglet Données ajoute un petit bouton pour "
+                 "les replier et les déplier d'un clic. Et pour n'afficher que certaines lignes selon leur "
+                 "contenu, utilisez plutôt <a href=\"/astuces/filtrer-liste-ctrl-maj-l/\">le filtre</a>.</p>"
+                 "<p><strong>Versions.</strong> La page d'aide de Microsoft sur le masquage des lignes et des "
+                 "colonnes couvre Excel pour Microsoft 365, Excel 2024, 2021, 2019 et 2016, sous Windows comme "
+                 "sur Mac. Pour garder vos titres visibles pendant que vous faites défiler la feuille, voyez "
+                 "aussi <a href=\"/astuces/figer-premiere-ligne/\">figer la première ligne</a>.</p>",
+        "sheets": "<p>Dans Google Sheets, cliquez avec le bouton droit sur la lettre de la colonne, puis sur "
+                  "Masquer la colonne. De petites flèches apparaissent alors de part et d'autre de l'endroit où "
+                  "elle se trouvait : un clic dessus la réaffiche. Au clavier, l'aide de Google donne, sous "
+                  "Windows : Ctrl + Alt + 0 pour masquer la colonne et Ctrl + Alt + 9 pour masquer la ligne, "
+                  "puis Ctrl + Maj + 0 et Ctrl + Maj + 9 pour les réafficher. Sur Mac, remplacez Ctrl par ⌘ et "
+                  "Alt par Option. Là aussi, selon votre clavier, ces combinaisons peuvent ne pas répondre : "
+                  "le clic droit reste le plus sûr.</p>",
+        "pieges": [
+            "Masquer ne protège rien : toute personne qui ouvre le fichier peut réafficher la colonne en deux clics. N'envoyez pas un classeur qui contient des données confidentielles simplement masquées.",
+            "Les données masquées comptent toujours : une formule SOMME qui porte sur une colonne ou une ligne masquée donne le même résultat qu'avant.",
+            "Si vous copiez une plage qui enjambe une colonne masquée, cette colonne est en général copiée avec le reste : vérifiez ce que vous collez ailleurs.",
+            "Des lettres qui sautent, par exemple de A à C, ne sont pas un bug : repérez le double trait, une colonne est masquée à cet endroit.",
+            "Si la colonne A est masquée, il n'y a rien à sélectionner à sa gauche : passez par Accueil, Format, Masquer et afficher, ou sélectionnez toute la feuille avant de choisir Afficher.",
+            "Ne confondez pas avec une colonne très étroite : si le double-clic ne suffit pas, élargissez-la en faisant glisser son bord droit.",
+        ],
+    },
+    {
+        "slug": "colorer-ligne-entiere-mise-en-forme-conditionnelle",
+        "titre": "Colorer une ligne entière selon la valeur d'une cellule dans Excel",
+        "court": "Colorer une ligne entière selon une cellule",
+        "description": "Sélectionnez le tableau, puis Accueil, Mise en forme conditionnelle, Nouvelle règle, "
+                       "« Utiliser une formule », et saisissez =$C2=\"Payé\" : toute la ligne se colore. "
+                       "Étapes, rôle du signe $, exemples, Google Sheets et pièges.",
+        "bref": "Sélectionnez toutes les lignes de données, par exemple A2:D20. Dans l'onglet Accueil, cliquez sur "
+                "Mise en forme conditionnelle, puis Nouvelle règle, et choisissez « Utiliser une formule pour "
+                "déterminer pour quelles cellules le format sera appliqué ». Saisissez =$C2=\"Payé\", choisissez "
+                "une couleur avec le bouton Format et validez. Le signe $ devant la lettre C est la clé : il "
+                "oblige chaque cellule de la ligne à regarder la colonne C.",
+        "outils": "Excel, Google Sheets", "niveau": "Intermédiaire", "date": "2026-12-28",
+        "etapes": [
+            "Sélectionnez toutes les lignes à colorer, sans la ligne de titres : par exemple A2:D20, avec le client en A, le montant en B, le statut en C et l'échéance en D.",
+            "Dans l'onglet Accueil, cliquez sur Mise en forme conditionnelle, puis sur Nouvelle règle.",
+            "Dans la fenêtre, choisissez le type de règle « Utiliser une formule pour déterminer pour quelles cellules le format sera appliqué ».",
+            "Dans la zone « Appliquer une mise en forme aux valeurs pour lesquelles cette formule est vraie », saisissez <code>=$C2=\"Payé\"</code> : un signe $ devant la lettre C, aucun devant le 2.",
+            "Cliquez sur le bouton Format, choisissez une couleur de remplissage, puis validez avec OK.",
+            "Validez encore avec OK : toutes les lignes dont la colonne C contient Payé se colorent sur toute leur largeur.",
+            "Modifiez un statut pour vérifier : la couleur de la ligne suit aussitôt.",
+        ],
+        "formules": [
+            ("=$C2=\"Payé\"", "Colore la ligne quand la colonne C contient le mot Payé."),
+            ("=$D2<AUJOURDHUI()", "Colore la ligne quand la date d'échéance de la colonne D est dépassée."),
+            ("=ET($C2<>\"Payé\";$D2<AUJOURDHUI())", "Colore seulement les lignes en retard : échéance dépassée et statut différent de Payé."),
+            ("=$B2>=1000", "Colore la ligne quand le montant de la colonne B atteint 1 000."),
+            ("=$C2=\"\"", "Colore les lignes dont le statut n'est pas encore rempli."),
+        ],
+        "texte": "<p>Les règles toutes faites de la mise en forme conditionnelle colorent la cellule qui contient "
+                 "la valeur, et elle seule. Pour qu'une facture payée passe en vert d'un bout à l'autre, ou "
+                 "qu'une tâche en retard ressorte sur toute sa ligne, il faut une règle fondée sur une "
+                 "formule.</p>"
+                 "<p><strong>Le principe.</strong> D'après l'aide de Microsoft, ce type de règle attend une "
+                 "formule qui commence par le signe égal et qui répond VRAI ou FAUX. Excel applique la couleur "
+                 "partout où la réponse est VRAI. La formule s'écrit pour la première cellule de la sélection, "
+                 "ici A2, et Excel l'adapte à toutes les autres, exactement comme une formule que l'on "
+                 "recopie.</p>"
+                 "<p><strong>Tout tient au signe $.</strong> Dans =$C2=\"Payé\", le $ placé devant la lettre "
+                 "fige la colonne : qu'il s'agisse de A2, B2 ou D2, chaque cellule de la ligne va lire C2. "
+                 "Le numéro de ligne, lui, n'a pas de $ : il doit changer, pour que la ligne 3 lise C3 et la "
+                 "ligne 4, C4. Avec $C$2, tout le tableau dépendrait de la seule cellule C2 ; avec C2 sans $, "
+                 "chaque colonne regarderait une colonne différente. Le fonctionnement du signe $ est détaillé "
+                 "sur la page <a href=\"/astuces/bloquer-cellule-formule-dollar-f4/\">bloquer une cellule dans "
+                 "une formule</a>.</p>"
+                 "<p><strong>Attention à la saisie.</strong> Si vous cliquez sur une cellule pendant que vous "
+                 "écrivez la formule dans la fenêtre, Excel insère une référence entièrement figée, du type "
+                 "$C$2. Retirez alors le $ placé devant le numéro de ligne.</p>"
+                 "<p><strong>Plusieurs couleurs.</strong> Créez une règle par cas : une pour Payé en vert, une "
+                 "pour En retard en rouge. Toutes les règles se retrouvent dans Accueil, Mise en forme "
+                 "conditionnelle, Gérer les règles. Cette fenêtre, le Gestionnaire des règles de mise en forme "
+                 "conditionnelle, permet de modifier une règle, de la supprimer et de corriger la plage "
+                 "concernée dans la colonne « S'applique à ».</p>"
+                 "<p><strong>Majuscules et texte exact.</strong> La comparaison avec le signe égal ne tient pas "
+                 "compte des majuscules : payé et Payé donnent le même résultat. En revanche, une espace en trop "
+                 "à la fin du mot suffit à faire échouer la règle. Une "
+                 "<a href=\"/astuces/liste-deroulante/\">liste déroulante</a> dans la colonne du statut évite ce "
+                 "genre d'écart.</p>"
+                 "<p><strong>Versions.</strong> La page d'aide de Microsoft sur la mise en forme conditionnelle "
+                 "couvre Excel pour Microsoft 365, Excel pour le web, Excel 2024, 2021, 2019 et 2016. Pour "
+                 "colorer seulement les cellules, et non la ligne, les règles toutes faites suffisent : voyez "
+                 "<a href=\"/astuces/valeurs-negatives-en-rouge/\">les valeurs négatives en rouge</a> ou "
+                 "<a href=\"/astuces/reperer-les-doublons/\">repérer les doublons</a>.</p>",
+        "sheets": "<p>Dans Google Sheets, la méthode est la même. D'après l'aide de Google : sélectionnez la "
+                  "plage, cliquez sur Format, puis sur Mise en forme conditionnelle ; un panneau s'ouvre à droite. "
+                  "Dans le menu « Mettre en forme les cellules si », choisissez « La formule personnalisée est », "
+                  "saisissez la formule, par exemple <code>=$C2=\"Payé\"</code>, choisissez la couleur, puis "
+                  "cliquez sur OK. L'aide de Google donne elle-même l'exemple d'une ligne entière colorée avec "
+                  "une formule de ce type, et rappelle que le signe $ sert à figer la référence. Les libellés "
+                  "peuvent varier légèrement selon la version de l'interface.</p>",
+        "pieges": [
+            "Sans le $ devant la lettre de colonne, seule une partie de la ligne se colore, ou les couleurs paraissent décalées : écrivez $C2, pas C2.",
+            "Avec $C$2, tout le tableau se colore ou reste blanc d'un bloc, car toutes les lignes lisent la même cellule : retirez le $ devant le numéro.",
+            "Le numéro de ligne de la formule doit être celui de la première ligne sélectionnée : si la sélection commence en ligne 2, écrivez $C2. Sinon la couleur tombe une ligne trop haut ou trop bas.",
+            "N'oubliez pas le signe égal au début, ni les guillemets autour du texte : =$C2=\"Payé\".",
+            "Dans Excel en français, les arguments d'une fonction se séparent par un point-virgule : =ET($C2<>\"Payé\";$D2<AUJOURDHUI()).",
+            "Une couleur de remplissage posée à la main reste en dessous : la règle la recouvre quand elle s'applique, et la couleur d'origine réapparaît quand elle ne s'applique plus.",
+            "Quand plusieurs règles colorent la même ligne, l'ordre de la liste dans Gérer les règles décide laquelle l'emporte : placez en haut la plus importante.",
+        ],
+    },
+    {
         "slug": "changer-onglet-ctrl-page-suivante", "etapes_excel": True,
         "titre": "Changer d'onglet au clavier dans Excel : Ctrl + Page suivante",
         "court": "Changer d'onglet (Ctrl + Pg suiv)",
