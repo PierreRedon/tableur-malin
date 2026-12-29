@@ -39,6 +39,170 @@ PACK_MODELES = [
 
 ASTUCES = [
     {
+        "slug": "grouper-des-lignes", "etapes_excel": True,
+        "titre": "Grouper des lignes dans Excel pour les replier et les déplier d'un clic",
+        "court": "Grouper des lignes (Données, Grouper)",
+        "description": "Sélectionnez les lignes, puis onglet Données, Grouper : un bouton − apparaît dans la marge "
+                       "et replie les lignes d'un clic, sans rien effacer. Étapes, raccourci, niveaux, Dissocier, "
+                       "équivalent Google Sheets et pièges.",
+        "bref": "Sélectionnez les lignes de détail en faisant glisser la souris sur leurs numéros, ouvrez l'onglet "
+                "Données et cliquez sur Grouper. Un bouton − apparaît dans la marge de gauche : un clic replie les "
+                "lignes, un clic sur le + qui le remplace les fait revenir. Rien n'est effacé, et les formules "
+                "gardent leur résultat. Pour retirer le groupe : Données, Dissocier.",
+        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2026-12-29",
+        "video": "grouper-des-lignes",
+        "etapes": [
+            "Repérez les lignes de détail à replier : par exemple les lignes 2 à 4, qui contiennent le loyer, les courses et le transport, juste au-dessus de la ligne Total.",
+            "Sélectionnez ces lignes entières en faisant glisser la souris sur leurs numéros, à gauche de la feuille. Ne prenez pas la ligne Total.",
+            "Ouvrez l'onglet Données puis, dans le groupe Plan, tout à droite du ruban, cliquez sur Grouper.",
+            "Si une petite fenêtre vous demande de choisir entre Lignes et Colonnes, laissez Lignes et validez avec OK.",
+            "Un trait et un bouton − apparaissent dans la marge, à gauche des numéros : cliquez sur ce bouton pour replier les lignes.",
+            "Le bouton devient un + : cliquez dessus pour faire revenir les lignes.",
+        ],
+        "formules": [],
+        "texte": "<p>Un budget détaillé, un devis poste par poste, un suivi mois par mois : le détail est utile "
+                 "quand on saisit, et encombrant quand on veut seulement lire les totaux. Grouper des lignes "
+                 "ajoute un bouton pour les replier et les rouvrir à volonté, sans passer par un menu.</p>"
+                 "<p><strong>Ce que dit Microsoft.</strong> L'aide d'Excel décrit cette fonction sous le nom de "
+                 "plan : sous l'onglet Données, dans le groupe Plan, cliquez sur Grouper, sur Lignes, puis sur "
+                 "OK. Les symboles du plan apparaissent alors à côté du groupe : les boutons plus et moins "
+                 "développent ou réduisent un groupe, et les petits chiffres 1, 2, 3 affichés au-dessus de la "
+                 "marge montrent toutes les lignes d'un même niveau d'un seul clic. Sur un écran étroit, le "
+                 "groupe Plan peut être réduit à un seul bouton nommé Plan : cliquez dessus pour trouver "
+                 "Grouper.</p>"
+                 "<p><strong>Des groupes dans des groupes.</strong> Vous pouvez grouper des lignes à l'intérieur "
+                 "d'un groupe existant : les mois dans un trimestre, les trimestres dans l'année. D'après "
+                 "Microsoft, un plan peut compter jusqu'à huit niveaux.</p>"
+                 "<p><strong>Où se place le bouton ?</strong> Par défaut, Excel considère que la ligne de total "
+                 "se trouve sous le détail : le bouton s'affiche donc en face de la ligne située juste sous le "
+                 "groupe. Si vos totaux sont au-dessus du détail, ouvrez les réglages du plan (la petite flèche "
+                 "dans le coin du groupe Plan) et décochez « Lignes de synthèse sous les lignes de détail ».</p>"
+                 "<p><strong>Au clavier.</strong> Le raccourci habituellement indiqué sous Windows est "
+                 "<kbd>Maj</kbd> + <kbd>Alt</kbd> + <kbd>→</kbd> pour grouper la sélection, et "
+                 "<kbd>Maj</kbd> + <kbd>Alt</kbd> + <kbd>←</kbd> pour la dissocier. Nous ne l'avons pas trouvé "
+                 "dans la page d'aide de Microsoft consacrée au plan : essayez-le sur votre poste ; s'il ne "
+                 "répond pas, le bouton du ruban fonctionne toujours. Si vous avez sélectionné de simples "
+                 "cellules et non des lignes entières, Excel demande d'abord s'il faut grouper des lignes ou des "
+                 "colonnes.</p>"
+                 "<p><strong>Pour les colonnes, c'est pareil.</strong> Sélectionnez des colonnes entières par "
+                 "leurs lettres, puis Données, Grouper : le bouton apparaît alors au-dessus des lettres.</p>"
+                 "<p><strong>Retirer un groupe.</strong> Sélectionnez les mêmes lignes, puis Données, Dissocier. "
+                 "Pour tout enlever d'un coup, Microsoft indique : Données, Dissocier, puis Effacer le plan. "
+                 "Dans les deux cas, vos données ne bougent pas : seuls les boutons disparaissent.</p>"
+                 "<p><strong>Grouper ou masquer ?</strong> Le résultat à l'écran est le même, mais "
+                 "<a href=\"/astuces/masquer-une-colonne/\">masquer une ligne ou une colonne</a> ne laisse qu'un "
+                 "discret double trait, alors que le groupe affiche un bouton bien visible : préférez-le pour "
+                 "ce que vous ouvrez et refermez souvent. Pour n'afficher que certaines lignes selon leur "
+                 "contenu, utilisez plutôt <a href=\"/astuces/filtrer-liste-ctrl-maj-l/\">le filtre</a>. Et "
+                 "pour un total qui ne compte que les lignes visibles, voyez "
+                 "<a href=\"/astuces/ligne-des-totaux-tableau/\">la ligne des totaux d'un tableau</a>.</p>",
+        "sheets": "<p>Dans Google Sheets, sélectionnez les lignes, puis ouvrez le menu Affichage, Regrouper, et "
+                  "choisissez Regrouper les lignes (on trouve aussi la commande par un clic droit sur les numéros "
+                  "sélectionnés). Un bouton − apparaît dans la marge et replie les lignes d'un clic. Au clavier, "
+                  "l'aide de Google indique, sous Windows : Alt + Maj + Flèche vers la droite pour regrouper, "
+                  "Alt + Maj + Flèche vers la gauche pour dégrouper, Alt + Maj + Flèche vers le haut pour réduire "
+                  "le groupe et Alt + Maj + Flèche vers le bas pour le développer. Sur Mac, remplacez Alt par "
+                  "Option. Les libellés peuvent varier légèrement selon la version de l'interface.</p>",
+        "pieges": [
+            "Ne mettez pas la ligne Total dans le groupe : elle se replierait avec le détail, et il ne resterait rien à lire.",
+            "Replier n'est pas protéger : les lignes repliées restent dans le fichier, et n'importe qui peut les rouvrir d'un clic.",
+            "Les lignes repliées comptent toujours : une formule SOMME qui porte sur elles donne le même résultat qu'avant.",
+            "Le bouton Grouper est grisé ou refuse d'agir à l'intérieur d'un tableau créé avec Ctrl + T : les tableaux ne prennent pas en charge le plan. Utilisez les filtres ou les segments, ou reconvertissez le tableau en plage.",
+            "Si vous sélectionnez des cellules au lieu de lignes entières, Excel ouvre une fenêtre : vérifiez que Lignes est bien choisi avant de valider.",
+            "Des numéros de lignes qui sautent, par exemple de 1 à 5, avec un + dans la marge : des lignes sont repliées à cet endroit, pas supprimées.",
+            "Si les boutons du plan n'apparaissent pas alors que le groupe existe, vérifiez dans Fichier, Options, Options avancées que l'affichage des symboles du plan est coché pour la feuille.",
+        ],
+    },
+    {
+        "slug": "liste-deroulante-dependante",
+        "titre": "Créer une liste déroulante dépendante d'une autre dans Excel (listes en cascade)",
+        "court": "Liste déroulante dépendante (INDIRECT)",
+        "description": "Nommez chaque liste de choix comme la catégorie correspondante, puis indiquez "
+                       "=INDIRECT(A2) comme source de la deuxième liste déroulante : elle ne propose plus que les "
+                       "choix de la catégorie retenue en A2. Étapes, espaces dans les noms, Google Sheets et pièges.",
+        "bref": "Préparez une colonne de choix par catégorie, avec le nom de la catégorie en titre, et donnez à "
+                "chaque colonne de choix le nom exact de sa catégorie (onglet Formules, Depuis sélection). Créez "
+                "la première liste déroulante avec les catégories, par exemple en A2. Pour la seconde, en B2, "
+                "choisissez Données, Validation des données, Autoriser : Liste, et saisissez dans Source "
+                "=INDIRECT(A2). La liste de B2 ne propose plus que les choix de la catégorie sélectionnée en A2.",
+        "outils": "Excel, Google Sheets", "niveau": "Intermédiaire", "date": "2026-12-29",
+        "etapes": [
+            "Dans un coin de la feuille ou sur un autre onglet, préparez vos choix : en E1 Fruits, avec dessous Pomme, Poire, Fraise ; en F1 Légumes, avec dessous Carotte, Poireau, Tomate.",
+            "Sélectionnez ces deux colonnes, titres compris (E1:F4), puis ouvrez l'onglet Formules et cliquez sur Depuis sélection, dans le groupe Noms définis.",
+            "Dans la fenêtre Créer des noms à partir de la sélection, ne laissez cochée que la case Ligne du haut, puis validez avec OK : la plage E2:E4 s'appelle désormais Fruits, et F2:F4 Légumes.",
+            "Cliquez sur A2, puis Données, Validation des données. Dans Autoriser, choisissez Liste ; dans Source, sélectionnez les deux titres, soit <code>=$E$1:$F$1</code>. Validez avec OK.",
+            "Choisissez une catégorie en A2, par exemple Fruits : cela évite un message d'erreur à l'étape suivante.",
+            "Cliquez sur B2, puis de nouveau Données, Validation des données, Autoriser : Liste. Dans Source, saisissez <code>=INDIRECT(A2)</code> et validez avec OK.",
+            "Testez : avec Fruits en A2, la liste de B2 propose Pomme, Poire, Fraise ; avec Légumes, elle propose Carotte, Poireau, Tomate.",
+        ],
+        "formules": [
+            ("=INDIRECT(A2)", "Source de la deuxième liste : renvoie la plage qui porte le nom écrit en A2."),
+            ("=INDIRECT($A2)", "Même chose pour toute une colonne : le $ garde la colonne A, le numéro de ligne suit."),
+            ("=INDIRECT(SUBSTITUE(A2;\" \";\"_\"))", "Quand la catégorie contient une espace (Fruits rouges), car le nom de plage s'écrit Fruits_rouges."),
+            ("=$E$1:$F$1", "Source de la première liste : la ligne de titres des catégories."),
+        ],
+        "texte": "<p>Choisir une catégorie, puis ne voir dans la cellule voisine que les choix de cette "
+                 "catégorie : un rayon puis un produit, un pays puis une ville, un service puis une personne. "
+                 "C'est ce qu'on appelle des listes déroulantes dépendantes, ou en cascade. Excel n'a pas de "
+                 "bouton pour cela, mais deux outils courants suffisent : les plages nommées et la fonction "
+                 "INDIRECT.</p>"
+                 "<p><strong>Le principe.</strong> D'après l'aide de Microsoft, INDIRECT « renvoie la référence "
+                 "spécifiée par une chaîne de caractères ». Autrement dit, elle transforme un texte en plage. Si "
+                 "A2 contient le mot Fruits et qu'une plage s'appelle Fruits, =INDIRECT(A2) désigne cette plage. "
+                 "Placée dans la source d'une liste déroulante, la formule fait donc changer la liste chaque "
+                 "fois que A2 change.</p>"
+                 "<p><strong>Nommer les plages d'un seul geste.</strong> La commande de l'onglet Formules, "
+                 "affichée Depuis sélection dans le ruban (Microsoft parle de créer des noms à partir de la "
+                 "sélection), donne à chaque colonne le nom écrit dans sa première cellule. Vous pouvez aussi "
+                 "nommer chaque plage à la main dans la zone Nom, comme expliqué sur la page "
+                 "<a href=\"/astuces/nommer-une-cellule/\">nommer une cellule</a>. Le Gestionnaire de noms, dans "
+                 "le même onglet, permet de vérifier ce qui a été créé.</p>"
+                 "<p><strong>Attention aux espaces et aux accents.</strong> Un nom de plage ne peut pas contenir "
+                 "d'espace : quand le titre est Fruits rouges, Excel crée le nom Fruits_rouges, et "
+                 "=INDIRECT(A2) ne le retrouve plus. Deux solutions : écrire les catégories sans espace, ou "
+                 "remplacer l'espace à la volée avec =INDIRECT(SUBSTITUE(A2;\" \";\"_\")). Les lettres accentuées "
+                 "sont acceptées, mais le nom doit commencer par une lettre et ne pas ressembler à une référence "
+                 "de cellule : une catégorie nommée T1 ou 2026 ne peut pas servir de nom.</p>"
+                 "<p><strong>Sur toute une colonne.</strong> Pour que chaque ligne ait sa paire de listes, "
+                 "sélectionnez B2:B50 avant d'ouvrir la validation et saisissez =INDIRECT($A2) : sans $ devant "
+                 "le numéro, la référence s'adapte à chaque ligne, comme l'explique la page "
+                 "<a href=\"/astuces/bloquer-cellule-formule-dollar-f4/\">bloquer une cellule dans une "
+                 "formule</a>.</p>"
+                 "<p><strong>Des colonnes de longueurs différentes.</strong> Si vos listes n'ont pas le même "
+                 "nombre de choix, nommer toutes les colonnes d'un seul geste inclut des cellules vides dans les "
+                 "plus courtes, et la liste déroulante affiche alors des lignes vides à la fin. Dans ce cas, "
+                 "nommez chaque colonne séparément, en ne sélectionnant que ses cellules remplies.</p>"
+                 "<p><strong>Avec Microsoft 365.</strong> Si vos données sont rangées en deux colonnes (la "
+                 "catégorie, puis le choix), la fonction FILTRE peut produire la liste des choix dans une zone à "
+                 "part, par exemple =FILTRE(F2:F20;E2:E20=A2) saisie en H2 ; la source de la liste déroulante "
+                 "devient alors =$H$2#. Cette méthode évite les noms, mais elle ne sert qu'une seule cellule à "
+                 "la fois et demande Excel 2021 ou Microsoft 365. Voyez "
+                 "<a href=\"/astuces/unique-trier-filtre-fonctions-dynamiques/\">UNIQUE, TRIER et FILTRE</a>.</p>"
+                 "<p><strong>Versions.</strong> La validation des données, les noms et INDIRECT existent dans "
+                 "toutes les versions courantes : la page d'aide de Microsoft sur INDIRECT cite Excel pour "
+                 "Microsoft 365, Excel pour le web, Excel 2024, 2021, 2019 et 2016. Les bases de la liste "
+                 "déroulante simple sont détaillées sur la page "
+                 "<a href=\"/astuces/liste-deroulante/\">créer une liste déroulante</a>.</p>",
+        "sheets": "<p>Dans Google Sheets, la méthode INDIRECT ne se transpose pas telle quelle : le critère "
+                  "Menu déroulant (depuis une plage) attend une plage, pas une formule. La solution la plus "
+                  "répandue passe par une zone intermédiaire. Dans une cellule libre, par exemple H2, saisissez "
+                  "<code>=FILTER(F2:F20;E2:E20=A2)</code>, avec les catégories en colonne E et les choix en "
+                  "colonne F : la zone affiche les choix de la catégorie retenue en A2. Créez ensuite le menu "
+                  "déroulant de B2 (Insertion, Menu déroulant, ou Données, Validation des données) avec le "
+                  "critère Menu déroulant (depuis une plage) et la plage H2:H20. Cette méthode sert une ligne à "
+                  "la fois : pour une colonne entière, il faut une zone intermédiaire par ligne. Les libellés "
+                  "peuvent varier légèrement selon la version de l'interface.</p>",
+        "pieges": [
+            "Le nom de la plage doit être écrit exactement comme la catégorie de la première liste : Legumes et Légumes ne sont pas le même nom.",
+            "Une espace dans la catégorie fait échouer INDIRECT, car le nom de plage contient un trait de soulignement à la place : utilisez SUBSTITUE ou évitez les espaces.",
+            "Si A2 est vide quand vous créez la seconde liste, Excel prévient que la source est en erreur : acceptez de continuer, ou choisissez d'abord une catégorie.",
+            "Changer la catégorie ne vide pas la cellule voisine : après être passé de Fruits à Légumes, l'ancien choix Pomme reste affiché tant que vous ne le remplacez pas.",
+            "Dans Excel en français, les arguments se séparent par un point-virgule : =INDIRECT(SUBSTITUE(A2;\" \";\"_\")).",
+            "INDIRECT ne lit pas un classeur fermé : gardez les listes de choix dans le même fichier que les listes déroulantes.",
+            "Renommer ou supprimer une plage nommée casse la liste sans avertissement : vérifiez le Gestionnaire de noms si une liste ne s'ouvre plus.",
+        ],
+    },
+    {
         "slug": "masquer-une-colonne", "etapes_excel": True,
         "titre": "Masquer une colonne dans Excel sans la supprimer (et la réafficher)",
         "court": "Masquer une colonne (clic droit)",
