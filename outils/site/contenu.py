@@ -39,6 +39,149 @@ PACK_MODELES = [
 
 ASTUCES = [
     {
+        "slug": "zoom-sur-la-selection", "etapes_excel": True,
+        "titre": "Zoomer sur un tableau dans Excel : le bouton Zoom sur la sélection",
+        "court": "Zoom sur la sélection",
+        "description": "Sélectionnez votre tableau, puis onglet Affichage, Zoom sur la sélection : Excel règle le zoom "
+                       "pour que ces cellules remplissent la fenêtre. Le bouton 100 % revient à la taille normale. "
+                       "Étapes, autres façons de zoomer, Google Sheets et pièges.",
+        "bref": "Sélectionnez les cellules à agrandir, par exemple tout votre tableau. Dans l'onglet Affichage, "
+                "groupe Zoom, cliquez sur Zoom sur la sélection : Excel choisit lui-même le pourcentage pour que "
+                "ces cellules occupent toute la fenêtre. Pour revenir à la taille normale, cliquez sur le bouton "
+                "100 %, juste à côté. Le zoom ne change que l'affichage : ni les données ni l'impression ne sont "
+                "modifiées.",
+        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2026-12-30",
+        "video": "zoom-sur-la-selection",
+        "etapes": [
+            "Sélectionnez les cellules que vous voulez voir en grand : faites glisser la souris de la première à la dernière cellule du tableau, par exemple de A1 à C5.",
+            "Cliquez sur l'onglet Affichage, dans le ruban.",
+            "Dans le groupe Zoom, cliquez sur Zoom sur la sélection : le tableau s'agrandit jusqu'à remplir la fenêtre.",
+            "Regardez en bas à droite de la fenêtre : le pourcentage de zoom a changé, par exemple 225 % au lieu de 100 %.",
+            "Pour revenir à la taille normale, cliquez sur le bouton 100 % du même groupe Zoom.",
+        ],
+        "formules": [],
+        "texte": "<p>Un petit tableau perdu dans un coin de la feuille, une réunion où l'on partage son écran, des "
+                 "chiffres trop petits pour être lus de loin : plutôt que de tâtonner avec le curseur de zoom, "
+                 "Excel sait régler le zoom tout seul sur les cellules que vous avez sélectionnées.</p>"
+                 "<p><strong>Ce que dit Microsoft.</strong> D'après l'aide d'Excel, le groupe Zoom de l'onglet "
+                 "Affichage contient trois boutons. Zoom sur la sélection agrandit au maximum l'affichage des "
+                 "cellules sélectionnées. 100 % ramène la feuille à sa taille normale. Zoom ouvre une petite "
+                 "fenêtre où l'on choisit un pourcentage précis.</p>"
+                 "<p><strong>Dans les deux sens.</strong> La commande ne fait pas que grossir. Si vous "
+                 "sélectionnez une très grande plage, Excel réduit au contraire l'affichage pour qu'elle tienne "
+                 "entière dans la fenêtre : pratique pour voir d'un coup d'œil un grand planning. Pour "
+                 "sélectionner rapidement tout le tableau avant de zoomer, voyez "
+                 "<a href=\"/astuces/selectionner-tableau-ctrl-a/\">Ctrl + A</a>.</p>"
+                 "<p><strong>Les autres façons de zoomer.</strong> En bas à droite de la fenêtre, dans la barre "
+                 "d'état, un curseur de zoom se fait glisser vers la gauche ou la droite ; les boutons – et + "
+                 "placés à ses extrémités changent le zoom par petits pas. Beaucoup d'utilisateurs zooment "
+                 "aussi en maintenant la touche Ctrl et en faisant tourner la molette de la souris.</p>"
+                 "<p><strong>Le zoom ne touche pas au fichier.</strong> Il change seulement la taille à "
+                 "l'écran : la taille des caractères, la largeur des colonnes et le résultat à l'impression "
+                 "restent les mêmes. Pour faire tenir un tableau sur une page imprimée, le réglage se trouve "
+                 "dans la mise en page, pas dans le zoom. Et si ce sont les colonnes qui sont trop étroites, "
+                 "voyez plutôt <a href=\"/astuces/ajuster-toutes-les-colonnes/\">élargir toutes les colonnes "
+                 "d'un coup</a>.</p>"
+                 "<p><strong>Feuille par feuille.</strong> Le zoom se règle pour la feuille affichée : les "
+                 "autres onglets du classeur gardent le leur. D'après Microsoft, le niveau de zoom choisi est "
+                 "conservé si vous enregistrez le classeur ensuite.</p>"
+                 "<p><strong>Versions.</strong> La page d'aide de Microsoft sur le zoom couvre Excel pour "
+                 "Microsoft 365, Excel 2024, 2021, 2019 et 2016. Elle précise qu'Excel pour le web n'a pas de "
+                 "groupe Zoom dans son onglet Affichage : dans le navigateur, utilisez le zoom du navigateur "
+                 "lui-même, ou ouvrez le fichier dans l'application Excel.</p>",
+        "sheets": "<p>À notre connaissance, Google Sheets ne propose pas de commande qui règle le zoom sur les "
+                  "cellules sélectionnées. Le zoom se choisit dans le menu Affichage, puis Zoom, ou dans la liste "
+                  "de pourcentages de la barre d'outils : il faut donc essayer deux ou trois valeurs pour que "
+                  "le tableau remplisse l'écran. Le zoom du navigateur, lui, grossit aussi les menus. Les "
+                  "libellés peuvent varier légèrement selon la version de l'interface.</p>",
+        "pieges": [
+            "Avec une seule cellule sélectionnée, le zoom monte très haut et l'on ne voit plus qu'elle : cliquez sur 100 % pour revenir, puis sélectionnez tout le tableau avant de recommencer.",
+            "Le zoom ne change rien à l'impression : une feuille affichée à 225 % s'imprime à la même taille qu'avant.",
+            "Le zoom ne s'applique qu'à la feuille affichée : en changeant d'onglet, vous retrouvez le zoom propre à cet onglet.",
+            "Si la fenêtre d'Excel est petite, le tableau sera agrandi d'autant moins : agrandissez d'abord la fenêtre, puis cliquez de nouveau sur Zoom sur la sélection.",
+            "Dans Excel pour le web, le groupe Zoom n'existe pas dans l'onglet Affichage : ne le cherchez pas, utilisez le zoom du navigateur.",
+            "Si vous enregistrez le classeur avec un zoom très fort, la personne qui l'ouvrira le verra ainsi : pensez à revenir à 100 % avant de l'envoyer.",
+        ],
+    },
+    {
+        "slug": "validation-des-donnees",
+        "titre": "Empêcher la saisie d'une valeur incorrecte dans Excel (validation des données)",
+        "court": "Empêcher une saisie incorrecte",
+        "description": "Sélectionnez les cellules, puis Données, Validation des données : choisissez ce qui est "
+                       "autorisé (nombre entier, date, longueur du texte...) et le message affiché en cas d'erreur. "
+                       "Étapes, exemples, Google Sheets et pièges.",
+        "bref": "Sélectionnez les cellules à protéger des erreurs de saisie. Dans l'onglet Données, cliquez sur "
+                "Validation des données. Dans la zone Autoriser, choisissez le type de valeur accepté, par exemple "
+                "Nombre entier, puis fixez les limites, par exemple entre 1 et 100. Validez avec OK : toute valeur "
+                "qui sort de ces limites est refusée, avec un message d'erreur que vous pouvez écrire vous-même "
+                "dans l'onglet Alerte d'erreur.",
+        "outils": "Excel, Google Sheets", "niveau": "Intermédiaire", "date": "2026-12-30",
+        "etapes": [
+            "Sélectionnez les cellules où la saisie doit être contrôlée : par exemple B2:B50, la colonne des quantités.",
+            "Dans l'onglet Données, cliquez sur Validation des données.",
+            "Dans la zone Autoriser du premier onglet de la fenêtre, choisissez le type de valeur accepté : Nombre entier, Décimal, Liste, Date, Heure, Longueur du texte ou Personnalisé.",
+            "Dans la zone Données, choisissez la condition, par exemple « comprise entre », puis saisissez les limites : 1 pour le minimum et 100 pour le maximum.",
+            "Facultatif : dans l'onglet Message de saisie, écrivez la consigne qui s'affichera quand on cliquera sur la cellule, par exemple « Quantité entre 1 et 100 ».",
+            "Facultatif : dans l'onglet Alerte d'erreur, écrivez le message affiché en cas de saisie incorrecte et choisissez son style.",
+            "Validez avec OK, puis essayez de saisir 500 dans une des cellules : Excel refuse la valeur et affiche votre message.",
+        ],
+        "formules": [
+            ("=B2>=AUJOURDHUI()", "Avec Autoriser : Personnalisé. N'accepte qu'une date égale ou postérieure à la date du jour."),
+            ("=NB.SI($A$2:$A$100;A2)=1", "Avec Personnalisé, sur la plage A2:A100. Refuse une valeur déjà présente dans la colonne (pas de doublon)."),
+            ("=ESTNUM(B2)", "Avec Personnalisé. N'accepte que des nombres, sans limite de valeur."),
+            ("=NBCAR(C2)=5", "Avec Personnalisé. N'accepte qu'une saisie de cinq caractères exactement, comme un code postal."),
+        ],
+        "texte": "<p>Une quantité à 1 000 au lieu de 100, une date tapée comme du texte, un code postal à quatre "
+                 "chiffres : ces erreurs de saisie faussent ensuite les totaux et les tris. La validation des "
+                 "données les arrête au moment où elles sont tapées.</p>"
+                 "<p><strong>Ce que dit Microsoft.</strong> D'après l'aide d'Excel, la zone Autoriser propose : "
+                 "Nombre entier, pour n'accepter que des nombres entiers ; Décimal, pour les nombres à "
+                 "virgule ; Liste, pour choisir dans une liste déroulante ; Date ; Heure ; Longueur du texte, "
+                 "pour limiter le nombre de caractères ; et Personnalisé, pour une formule de votre choix. "
+                 "On choisit ensuite une condition dans la zone Données, puis les valeurs demandées. Selon les "
+                 "versions, le premier onglet de la fenêtre s'appelle Options ou Paramètres.</p>"
+                 "<p><strong>Le message d'erreur.</strong> Dans l'onglet Alerte d'erreur, la zone Style règle "
+                 "la sévérité. Toujours d'après Microsoft, le style Arrêt (écrit « Arrêter » dans certaines "
+                 "pages d'aide) empêche la saisie d'une valeur non conforme. Les styles Avertissement et "
+                 "Informations affichent un message mais n'empêchent pas la saisie. Pour un vrai blocage, "
+                 "gardez donc le premier.</p>"
+                 "<p><strong>La consigne avant la saisie.</strong> L'onglet Message de saisie affiche une petite "
+                 "bulle dès que l'on sélectionne la cellule : c'est le bon endroit pour dire ce qui est attendu, "
+                 "avant même l'erreur.</p>"
+                 "<p><strong>Avec une formule.</strong> Le type Personnalisé accepte une formule qui répond "
+                 "VRAI ou FAUX, écrite pour la première cellule de la sélection : la saisie est acceptée quand "
+                 "la réponse est VRAI. C'est le même principe que pour "
+                 "<a href=\"/astuces/colorer-ligne-entiere-mise-en-forme-conditionnelle/\">une mise en forme "
+                 "conditionnelle avec formule</a>. Quelques exemples figurent plus bas.</p>"
+                 "<p><strong>Et la liste déroulante ?</strong> C'est une validation des données de type Liste. "
+                 "Elle a sa propre page : <a href=\"/astuces/liste-deroulante/\">créer une liste "
+                 "déroulante</a>, et, pour deux listes liées, "
+                 "<a href=\"/astuces/liste-deroulante-dependante/\">la liste déroulante dépendante</a>.</p>"
+                 "<p><strong>Modifier ou supprimer une règle.</strong> Sélectionnez les cellules, rouvrez "
+                 "Données, Validation des données, puis changez les réglages. Le bouton Effacer tout de cette "
+                 "fenêtre retire la règle des cellules sélectionnées.</p>"
+                 "<p><strong>Versions.</strong> La page d'aide de Microsoft sur la validation des données couvre "
+                 "Excel pour Microsoft 365, Excel pour le web, Excel 2024, 2021, 2019 et 2016, sous Windows "
+                 "comme sur Mac.</p>",
+        "sheets": "<p>Dans Google Sheets, sélectionnez les cellules, puis cliquez sur Données, Validation des "
+                  "données : un panneau s'ouvre à droite. Cliquez sur Ajouter une règle, choisissez un critère "
+                  "dans la liste Critères (par exemple un nombre compris entre deux valeurs, une date, ou une "
+                  "formule personnalisée), puis ouvrez Options avancées. Sous « Si les données ne sont pas "
+                  "valides », choisissez soit d'afficher un simple avertissement, soit de refuser la saisie "
+                  "(l'option s'appelle Refuser la saisie ou Rejeter la saisie selon les versions). Terminez "
+                  "avec le bouton Terminé. Les libellés peuvent varier légèrement selon la version de "
+                  "l'interface.</p>",
+        "pieges": [
+            "La règle ne contrôle que ce qui est tapé au clavier : une valeur collée depuis une autre cellule peut passer, et le collage peut même remplacer la règle. Collez plutôt les valeurs seules.",
+            "Les valeurs déjà présentes avant la création de la règle ne sont pas corrigées ni signalées : vérifiez-les à part.",
+            "Avec le style Avertissement ou Informations, la valeur incorrecte peut quand même être validée : pour bloquer, gardez le style Arrêt.",
+            "Si le bouton Validation des données est grisé, la feuille est peut-être protégée ou partagée, ou vous êtes en train de modifier une cellule : terminez la saisie avec Entrée ou Échap.",
+            "Dans une formule de validation en français, les arguments se séparent par un point-virgule : =NB.SI($A$2:$A$100;A2)=1.",
+            "La formule d'une règle Personnalisé s'écrit pour la première cellule de la sélection : si la sélection commence en ligne 2, écrivez A2, pas A1.",
+            "Une cellule vide est en général acceptée : la règle ne rend pas la saisie obligatoire.",
+        ],
+    },
+    {
         "slug": "grouper-des-lignes", "etapes_excel": True,
         "titre": "Grouper des lignes dans Excel pour les replier et les déplier d'un clic",
         "court": "Grouper des lignes (Données, Grouper)",
