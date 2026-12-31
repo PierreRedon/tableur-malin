@@ -64,7 +64,7 @@ Mode d'emploi pour la routine du jour :
 - [x] Masquer une colonne ou une ligne (clic droit, Masquer ; Ctrl + 0 et Ctrl + 9 non garantis sur clavier français) — masquer-une-colonne
 - [x] Grouper des lignes pour les replier (Données, Grouper ; Maj + Alt + → non confirmé par l'aide Microsoft) — grouper-des-lignes
 - [x] Zoomer sur la sélection — zoom-sur-la-selection
-- [ ] Aller à une cellule précise (Ctrl + T ou F5 selon version, à vérifier) / zone Nom
+- [x] Aller à une cellule précise (zone Nom, F5 ; Ctrl + T non confirmé par l'aide Microsoft) — aller-a-une-cellule-zone-nom
 - [ ] Sélectionner seulement les cellules vides (Atteindre, Cellules) puis les remplir
 - [ ] Supprimer toutes les lignes vides d'un coup
 - [ ] Annuler et rétablir (Ctrl + Z, Ctrl + Y)
@@ -129,7 +129,7 @@ Mode d'emploi pour la routine du jour :
 - [x] Mise en forme conditionnelle : colorer une ligne entière selon une cellule — colorer-ligne-entiere-mise-en-forme-conditionnelle
 - [x] Liste déroulante dépendante d'une autre — liste-deroulante-dependante
 - [x] Empêcher la saisie d'une valeur incorrecte (validation des données) — validation-des-donnees
-- [ ] Protéger une feuille, verrouiller certaines cellules
+- [x] Protéger une feuille, verrouiller certaines cellules — proteger-une-feuille-verrouiller-cellules
 - [ ] Mettre un mot de passe sur un classeur
 - [ ] Fusionner des cellules (et pourquoi préférer « Centrer sur plusieurs colonnes »)
 - [ ] ~~Séparer le contenu d'une cellule en plusieurs colonnes~~ — écartée le 22/12 : couverte par la page et la vidéo separer-colonne-en-deux-convertir

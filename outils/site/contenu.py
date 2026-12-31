@@ -39,6 +39,141 @@ PACK_MODELES = [
 
 ASTUCES = [
     {
+        "slug": "aller-a-une-cellule-zone-nom", "etapes_excel": True,
+        "titre": "Aller directement à une cellule dans Excel : la zone Nom et la touche F5",
+        "court": "Aller à une cellule (zone Nom, F5)",
+        "description": "Cliquez dans la zone Nom, à gauche de la barre de formule, tapez l'adresse de la cellule, "
+                       "par exemple A250, puis Entrée : Excel s'y rend aussitôt, sans faire défiler. Étapes, "
+                       "fenêtre Atteindre (F5), Google Sheets et pièges.",
+        "bref": "Cliquez dans la zone Nom, la petite case située à gauche de la barre de formule, qui affiche "
+                "l'adresse de la cellule sélectionnée. Tapez l'adresse voulue, par exemple A250, puis appuyez sur "
+                "Entrée : Excel affiche cette partie de la feuille et sélectionne la cellule. Autre chemin : la "
+                "touche F5 ouvre la fenêtre Atteindre, où l'on tape la même adresse dans la zone Référence.",
+        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2026-12-31",
+        "video": "aller-a-une-cellule-zone-nom",
+        "etapes": [
+            "Repérez la zone Nom : c'est la petite case à gauche de la barre de formule, qui affiche l'adresse de la cellule sélectionnée, par exemple A1.",
+            "Cliquez dans cette zone : l'adresse affichée est sélectionnée, prête à être remplacée.",
+            "Tapez l'adresse de la cellule à atteindre, par exemple A250 (la lettre de la colonne, puis le numéro de la ligne).",
+            "Appuyez sur Entrée : Excel affiche la ligne 250 et sélectionne la cellule A250.",
+            "Variante : appuyez sur F5 pour ouvrir la fenêtre Atteindre, tapez A250 dans la zone Référence, puis validez avec OK.",
+        ],
+        "formules": [],
+        "texte": "<p>Dans une liste de plusieurs centaines de lignes, faire tourner la molette jusqu'à la bonne "
+                 "ligne prend du temps, et l'on dépasse souvent l'endroit cherché. Quand vous connaissez "
+                 "l'adresse de la cellule, autant la donner directement à Excel.</p>"
+                 "<p><strong>Ce que dit Microsoft.</strong> D'après l'aide d'Excel, on peut atteindre et "
+                 "sélectionner une cellule ou une plage en tapant son nom ou sa référence dans la zone Nom, "
+                 "située à gauche de la barre de formule, puis en appuyant sur Entrée. La même page indique "
+                 "que la touche F5 ouvre la boîte de dialogue Atteindre : on y tape la référence dans la zone "
+                 "Référence.</p>"
+                 "<p><strong>Une plage entière.</strong> La zone Nom accepte aussi une plage : tapez A1:C20 "
+                 "puis Entrée, et Excel sélectionne ces soixante cellules d'un coup. C'est pratique pour "
+                 "sélectionner une zone trop grande pour être balayée à la souris.</p>"
+                 "<p><strong>Un nom plutôt qu'une adresse.</strong> Si vous avez donné un nom à une cellule ou à "
+                 "une plage, tapez ce nom, ou choisissez-le dans la liste qui s'ouvre avec la petite flèche de "
+                 "la zone Nom : Excel s'y rend de la même façon. Voyez "
+                 "<a href=\"/astuces/nommer-une-cellule/\">nommer une cellule</a>.</p>"
+                 "<p><strong>Et le raccourci Ctrl + G ?</strong> La page d'aide de Microsoft cite aussi "
+                 "Ctrl + G pour ouvrir la fenêtre Atteindre. Dans un Excel en français, cette combinaison peut "
+                 "servir à autre chose (la mise en gras) : la touche F5 est la plus sûre. Sur un ordinateur "
+                 "portable, il faut parfois maintenir la touche Fn pour obtenir F5.</p>"
+                 "<p><strong>Pour aller au bout d'une liste.</strong> Si vous ne connaissez pas le numéro de la "
+                 "ligne et voulez simplement la dernière, le plus rapide est "
+                 "<a href=\"/astuces/aller-en-bas-liste-ctrl-fleche/\">Ctrl + flèche vers le bas</a>.</p>"
+                 "<p><strong>Versions.</strong> La page d'aide de Microsoft sur la sélection de cellules "
+                 "précises couvre Excel pour Microsoft 365, Excel pour le web, Excel 2024, 2021, 2019 et "
+                 "2016.</p>",
+        "sheets": "<p>Google Sheets possède la même zone, à gauche de la barre de formule : d'après Google, elle "
+                  "permet d'aller directement à des coordonnées ou à une plage nommée. Cliquez dedans, tapez "
+                  "A250, puis Entrée. La liste des raccourcis clavier de Google mentionne aussi une boîte de "
+                  "dialogue « Accéder à la plage », ouverte par Ctrl + G ; pour vérifier le raccourci sur votre "
+                  "ordinateur, ouvrez le menu Aide, puis Raccourcis clavier. Les libellés peuvent varier "
+                  "légèrement selon la version de l'interface.</p>",
+        "pieges": [
+            "Tapez bien l'adresse dans la zone Nom, à gauche de la barre de formule, et non dans une cellule : sinon vous écrivez simplement « A250 » dans la feuille.",
+            "Sans la touche Entrée, rien ne se passe : c'est elle qui lance le déplacement.",
+            "Si vous tapez un mot qui n'est pas une adresse, par exemple Total, Excel ne cherche pas ce mot : il donne ce nom à la cellule sélectionnée. Pour chercher un texte, utilisez Ctrl + F.",
+            "L'adresse commence par la lettre de la colonne, puis le numéro de la ligne, sans espace : A250, et non 250A.",
+            "La zone Nom ne dit pas où se trouve une information : elle suppose que vous connaissez déjà l'adresse ou le numéro de la ligne.",
+            "Si la cellule visée se trouve dans une ligne ou une colonne masquée, elle est bien sélectionnée, mais vous ne la voyez pas à l'écran.",
+        ],
+    },
+    {
+        "slug": "proteger-une-feuille-verrouiller-cellules",
+        "titre": "Protéger une feuille Excel et verrouiller seulement certaines cellules",
+        "court": "Protéger une feuille, verrouiller des cellules",
+        "description": "Déverrouillez d'abord les cellules à remplir (Format de cellule, onglet Protection), puis "
+                       "onglet Révision, Protéger la feuille : tout le reste, formules comprises, ne peut plus être "
+                       "modifié. Étapes, mot de passe, Google Sheets et pièges.",
+        "bref": "Dans Excel, toutes les cellules sont verrouillées au départ, mais ce verrou ne s'applique que "
+                "lorsque la feuille est protégée. Sélectionnez donc les cellules qui doivent rester modifiables, "
+                "ouvrez Format de cellule, onglet Protection, et décochez Verrouillée. Puis, dans l'onglet "
+                "Révision, cliquez sur Protéger la feuille et validez avec OK : seules les cellules déverrouillées "
+                "peuvent encore être remplies. Le mot de passe est facultatif.",
+        "outils": "Excel, Google Sheets", "niveau": "Intermédiaire", "date": "2026-12-31",
+        "etapes": [
+            "Sélectionnez les cellules que les autres devront pouvoir remplir, par exemple B2:B20 (maintenez Ctrl pour ajouter d'autres zones).",
+            "Faites un clic droit sur la sélection et choisissez Format de cellule.",
+            "Dans l'onglet Protection, décochez la case Verrouillée, puis validez avec OK.",
+            "Ouvrez l'onglet Révision et cliquez sur Protéger la feuille.",
+            "Dans la liste « Autoriser tous les utilisateurs de cette feuille à », cochez ce qui reste permis, par exemple Sélectionner les cellules déverrouillées, Trier ou Utiliser le filtre automatique.",
+            "Facultatif : saisissez un mot de passe, qui sera demandé pour ôter la protection. Notez-le en lieu sûr.",
+            "Validez avec OK, puis essayez de modifier une formule : Excel refuse et affiche un message.",
+            "Pour modifier la feuille plus tard : onglet Révision, Ôter la protection de la feuille.",
+        ],
+        "formules": [],
+        "texte": "<p>Vous envoyez un tableau à remplir et il revient avec une formule écrasée par un chiffre tapé "
+                 "au mauvais endroit : la protection de la feuille sert à éviter cela. On laisse libres les "
+                 "cellules de saisie, et l'on bloque tout le reste.</p>"
+                 "<p><strong>Le principe, en deux temps.</strong> Chaque cellule possède une case Verrouillée, "
+                 "cochée au départ, dans la fenêtre Format de cellule, onglet Protection. Cette case n'a aucun "
+                 "effet tant que la feuille n'est pas protégée. Il faut donc d'abord la décocher pour les "
+                 "cellules à remplir, puis protéger la feuille. Pour ouvrir cette fenêtre au clavier, voyez "
+                 "<a href=\"/astuces/format-de-cellule-ctrl-1/\">Format de cellule</a>. Selon les pages d'aide, "
+                 "la case est écrite Verrouillée ou Verrouillé.</p>"
+                 "<p><strong>Ce que dit Microsoft.</strong> D'après l'aide d'Excel, la commande Protéger la "
+                 "feuille se trouve dans l'onglet Révision. La fenêtre propose une liste d'actions que l'on "
+                 "peut laisser permises : Sélectionner les cellules verrouillées, Sélectionner les cellules "
+                 "déverrouillées, Format de cellule, Insérer des lignes, Supprimer les lignes, Trier, Utiliser "
+                 "le filtre automatique, entre autres. Une fois la feuille protégée, le bouton devient Ôter la "
+                 "protection de la feuille : c'est aussi le moyen de savoir si une feuille est protégée.</p>"
+                 "<p><strong>Le mot de passe.</strong> Il est facultatif. Sans mot de passe, n'importe qui peut "
+                 "ôter la protection d'un clic : cela suffit contre les erreurs de manipulation. Avec un mot de "
+                 "passe, il faut le connaître pour ôter la protection. Microsoft prévient : si vous l'oubliez, "
+                 "il ne peut pas être récupéré.</p>"
+                 "<p><strong>Ce n'est pas un coffre-fort.</strong> Microsoft précise que la protection d'une "
+                 "feuille n'est pas conçue comme une fonctionnalité de sécurité : elle empêche de modifier les "
+                 "cellules verrouillées, pas de lire leur contenu. Ne comptez pas sur elle pour cacher des "
+                 "informations confidentielles.</p>"
+                 "<p><strong>Pour aller plus loin.</strong> La protection bloque les modifications ; pour "
+                 "contrôler ce qui est tapé dans les cellules restées libres, ajoutez une "
+                 "<a href=\"/astuces/validation-des-donnees/\">validation des données</a>.</p>"
+                 "<p><strong>Versions.</strong> La page d'aide de Microsoft sur la protection d'une feuille "
+                 "couvre Excel pour Microsoft 365, Excel pour le web, Excel 2024, 2021, 2019 et 2016. Celle sur "
+                 "le verrouillage de zones précises couvre les versions pour ordinateur, de 2016 à "
+                 "Microsoft 365.</p>",
+        "sheets": "<p>Dans Google Sheets, la logique est inversée : rien n'est verrouillé au départ, et l'on "
+                  "protège ce que l'on veut. Ouvrez le menu Données, puis Protéger des feuilles et des plages : "
+                  "un panneau s'ouvre à droite. Cliquez sur Ajouter une feuille ou une plage, choisissez Plage "
+                  "ou Feuille (pour une feuille, une option permet d'exclure certaines cellules, qui resteront "
+                  "modifiables), puis cliquez sur Définir les autorisations. Vous pouvez soit afficher un simple "
+                  "avertissement avant toute modification, soit limiter la modification à vous seul ou à "
+                  "certaines personnes. D'après Google, il n'est pas possible de protéger des données par mot de "
+                  "passe, et cette protection n'est pas une mesure de sécurité : les personnes qui ont accès au "
+                  "fichier peuvent toujours en copier le contenu. Les libellés peuvent varier légèrement selon "
+                  "la version de l'interface.</p>",
+        "pieges": [
+            "Si vous protégez la feuille sans avoir rien déverrouillé, plus aucune cellule n'est modifiable : ôtez la protection, déverrouillez les cellules de saisie, puis protégez de nouveau.",
+            "Décocher Verrouillée ne change rien tant que la feuille n'est pas protégée : les deux étapes vont ensemble.",
+            "Un mot de passe oublié ne peut pas être récupéré par Microsoft : notez-le, ou n'en mettez pas si le but est seulement d'éviter les erreurs.",
+            "La protection ne cache rien : les cellules verrouillées restent lisibles, et peuvent en général être copiées.",
+            "La protection vaut pour une seule feuille : les autres onglets du classeur restent modifiables tant que vous ne les protégez pas un par un.",
+            "Sur une feuille protégée, le tri et le filtre ne fonctionnent que si vous les avez cochés dans la liste des actions permises, et le tri peut encore être refusé si la plage contient des cellules verrouillées.",
+            "Plusieurs boutons deviennent gris sur une feuille protégée : ce n'est pas une panne, ôtez la protection le temps de faire vos modifications.",
+        ],
+    },
+    {
         "slug": "zoom-sur-la-selection", "etapes_excel": True,
         "titre": "Zoomer sur un tableau dans Excel : le bouton Zoom sur la sélection",
         "court": "Zoom sur la sélection",
