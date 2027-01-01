@@ -39,6 +39,137 @@ PACK_MODELES = [
 
 ASTUCES = [
     {
+        "slug": "selectionner-cellules-vides", "etapes_excel": True,
+        "titre": "Sélectionner toutes les cellules vides d'un tableau Excel et les remplir d'un coup",
+        "court": "Sélectionner et remplir les cellules vides",
+        "description": "Sélectionnez la colonne, puis onglet Accueil, Rechercher et sélectionner, Sélectionner les "
+                       "cellules, Cellules vides : Excel ne garde que les cellules vides. Tapez le texte, puis "
+                       "Ctrl + Entrée pour les remplir toutes. Étapes, Google Sheets et pièges.",
+        "bref": "Sélectionnez la zone à compléter, par exemple une colonne de votre tableau. Dans l'onglet Accueil, "
+                "cliquez sur Rechercher et sélectionner, puis sur Sélectionner les cellules. Cochez Cellules vides "
+                "et validez avec OK : seules les cellules vides restent sélectionnées. Tapez alors le texte une "
+                "seule fois et validez avec Ctrl + Entrée au lieu d'Entrée : toutes les cellules vides le "
+                "reçoivent en même temps.",
+        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2027-01-01",
+        "video": "selectionner-cellules-vides",
+        "etapes": [
+            "Sélectionnez la zone où se trouvent les cellules vides, par exemple C2:C7. Ne sélectionnez pas toute la feuille.",
+            "Dans l'onglet Accueil, à droite du ruban, cliquez sur Rechercher et sélectionner.",
+            "Dans le menu, cliquez sur Sélectionner les cellules.",
+            "Dans la fenêtre qui s'ouvre, cochez Cellules vides, puis validez avec OK : seules les cellules vides de la zone restent sélectionnées.",
+            "Sans cliquer ailleurs, tapez le texte voulu, par exemple À relancer : il s'écrit dans la première cellule vide.",
+            "Validez avec Ctrl + Entrée (et non Entrée seule) : toutes les cellules vides sélectionnées sont remplies d'un coup.",
+        ],
+        "formules": [],
+        "texte": "<p>Un suivi de factures où le statut manque une ligne sur deux, une liste où la ville n'a pas été "
+                 "saisie partout : remplir ces trous un par un est long, et l'on en oublie toujours. Excel sait "
+                 "sélectionner d'un coup toutes les cellules vides d'une zone ; il ne reste plus qu'à taper une "
+                 "seule fois.</p>"
+                 "<p><strong>Un autre chemin : la touche F5.</strong> D'après l'aide de Microsoft, la touche F5 "
+                 "ouvre la fenêtre Atteindre, et un bouton de cette fenêtre permet de trouver rapidement les "
+                 "cellules d'un certain type ou répondant à des critères précis. La page d'aide en français nomme "
+                 "ce bouton « Spécial » ; dans Excel en français, il est en général libellé Cellules. Il ouvre "
+                 "la même fenêtre Sélectionner les cellules, où l'on coche Cellules vides. Voyez aussi "
+                 "<a href=\"/astuces/aller-a-une-cellule-zone-nom/\">la zone Nom et la touche F5</a>.</p>"
+                 "<p><strong>Pourquoi Ctrl + Entrée.</strong> L'aide de Microsoft l'indique pour saisir les mêmes "
+                 "données dans plusieurs cellules : on tape dans la cellule active, puis on appuie sur "
+                 "Ctrl + Entrée. Avec Entrée seule, une seule cellule serait remplie. Le détail est dans "
+                 "<a href=\"/astuces/remplir-plusieurs-cellules-ctrl-entree/\">remplir plusieurs cellules avec "
+                 "Ctrl + Entrée</a>.</p>"
+                 "<p><strong>Répéter la valeur du dessus.</strong> Dans un tableau où le nom d'une catégorie n'est "
+                 "écrit que sur la première ligne de chaque groupe, on peut combler les vides avec la valeur "
+                 "située juste au-dessus. Une fois les cellules vides sélectionnées, tapez le signe =, appuyez "
+                 "sur la flèche vers le haut, puis validez avec Ctrl + Entrée : chaque cellule vide reçoit une "
+                 "formule qui reprend la cellule du dessus. Pour figer le résultat, copiez la colonne puis "
+                 "<a href=\"/astuces/coller-les-valeurs-ctrl-maj-v/\">collez seulement les valeurs</a>.</p>"
+                 "<p><strong>Ce qu'Excel appelle « vide ».</strong> Une cellule qui contient un espace, ou une "
+                 "formule qui n'affiche rien, n'est pas vide pour Excel : elle ne sera pas sélectionnée. Si "
+                 "aucune cellule vide n'est trouvée dans la zone, Excel affiche un message pour le signaler.</p>"
+                 "<p><strong>Versions.</strong> La page d'aide de Microsoft sur la sélection de cellules précises "
+                 "couvre Excel pour Microsoft 365, Excel pour le web, Excel 2024, 2021, 2019 et 2016. La démarche "
+                 "décrite ici est celle d'Excel sur ordinateur ; les libellés peuvent varier légèrement selon "
+                 "la version.</p>",
+        "sheets": "<p>Google Sheets ne propose pas de commande équivalente dans ses menus, et la liste des "
+                  "raccourcis clavier de Google n'en mentionne pas pour sélectionner les cellules vides. "
+                  "Sélectionnez-les à la main : cliquez sur la première, puis maintenez Ctrl (⌘ sur Mac) en "
+                  "cliquant sur les autres. Tapez ensuite le texte et validez avec Ctrl + Entrée, que l'aide de "
+                  "Google indique sous le nom « Remplir une plage ». Vérifiez le résultat sur quelques lignes "
+                  "avant de continuer. Dans une longue liste, un filtre sur la colonne aide à regrouper les "
+                  "lignes dont la cellule est vide.</p>",
+        "pieges": [
+            "Sélectionnez d'abord la zone à compléter : avec une seule cellule sélectionnée, Excel cherche les cellules vides dans toute la partie utilisée de la feuille.",
+            "Après OK, ne cliquez nulle part : un clic annule la sélection des cellules vides, et il faut recommencer.",
+            "Entrée seule ne remplit que la première cellule : c'est Ctrl + Entrée qui remplit toute la sélection.",
+            "Une cellule qui contient un espace ou une formule au résultat vide n'est pas considérée comme vide.",
+            "Toutes les cellules reçoivent exactement la même saisie : si les valeurs doivent être différentes, cette méthode ne convient pas.",
+            "En cas d'erreur, Ctrl + Z annule le remplissage de toutes les cellules d'un coup.",
+        ],
+    },
+    {
+        "slug": "mot-de-passe-classeur-excel",
+        "titre": "Mettre un mot de passe sur un fichier Excel",
+        "court": "Mot de passe sur un classeur",
+        "description": "Fichier, Informations, Protéger le classeur, Chiffrer avec mot de passe : tapez le mot de "
+                       "passe, confirmez-le, enregistrez. Il sera demandé à chaque ouverture du fichier. Étapes, "
+                       "précautions, différence avec la protection d'une feuille, Google Sheets et pièges.",
+        "bref": "Ouvrez le fichier, cliquez sur l'onglet Fichier, puis sur Informations. Cliquez sur Protéger le "
+                "classeur et choisissez Chiffrer avec mot de passe. Tapez le mot de passe, validez avec OK, "
+                "tapez-le une seconde fois pour le confirmer, validez de nouveau, puis enregistrez le fichier. "
+                "Désormais, Excel demande ce mot de passe à chaque ouverture. Attention : Microsoft ne peut pas "
+                "retrouver un mot de passe oublié.",
+        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2027-01-01",
+        "etapes": [
+            "Ouvrez le classeur à protéger dans Excel.",
+            "Cliquez sur l'onglet Fichier, puis sur Informations.",
+            "Cliquez sur Protéger le classeur, puis choisissez Chiffrer avec mot de passe.",
+            "Tapez le mot de passe dans la zone Mot de passe, puis validez avec OK.",
+            "Tapez-le une seconde fois pour le confirmer, puis validez avec OK.",
+            "Enregistrez le fichier (Ctrl + S), fermez-le, puis rouvrez-le pour vérifier qu'Excel demande bien le mot de passe.",
+        ],
+        "formules": [],
+        "texte": "<p>Un budget, une liste de salaires, un fichier de clients : certains classeurs ne doivent pas "
+                 "être ouverts par n'importe qui. Excel peut chiffrer le fichier : sans le mot de passe, il "
+                 "ne s'ouvre pas.</p>"
+                 "<p><strong>Ce que dit Microsoft.</strong> La page d'aide « Protéger un fichier Excel » décrit "
+                 "ce chemin : Fichier, Informations, Protéger le classeur, Chiffrer avec mot de passe, puis la "
+                 "saisie du mot de passe et sa confirmation. Elle précise que les mots de passe respectent la "
+                 "casse : une majuscule n'est pas une minuscule. Elle prévient aussi que Microsoft n'est pas en "
+                 "mesure de récupérer un mot de passe oublié.</p>"
+                 "<p><strong>Trois protections à ne pas confondre.</strong> D'après l'aide d'Excel, il existe "
+                 "trois niveaux. Le chiffrement du fichier, décrit ici, empêche les autres d'ouvrir le classeur. "
+                 "La protection du classeur verrouille sa structure : on ne peut plus ajouter, déplacer, "
+                 "supprimer, masquer ni renommer les feuilles. La protection d'une feuille limite ce que l'on "
+                 "peut modifier à l'intérieur de cette feuille : voyez "
+                 "<a href=\"/astuces/proteger-une-feuille-verrouiller-cellules/\">protéger une feuille et "
+                 "verrouiller certaines cellules</a>. Seul le chiffrement empêche de lire le contenu.</p>"
+                 "<p><strong>Retirer le mot de passe.</strong> En pratique, on repasse par le même chemin : "
+                 "Fichier, Informations, Protéger le classeur, Chiffrer avec mot de passe. On efface le mot de "
+                 "passe affiché dans la zone, on valide avec OK, puis on enregistre. Il faut bien sûr avoir "
+                 "ouvert le fichier, donc connaître le mot de passe.</p>"
+                 "<p><strong>Les limites.</strong> Microsoft recommande la prudence avant de distribuer un "
+                 "fichier contenant des informations sensibles, comme des numéros de carte bancaire, même "
+                 "protégé par mot de passe : le mot de passe peut être transmis à des personnes imprévues. "
+                 "Envoyez-le par un autre moyen que le fichier lui-même, par exemple par téléphone plutôt que "
+                 "dans le même courriel.</p>"
+                 "<p><strong>Versions.</strong> La page d'aide de Microsoft couvre Excel pour Microsoft 365, "
+                 "Excel 2024, 2021, 2019 et 2016, ainsi que les versions pour Mac, où le chemin peut être "
+                 "différent. Elle ne mentionne pas Excel pour le web.</p>",
+        "sheets": "<p>Google Sheets ne permet pas de mettre un mot de passe sur un fichier : l'accès dépend du "
+                  "compte Google de chaque personne. Pour limiter qui peut ouvrir une feuille de calcul, cliquez "
+                  "sur Partager, en haut à droite. Sous Accès général, choisissez Limité : seules les personnes "
+                  "que vous ajoutez avec leur adresse peuvent ouvrir le fichier. Pour chacune, choisissez un "
+                  "rôle : Lecteur, Commentateur ou Éditeur. Les libellés peuvent varier légèrement selon la "
+                  "version de l'interface.</p>",
+        "pieges": [
+            "Un mot de passe oublié ne peut pas être récupéré par Microsoft : notez-le en lieu sûr, par exemple dans un gestionnaire de mots de passe.",
+            "Les majuscules et les minuscules comptent : vérifiez la touche Verr. maj au moment de la saisie.",
+            "Le mot de passe n'est pris en compte qu'une fois le fichier enregistré.",
+            "Protéger une feuille ou la structure du classeur (onglet Révision) n'empêche pas d'ouvrir le fichier ni de le lire : seul le chiffrement le fait.",
+            "N'envoyez pas le mot de passe dans le même message que le fichier.",
+            "Une copie du fichier enregistrée avant la mise en place du mot de passe reste lisible par tous : pensez aux anciennes versions et aux pièces jointes déjà envoyées.",
+        ],
+    },
+    {
         "slug": "aller-a-une-cellule-zone-nom", "etapes_excel": True,
         "titre": "Aller directement à une cellule dans Excel : la zone Nom et la touche F5",
         "court": "Aller à une cellule (zone Nom, F5)",
