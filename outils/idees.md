@@ -66,7 +66,7 @@ Mode d'emploi pour la routine du jour :
 - [x] Zoomer sur la sélection — zoom-sur-la-selection
 - [x] Aller à une cellule précise (zone Nom, F5 ; Ctrl + T non confirmé par l'aide Microsoft) — aller-a-une-cellule-zone-nom
 - [x] Sélectionner seulement les cellules vides (Atteindre, Cellules) puis les remplir — selectionner-cellules-vides
-- [ ] Supprimer toutes les lignes vides d'un coup
+- [x] Supprimer toutes les lignes vides d'un coup — supprimer-les-lignes-vides
 - [ ] Annuler et rétablir (Ctrl + Z, Ctrl + Y)
 - [ ] Insérer un commentaire (Maj + F2)
 - [ ] Imprimer sur une seule page (Ajuster à 1 page)
@@ -131,7 +131,7 @@ Mode d'emploi pour la routine du jour :
 - [x] Empêcher la saisie d'une valeur incorrecte (validation des données) — validation-des-donnees
 - [x] Protéger une feuille, verrouiller certaines cellules — proteger-une-feuille-verrouiller-cellules
 - [x] Mettre un mot de passe sur un classeur — mot-de-passe-classeur-excel
-- [ ] Fusionner des cellules (et pourquoi préférer « Centrer sur plusieurs colonnes »)
+- [x] Fusionner des cellules (et pourquoi préférer « Centré sur plusieurs colonnes ») — fusionner-des-cellules
 - [ ] ~~Séparer le contenu d'une cellule en plusieurs colonnes~~ — écartée le 22/12 : couverte par la page et la vidéo separer-colonne-en-deux-convertir
 - [ ] Trier sur plusieurs colonnes
 - [ ] Filtrer avec plusieurs critères, filtre par couleur

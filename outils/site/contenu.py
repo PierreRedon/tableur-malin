@@ -39,6 +39,163 @@ PACK_MODELES = [
 
 ASTUCES = [
     {
+        "slug": "supprimer-les-lignes-vides", "etapes_excel": True,
+        "titre": "Supprimer toutes les lignes vides d'un tableau Excel d'un coup",
+        "court": "Supprimer les lignes vides d'un coup",
+        "description": "Sélectionnez une colonne toujours remplie, puis Accueil, Rechercher et sélectionner, "
+                       "Sélectionner les cellules, Cellules vides. Clic droit sur une cellule sélectionnée, "
+                       "Supprimer, Ligne entière : toutes les lignes vides disparaissent. Étapes, Google Sheets "
+                       "et pièges.",
+        "bref": "Sélectionnez une colonne qui est remplie sur toutes les vraies lignes de votre liste, par exemple "
+                "celle des noms. Dans l'onglet Accueil, cliquez sur Rechercher et sélectionner, puis sur "
+                "Sélectionner les cellules, cochez Cellules vides et validez avec OK. Faites un clic droit sur "
+                "l'une des cellules sélectionnées, choisissez Supprimer, puis Ligne entière, et validez : toutes "
+                "les lignes vides sont supprimées en une fois.",
+        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2027-01-02",
+        "video": "supprimer-les-lignes-vides",
+        "etapes": [
+            "Sélectionnez une colonne qui est remplie sur toutes les vraies lignes de la liste, par exemple la colonne des noms (A1:A7). Ne sélectionnez pas tout le tableau.",
+            "Dans l'onglet Accueil, à droite du ruban, cliquez sur Rechercher et sélectionner, puis sur Sélectionner les cellules.",
+            "Cochez Cellules vides, puis validez avec OK : seules les cellules vides de la colonne restent sélectionnées.",
+            "Sans cliquer ailleurs, faites un clic droit sur l'une des cellules sélectionnées, puis choisissez Supprimer.",
+            "Dans la petite fenêtre Supprimer, choisissez Ligne entière, puis validez avec OK.",
+            "Vérifiez le résultat : les lignes vides ont disparu et la liste est d'un seul tenant. En cas d'erreur, Ctrl + Z rétablit tout.",
+        ],
+        "formules": [],
+        "texte": "<p>Un export de logiciel qui saute une ligne entre chaque client, un copier-coller venu d'un "
+                 "courriel, des lignes effacées au fil des mois : les lignes vides coupent une liste en morceaux. "
+                 "Le tri, le filtre et la sélection du tableau s'arrêtent alors à la première ligne vide. Les "
+                 "supprimer une par une est long ; Excel peut les sélectionner toutes, puis les supprimer en une "
+                 "fois.</p>"
+                 "<p><strong>Le principe.</strong> La méthode reprend celle de l'astuce "
+                 "<a href=\"/astuces/selectionner-cellules-vides/\">sélectionner toutes les cellules vides</a> : "
+                 "Excel repère les cellules vides d'une colonne, puis on supprime la ligne entière de chacune "
+                 "d'elles. La page d'aide de Microsoft sur la sélection de cellules précises décrit cette "
+                 "fenêtre, que l'on ouvre aussi avec la touche F5.</p>"
+                 "<p><strong>Pourquoi une seule colonne.</strong> Excel supprime la ligne de chaque cellule vide "
+                 "sélectionnée, même si le reste de la ligne est rempli. Si vous sélectionnez tout le tableau, "
+                 "une ligne où il manque seulement un téléphone ou un montant sera supprimée elle aussi. "
+                 "Choisissez donc une colonne qui n'est vide que sur les lignes réellement vides : le nom, "
+                 "la référence, la date.</p>"
+                 "<p><strong>Par le ruban ou au clavier.</strong> Une fois les cellules vides sélectionnées, "
+                 "l'onglet Accueil propose aussi un bouton Supprimer : sa liste contient une commande qui "
+                 "supprime les lignes de la feuille (l'aide de Microsoft en français l'écrit « Supprimer des "
+                 "lignes de feuille » ; le libellé peut varier légèrement selon la version). Au clavier, "
+                 "<kbd>Ctrl</kbd> + <kbd>-</kbd> ouvre la même petite fenêtre Supprimer que le clic droit, où "
+                 "l'on choisit Ligne entière : voyez "
+                 "<a href=\"/astuces/inserer-ligne-ctrl-plus/\">insérer et supprimer une ligne au clavier</a>.</p>"
+                 "<p><strong>Une méthode plus prudente : le filtre.</strong> Si aucune colonne n'est remplie "
+                 "partout, passez par un <a href=\"/astuces/filtrer-liste-ctrl-maj-l/\">filtre</a>. "
+                 "Sélectionnez toute la liste, lignes vides comprises, avant de l'activer, sinon le filtre "
+                 "s'arrête à la première ligne vide. Dans la flèche d'une colonne, ne gardez cochée que la "
+                 "ligne (Vides), tout en bas de la liste des valeurs. Contrôlez que les lignes affichées sont "
+                 "bien vides dans toutes les colonnes, sélectionnez-les, supprimez-les par un clic droit, puis "
+                 "retirez le filtre.</p>"
+                 "<p><strong>Ce qu'Excel appelle « vide ».</strong> Une cellule qui contient un espace, ou une "
+                 "formule qui n'affiche rien, n'est pas vide pour Excel : sa ligne ne sera pas supprimée.</p>"
+                 "<p><strong>Versions.</strong> Les pages d'aide de Microsoft sur la sélection de cellules "
+                 "précises et sur la suppression de lignes couvrent Excel pour Microsoft 365, Excel 2024, 2021, "
+                 "2019 et 2016. La démarche décrite ici est celle d'Excel sur ordinateur ; les libellés "
+                 "peuvent varier légèrement selon la version.</p>",
+        "sheets": "<p>Google Sheets ne propose pas de commande équivalente à Cellules vides dans ses menus. "
+                  "Passez par un filtre : sélectionnez toute la liste, lignes vides comprises, puis ouvrez le "
+                  "menu Données et créez un filtre. Dans le filtre d'une colonne toujours remplie, ne gardez "
+                  "cochée que la ligne des cellules vides, en général libellée (Vides). Sélectionnez les lignes "
+                  "affichées par leurs numéros, faites un clic droit et choisissez la commande qui supprime les "
+                  "lignes sélectionnées, puis retirez le filtre. Pour quelques lignes seulement, cliquez sur "
+                  "leurs numéros en maintenant Ctrl (⌘ sur Mac), puis supprimez-les par un clic droit ; la liste "
+                  "des raccourcis de Google indique aussi Ctrl + Alt + - pour supprimer des lignes. Les libellés "
+                  "peuvent varier légèrement selon la version de l'interface.</p>",
+        "pieges": [
+            "Ne sélectionnez pas tout le tableau : une ligne où il manque une seule information serait supprimée avec les lignes vides.",
+            "Choisissez une colonne remplie sur toutes les vraies lignes ; si une cellule y est vide par oubli, sa ligne entière disparaît.",
+            "Dans la fenêtre Supprimer, choisissez bien Ligne entière : les deux premiers choix ne font que décaler les cellules, ce qui mélange les lignes.",
+            "La ligne est supprimée sur toute la largeur de la feuille : ce qui se trouve à droite du tableau, sur la même ligne, disparaît aussi.",
+            "Après OK dans Sélectionner les cellules, ne cliquez pas ailleurs avec le bouton gauche : la sélection des cellules vides serait perdue.",
+            "Vérifiez le nombre de lignes avant et après, et gardez Ctrl + Z sous la main : il rétablit toutes les lignes d'un coup.",
+        ],
+    },
+    {
+        "slug": "fusionner-des-cellules",
+        "titre": "Fusionner des cellules dans Excel (et quand préférer « Centré sur plusieurs colonnes »)",
+        "court": "Fusionner des cellules",
+        "description": "Sélectionnez les cellules, puis onglet Accueil, Fusionner et centrer. Seul le contenu de "
+                       "la cellule en haut à gauche est conservé. Pour un titre, « Centré sur plusieurs colonnes » "
+                       "donne le même aspect sans fusion. Étapes, annulation, Google Sheets et pièges.",
+        "bref": "Sélectionnez les cellules voisines à réunir, puis, dans l'onglet Accueil, cliquez sur Fusionner "
+                "et centrer : elles ne forment plus qu'une seule grande cellule, au texte centré. Attention : "
+                "seul le contenu de la cellule en haut à gauche est conservé, celui des autres est supprimé. "
+                "Pour centrer un titre au-dessus d'un tableau sans rien fusionner, préférez le réglage "
+                "« Centré sur plusieurs colonnes » de la fenêtre Format de cellule, onglet Alignement.",
+        "outils": "Excel, Google Sheets", "niveau": "Débutant", "date": "2027-01-02",
+        "etapes": [
+            "Vérifiez que seule la cellule en haut à gauche contient quelque chose : le contenu des autres cellules sera supprimé.",
+            "Sélectionnez les cellules voisines à fusionner, par exemple A1:D1 pour un titre au-dessus de quatre colonnes.",
+            "Dans l'onglet Accueil, groupe Alignement, cliquez sur Fusionner et centrer.",
+            "Pour fusionner sans centrer, cliquez plutôt sur la flèche à droite du bouton, puis choisissez Fusionner les cellules.",
+            "Pour revenir en arrière, sélectionnez la cellule fusionnée, rouvrez cette flèche et choisissez la commande qui annule la fusion.",
+        ],
+        "formules": [],
+        "texte": "<p>Un titre qui s'étale au-dessus de tout un tableau, un intitulé commun à trois colonnes : "
+                 "fusionner des cellules sert surtout à la présentation. C'est simple à faire, mais une fusion "
+                 "mal placée gêne ensuite le tri, la sélection et le copier-coller. Voici comment s'y prendre, "
+                 "et la solution de rechange à connaître.</p>"
+                 "<p><strong>Ce que dit Microsoft.</strong> La page d'aide « Fusionner des cellules et annuler "
+                 "la fusion » indique de sélectionner les cellules, puis d'utiliser le bouton Fusionner et "
+                 "centrer. Elle prévient que, lorsque l'on fusionne plusieurs cellules, seul le contenu d'une "
+                 "cellule apparaît dans la cellule fusionnée, celle en haut à gauche pour une langue écrite de "
+                 "gauche à droite, et que le contenu des autres cellules est supprimé.</p>"
+                 "<p><strong>Les choix de la flèche.</strong> La flèche à droite du bouton ouvre une courte "
+                 "liste. Dans Excel en français, elle contient en général Fusionner et centrer, Fusionner "
+                 "horizontalement (chaque ligne de la sélection est fusionnée séparément), Fusionner les "
+                 "cellules (sans centrage) et Annuler Fusionner cellules. Les libellés peuvent varier "
+                 "légèrement selon la version.</p>"
+                 "<p><strong>Sans fusion : « Centré sur plusieurs colonnes ».</strong> Pour un titre, ce réglage "
+                 "donne le même aspect en laissant les cellules séparées. Tapez le titre dans la première "
+                 "cellule, par exemple A1, puis sélectionnez A1:D1. Ouvrez la fenêtre "
+                 "<a href=\"/astuces/format-de-cellule-ctrl-1/\">Format de cellule</a> (clic droit, Format de "
+                 "cellule), onglet Alignement. Dans la liste Horizontal, choisissez Centré sur plusieurs "
+                 "colonnes, puis validez avec OK. Le titre s'affiche au milieu de A1:D1, mais il reste rangé "
+                 "dans A1, et chaque colonne se sélectionne, se trie et se déplace normalement. Ce réglage ne "
+                 "fonctionne que dans le sens de la largeur : il n'existe pas d'équivalent pour centrer sur "
+                 "plusieurs lignes.</p>"
+                 "<p><strong>Pourquoi se méfier des fusions dans une liste.</strong> Dans un tableau de données, "
+                 "une cellule fusionnée complique presque tout : le tri peut être refusé, la sélection d'une "
+                 "colonne s'étend à toutes les colonnes touchées par la fusion, et "
+                 "<a href=\"/astuces/deplacer-colonne-maj-glisser/\">le déplacement d'une colonne</a> peut "
+                 "échouer. Pour un <a href=\"/astuces/tableau-croise-dynamique-pas-a-pas/\">tableau croisé "
+                 "dynamique</a>, la liste de départ ne doit pas en contenir. Réservez donc la fusion aux "
+                 "titres et à la mise en page, en dehors des données.</p>"
+                 "<p><strong>Retrouver les cellules fusionnées.</strong> L'aide de Microsoft précise qu'une "
+                 "cellule fusionnée peut être de nouveau séparée en cellules distinctes, et que la commande "
+                 "Rechercher permet de localiser les cellules fusionnées d'une feuille quand on ne sait plus "
+                 "où elles se trouvent. En revanche, on ne peut pas fractionner une cellule qui n'a jamais "
+                 "été fusionnée.</p>"
+                 "<p><strong>Fusionner n'est pas réunir.</strong> Pour rassembler dans une seule cellule le "
+                 "prénom de la colonne A et le nom de la colonne B, la fusion ne convient pas, puisqu'elle "
+                 "efface le second. Utilisez une formule : voyez "
+                 "<a href=\"/astuces/reunir-deux-cellules-concatener/\">réunir le contenu de deux "
+                 "cellules</a>.</p>"
+                 "<p><strong>Versions.</strong> La page d'aide de Microsoft couvre Excel pour Microsoft 365, "
+                 "Excel 2024, 2021, 2019 et 2016, sur Windows, sur Mac et sur le web.</p>",
+        "sheets": "<p>Dans Google Sheets, sélectionnez les cellules, puis ouvrez le menu Format et choisissez "
+                  "Fusionner les cellules. Le sous-menu propose en général de tout fusionner, de fusionner "
+                  "horizontalement ou verticalement, et d'annuler la fusion ; un bouton de fusion figure aussi "
+                  "dans la barre d'outils. Comme dans Excel, seul le contenu de la cellule en haut à gauche est "
+                  "conservé, et Google Sheets affiche un avertissement avant de fusionner des cellules qui "
+                  "contiennent plusieurs valeurs. Google Sheets ne propose pas de réglage équivalent à « Centré "
+                  "sur plusieurs colonnes ». Les libellés peuvent varier légèrement selon la version de "
+                  "l'interface.</p>",
+        "pieges": [
+            "Seul le contenu de la cellule en haut à gauche est conservé : déplacez ou copiez les autres valeurs avant de fusionner.",
+            "Évitez les fusions à l'intérieur d'une liste de données : elles gênent le tri, le filtre et la sélection des colonnes.",
+            "Pour un simple titre, « Centré sur plusieurs colonnes » donne le même aspect sans aucun de ces inconvénients.",
+            "« Centré sur plusieurs colonnes » ne fonctionne que si les cellules à droite du titre sont vides.",
+            "Annuler la fusion ne fait pas revenir les contenus supprimés : seul Ctrl + Z, juste après, les rétablit.",
+            "Dans une liste mise sous forme de tableau (Ctrl + T), le bouton de fusion n'est en général pas disponible.",
+        ],
+    },
+    {
         "slug": "selectionner-cellules-vides", "etapes_excel": True,
         "titre": "Sélectionner toutes les cellules vides d'un tableau Excel et les remplir d'un coup",
         "court": "Sélectionner et remplir les cellules vides",
